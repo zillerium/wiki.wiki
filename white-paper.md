@@ -43,15 +43,33 @@ Buyer Account
 
 Joining Zillerium is achieved by a prospective member confirming their identity with an identity service such as ShoCard[3] and submitting an application to Zillerium.
 
-## Sell
+## Selling Goods
 
-Any member with a Rights to Sell badge may sell goods. If the _Sell with Escrow_ only applies, then only selling under escrow is permitted.
+Zillerium is designed so that sellers may sell goods on a peer-to-peer basis. 
 
-Selling rights are further limited by retail sector, price range and country. Locality and Language only define the Seller's locality and language and are for information only. 
+### Escrow
 
-All sellers start with rights to sell goods under escrow. The Sellers defines their retail sector and price range of goods (eg commodities such a soft drinks selling at low cost or luxury items selling at high costs). 
+Escrow will hold funds until the buyer and seller agree the goods were delivered or a dispute is raised and decided. To ensure good cash flow for sellers, escrow will only be used for unproven sellers. To remove the escrow restriction, a seller needs to obtain favourable votes from 10 buyers during a one month period, and the buyers need to non-escrow buyers themselves.
 
-The right to sell goods may be withdrawn if buyers complain about the seller or a consensus vote states that the seller is abusing Zillerium (eg by selling goods not wanted by the community). 
+### Supervision
+
+Supervision is how Zillerium maintains insurance for transactions. A seller may obtain supervision and be required to pay a negotiated fee to the supervisor. Supervision is not required but it may improve buying confidence. 
+
+A supervisor is liable for a claim is the seller defaults on the transaction. 
+
+### Private Profile
+
+The Seller defines their selling sector, locality, normal price ranges, and language for information only purposes. Zillerium will try and match a seller's profile with a buyer's choice. Also inconsistent selling may be a signal the seller's account was hacked. 
+
+### Cross-border Trade
+
+Sellers may only sell in their own jurisdiction, eg country, unless they achieve a cross-border selling status. This is achieved in the same escrow is lifted. They would need to sell on a supervised basis for cross-border transactions until such time 10 buyers under those transactions all vote that the seller can be trusted for cross-border trade.
+
+
+
+### Badges
+
+New sellers have to sell under escrow conditions. This may be lifted after buyer votes are obtained. Sellers have the option of supervision.
 
 ## Buy
 
@@ -116,6 +134,8 @@ A reputation blockchain stores for each member:
 
 Zillerium uses the International Standard Industrial Classification to define product categories[1]. New sectors may be added by a consensus vote.
 
+Sellers may only sell in their own jurisdiction, eg country, unless they achieve a cross-border selling status. This is achieved in the same escrow is lifted. They would need to sell on a supervised basis for cross-border transactions until such time 10 buyers under those transactions all vote that the seller can be trusted for cross-border trade.
+
 ## Profiles
 
 A member profile links their badges to their trading history. 
@@ -128,9 +148,18 @@ Zillerium will store a blockchain of language used (currently 6909 languages[2] 
 
 Zillerium is self-governed and hence new languages or localities may be added by a vote. A proposal would be added and seconded and then a quorum of trusted voters need to pass the change. 
 
+## Supervised Trading
+
+To improve security and confidence a seller or buyer may be supervised by are more highly rated member. This would be done on the basis of a transaction fee and the supervised party would guarantee (i.e. insure the transaction). 
 ## Badges
 
 Badges are behaviour based and they vertical or horizontal. A badge is attached to a member reputation identity and it may be seen by third parties to Zillerium. Vertical badges imply a level of trust; horizontal ones are more descriptive in nature. 
+
+## Cross-border Sales
+
+Sellers may only sell in their own jurisdiction, eg country, unless they achieve a cross-border selling status. This is achieved in the same escrow is lifted. They would need to sell on a supervised basis for cross-border transactions until such time 10 buyers under those transactions all vote that the seller can be trusted for cross-border trade.
+
+
 
 ### Vertical Badges (Public)
 
@@ -147,6 +176,7 @@ Invite Seller Bids|
 Right to write reviews|
 Rights to Buy|Rights to Sell
 Trusted Buyer|Trusted Seller
+Supervisor Buyer| Supervisor
 
 ### Horizontal Badges (Private)
 
@@ -154,11 +184,13 @@ Horizontal badges describe member characteristics and are used to match member p
 
 Buyer|Seller| 
 ------------- |:-------------:|  
+Buyer Profile BP| Seller Profile SP
 Buy within retail sector X|Sell within retail sector X
 Buy within price range P1 to P2|Sell within price range P1 to P2
 Buy in jurisdiction Y|Sell in jurisdiction Y
 Locality L|Locality L
 Language Z|Language Z
+Supervised by Buyer B| Supervised by Seller S
 
 
 
