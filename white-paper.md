@@ -13,6 +13,10 @@ Zillerium is a self-governing blockchain peer-to-peer e-commerce ecosystem. Buye
 Zillerium is borderless peer-to-peer e-commerce ecosystem which completes on a sale of goods. It is built on the blockchain.
 
 Features:
+
+
+
+
 1. Payment for goods made in a cryptocurrency accepted by the buyer and seller.
 2. Zillerium Tokens are awarded to buyers and sellers when a sale of goods contract is completed.
 3. Buyers may write reviews after buying goods. These reviews earn tokens for the author when other buyers also who had purchased goods find the reviews useful. 
@@ -21,7 +25,7 @@ Features:
 6. A series of badges define what activities are permitted.
 7. Disputes are resolved by a peer-to-peer resolution process.
 8. Ecosystem changes are subject to peer-to-peer approval.
- 
+  
 
  
 # Functions in Zillerium
