@@ -1,42 +1,29 @@
-ABSTRACT
+# Zillerium White Paper
+
+Originator: Trevor Oakley, October 2016, Essex, United Kingdom
+
+# ABSTRACT
+
+Zillerium is a self-governing blockchain peer-to-peer e-commerce ecosystem. Buyers and sellers join Zillerium to buy and sell goods.
+  
 
 
-Zillerium is an ecosystem for buying and selling products. It builds transactions describing products, trade, reviews, reputation, and trust; these transactions may be used by any platform. Zillerium Members may perform various functions based on their previous behaviour and elections. 
+# INTRODUCTION
 
-blockchain platform which provides an infrastructure for peer-to-peer (p2p) e-commerce. Transactions are settled in the bitcoin. The contract of sale exists between the buyer and seller. Disputes are moderated by a panel of trusted members of Zillerium, and all decisions are subject to Online Dispute Resolution (ODR).
+Zillerium is borderless peer-to-peer e-commerce ecosystem which completes on a sale of goods. It is built on the blockchain.
 
+Features:
+1. Payment for goods made in a cryptocurrency accepted by the buyer and seller.
+2. Zillerium Tokens are awarded to buyers and sellers when a sale of goods contract is completed.
+3. Buyers may write reviews after buying goods. These reviews earn tokens for the author when other buyers also who had purchased goods find the reviews useful. 
+4. Buyers and Sellers may be supervised which provides additional safety.
+5. The transaction may be subject to escrow conditions.
+6. A series of badges define what activities are permitted.
+7. Disputes are resolved by a peer-to-peer resolution process.
+8. Ecosystem changes are subject to peer-to-peer approval.
+ 
 
-Members are rewarded for activities related to mediation, sale of goods, buying goods, writing product related activities, and writing useful reviews.
-
-
-Illegal goods are censored by the community and subject to normal rules of self-government with an appeal via an ODR. Members of the community are from all backgrounds and hence diversity ensures fair values. 
-
-
-INTRODUCTION
-
-
-Zillerium is a decentralised platform enabling individuals and organisations to load catalogues for new items for sale. These items are then available via a store structure which allows purchases to be made using a shopping cart and a payment system using bitcoins. 
-
-
-After a sale is completed, a contract of sale of formed between the buyer and seller. If one party fails to honour the contract, a panel of volunteers will decide the case with an appeal to an ODR.
-
-
-All transactions may be reviewed and reviews are voted up or down. Only people who have purchased an item may vote with tokens earned from a purchase. Tokens are earned by the author of the review when the review is voted up. 
-
-
-DECENTRALISED P2P E-COMMERCE
-
-
-Evolution in legal methods, smart contracts, and globalisation have made a P2P e-commerce possible and useful to individuals, organisations, and communities. The platform is designed to be self-governing to a large extent and this allows quick and low-cost scaling of the platform. Reputation management rewards a member’s platform contributions and also defines what member activities are possible. The emergence of ODRs will allow disputes to be resolved under an appeal.
-
-
-Membership
-Zillerium is free to join. Members will use an identity service such as ShoCard to confirm their  digital identity. They will be asked also to provide their identities which will be stored on the Zillerium blockchain.  
-
-
-Buyer Account 
-
-
+ 
 # Functions in Zillerium
 
 ## Join
@@ -65,16 +52,15 @@ The Seller defines their selling sector, locality, normal price ranges, and lang
 
 Sellers may only sell in their own jurisdiction, eg country, unless they achieve a cross-border selling status. This is achieved in the same escrow is lifted. They would need to sell on a supervised basis for cross-border transactions until such time 10 buyers under those transactions all vote that the seller can be trusted for cross-border trade.
 
-
-
 ### Badges
 
 New sellers have to sell under escrow conditions. This may be lifted after buyer votes are obtained. Sellers have the option of supervision.
 
-## Buy
+## Buying Goods
 
-All Buyers start with Buy with Escrow only. As with sellers, buyers elect their normal buying sectors and price range. They can select all and Zillerium will record all sectors. Horizontal badges are all private and used internally only.  
+Buyers have a similar badge accreditation to sellers. Buyers start needing an escrow service and then after a fixed 10 trades (no voting), the restriction is lifted. This is to protect inexperienced buyers. Buyers may be supervised for large value transactions (eg buying a car).   
 
+# Disputes
 
 Completion of a Sale
 A sale of goods contract is formed when a buyer offers to buy an item for sale and the seller accepts the offer. The Buyer makes a bitcoin payment to the Seller. 
@@ -96,12 +82,15 @@ An appeal may be made to the ODR. That is then binding following a judgment.
 Illegal trade is prevented by a member raising an alert which is then placed on a dispute for votes. Only people of a certain reputation ranking may vote. 
 
 
-## Reviews
+# Reviews
 
 When a sale completes the system generates a review key and a voting key to the buyer. A token payment is made to the buyer for completing the sale. 
 
 
 The buyer may leave a review with the review key and the voting key allows the buyer to vote on a review which influenced his buying decision. The buyer earn reputation points when votes are made. The author of the review is rewarded with a token payment when a vote is made.
+
+
+
 
 ## Profile
 
