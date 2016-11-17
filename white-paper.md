@@ -101,12 +101,9 @@ Badges are awarded based on member activities. The badges below are possible for
 
 
 
-Buyer Badges
-Seller Badges
-Browse Only
-Browse Only
-Buy within retail sector X
-Sell within retail sector X
+Buyer Badges|Seller Badges
+Browse Only | Browse Only
+Buy within retail sector X|Sell within retail sector X
 Buy within price range P1 to P2
 Sell within price range P1 to P2
 Buy in jurisdiction Y
