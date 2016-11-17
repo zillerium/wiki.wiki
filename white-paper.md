@@ -71,15 +71,6 @@ The buyer may leave a review with the review key and the voting key allows the b
 
 
 
-
-
-
-
-
-
-
-
-
 Tokens
 Tokens enable token holders the right to receive a percentage of all the profits made at Zillerium. This is paid to the Token every month in bitcoins. 
 
@@ -99,9 +90,10 @@ Badges
 Badges are awarded based on member activities. The badges below are possible for members.
 
 
+ 
 
-
-Buyer Badges|Seller Badges
+Buyer Badges|Seller Badges| 
+------------- |:-------------:|  
 Browse Only | Browse Only
 Buy within retail sector X|Sell within retail sector X
 Buy within price range P1 to P2
