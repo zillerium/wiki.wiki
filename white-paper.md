@@ -26,7 +26,40 @@ Features:
 7. Disputes are resolved by a peer-to-peer resolution process.
 8. Ecosystem changes are subject to peer-to-peer approval.
   
+# Characteristics of Zillerium
 
+## Reputation Blockchain
+
+A reputation blockchain stores for each member:
+
+1. Digital Identity Pointer.
+2. Vertical Badges.
+3. Horizontal Badges. 
+4. Reputation Index.
+5. Trusted Buyer.
+6. Trusted Seller. 
+
+## Product Blockchain
+
+## Self-Governing
+
+1. Disputes
+2. Adding new descriptive data (languages, products, localities, retail sectors)
+3. Adding new features.
+
+## Retail Sectors
+
+Zillerium uses the International Standard Industrial Classification to define product categories[1]. New sectors may be added by a consensus vote.
+
+Sellers may only sell in their own jurisdiction, eg country, unless they achieve a cross-border selling status. This is achieved in the same escrow is lifted. They would need to sell on a supervised basis for cross-border transactions until such time 10 buyers under those transactions all vote that the seller can be trusted for cross-border trade.
+
+## Profiles
+
+A member profile links their badges to their trading history. 
+
+## Languages
+
+Zillerium will store a blockchain of language used (currently 6909 languages[2] are spoken in the world). New languages will be added by a consensus vote
  
 # Functions in Zillerium
 
@@ -100,42 +133,22 @@ The buyer may leave a review with the review key and the voting key allows the b
 
 
 
-## Tokens
+# Tokens
 
-Tokens enable token holders the right to receive a percentage of all the profits made at Zillerium. This is paid to the Token every month in bitcoins. 
+## Creation of Tokens
 
-## Reputation Blockchain
+Tokens are rewards for using Zillerium. There are the following ways to earn tokens:
 
-A reputation blockchain stores for each member:
+1. Buy Goods.
+2. Sell Goods.
+3. Author a review of a seller or goods which is useful in affecting a buying decision of another buyer.
 
-1. Digital Identity Pointer.
-2. Vertical Badges.
-3. Horizontal Badges. 
-4. Reputation Index.
-5. Trusted Buyer.
-6. Trusted Seller. 
+## Benefit of Tokens
 
-## Product Blockchain
+All token holders receive a pro-rated monthly payment from Zillerium. Zillerium has funds from its commercial activities such as charging for transactions.
 
-## Self-Governing
 
-1. Disputes
-2. Adding new descriptive data (languages, products, localities, retail sectors)
-3. Adding new features.
-
-## Retail Sectors
-
-Zillerium uses the International Standard Industrial Classification to define product categories[1]. New sectors may be added by a consensus vote.
-
-Sellers may only sell in their own jurisdiction, eg country, unless they achieve a cross-border selling status. This is achieved in the same escrow is lifted. They would need to sell on a supervised basis for cross-border transactions until such time 10 buyers under those transactions all vote that the seller can be trusted for cross-border trade.
-
-## Profiles
-
-A member profile links their badges to their trading history. 
-
-## Languages
-
-Zillerium will store a blockchain of language used (currently 6909 languages[2] are spoken in the world). New languages will be added by a consensus vote.
+# Community Actions
 
 ## Voting
 
@@ -144,7 +157,8 @@ Zillerium is self-governed and hence new languages or localities may be added by
 ## Supervised Trading
 
 To improve security and confidence a seller or buyer may be supervised by are more highly rated member. This would be done on the basis of a transaction fee and the supervised party would guarantee (i.e. insure the transaction). 
-## Badges
+
+# Badges
 
 Badges are behaviour based and they vertical or horizontal. A badge is attached to a member reputation identity and it may be seen by third parties to Zillerium. Vertical badges imply a level of trust; horizontal ones are more descriptive in nature. 
 
