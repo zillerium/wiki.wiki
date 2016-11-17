@@ -1,7 +1,9 @@
 ABSTRACT
 
 
-Zillerium is a blockchain platform which provides an infrastructure for peer-to-peer (p2p) e-commerce. Transactions are settled in the bitcoin. The contract of sale exists between the buyer and seller. Disputes are moderated by a panel of trusted members of Zillerium, and all decisions are subject to Online Dispute Resolution (ODR).
+Zillerium is an ecosystem for buying and selling products. It builds transactions describing products, trade, reviews, reputation, and trust; these transactions may be used by any platform. Zillerium Members may perform various functions based on their previous behaviour and elections. 
+
+blockchain platform which provides an infrastructure for peer-to-peer (p2p) e-commerce. Transactions are settled in the bitcoin. The contract of sale exists between the buyer and seller. Disputes are moderated by a panel of trusted members of Zillerium, and all decisions are subject to Online Dispute Resolution (ODR).
 
 
 Members are rewarded for activities related to mediation, sale of goods, buying goods, writing product related activities, and writing useful reviews.
@@ -54,48 +56,63 @@ An appeal may be made to the ODR. That is then binding following a judgment.
 
 
 
-Illegal Trade
+## Illegal Trade
 Illegal trade is prevented by a member raising an alert which is then placed on a dispute for votes. Only people of a certain reputation ranking may vote. 
 
 
-Reviews
+## Reviews
+
 When a sale completes the system generates a review key and a voting key to the buyer. A token payment is made to the buyer for completing the sale. 
 
 
 The buyer may leave a review with the review key and the voting key allows the buyer to vote on a review which influenced his buying decision. The buyer earn reputation points when votes are made. The author of the review is rewarded with a token payment when a vote is made.
 
+## Profile
 
 
 
+## Tokens
 
-
-
-
-Tokens
 Tokens enable token holders the right to receive a percentage of all the profits made at Zillerium. This is paid to the Token every month in bitcoins. 
 
+## Reputation Blockchain
 
-Reputations
-Reputations and Tokens determine rights and privileges on the platform. 
+A reputation blockchain stores for each member:
+
+1. Digital Identity Pointer.
+2. Vertical Badges.
+3. Horizontal Badges. 
+4. Reputation Index.
+5. Trusted Buyer.
+6. Trusted Seller. 
+
+## Product Blockchain
 
 
-Retail Sectors
 
+## Retail Sectors
 
+Zillerium uses the International Standard Industrial Classification to define product categories[1].
 
+## Languages
+
+Zillerium will store a blockchain of language used (currently 6909 languages are spoken in the world). New languages will be added by a consensus vote.
+
+## Voting
+
+Zillerium is self-governed and hence new languages or localities may be added by a vote. A proposal would be added and seconded and then a quorum of trusted voters need to pass the change. 
 
 ## Badges
 
-Badges are awarded based on activities with the Zillerium ecosystem. Badges are vertical or horizontal in nature. The badges below are possible for members.
+Badges are behaviour based and they vertical or horizontal. A badge is attached to a member reputation identity and it may be seen by third parties to Zillerium. Vertical badges imply a level of trust; horizontal ones are more descriptive in nature. 
 
-Vertical Badges| 
-------------- |:-------------:|  
+### Vertical Badges 
+
+A more trusted member would be trusted to act more autonomously and to engage in wider ranging activities by the ecosystem.
+  
 Buyer|Seller| 
 ------------- |:-------------:|  
 Browse Only | Browse Only
-Buy within retail sector X|Sell within retail sector X
-Buy within price range P1 to P2|Sell within price range P1 to P2
-Buy in jurisdiction Y|Sell in jurisdiction Y
 Buy cross-border|Sell cross-border
 Buy with escrow only|Sell with escrow only
 Mediate Disputes for Approved Status Categories|Mediate Disputes for Approved Status Categories
@@ -103,19 +120,20 @@ Buyer Group Membership Allowed|
 Invite Seller Bids|
 Right to write reviews|
 
+### Horizontal Badges
 
-Buyer Badges|Seller Badges| 
+These badges descriptive in nature.
+
+Buyer|Seller| 
 ------------- |:-------------:|  
-Browse Only | Browse Only
 Buy within retail sector X|Sell within retail sector X
 Buy within price range P1 to P2|Sell within price range P1 to P2
 Buy in jurisdiction Y|Sell in jurisdiction Y
-Buy cross-border|Sell cross-border
-Buy with escrow only|Sell with escrow only
-Mediate Disputes for Approved Status Categories|Mediate Disputes for Approved Status Categories
-Buyer Group Membership Allowed|
-Invite Seller Bids|
-Right to write reviews|
+Locality|Locality
+Language Z|Language Z
+
+
+
 
 
 Advice Articles
@@ -154,16 +172,13 @@ Tax rates depend a large number of factors such as  disability, locations, type 
 
 The Buyer and Seller will agree the applicable tax rates for the sale. Tax rates depend on numerous factors such as disability, locations, type of goods, and how the goods are moved. It also depends on the tax credentials of the respective parties. 
 
-
-
-
-
-
-
-
-
+ 
 
 User Experience
 
+## References
+
+1. [ISIC](http://unstats.un.org/unsd/publication/seriesM/seriesm_4rev4e.pdf)
+2. [Languages]( https://www.ethnologue.com/browse/names)
 
 
