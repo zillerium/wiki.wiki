@@ -84,43 +84,22 @@ Retail Sectors
 
 
 
-Badges
-
+## Badges
 
 Badges are awarded based on member activities. The badges below are possible for members.
-
-
- 
 
 Buyer Badges|Seller Badges| 
 ------------- |:-------------:|  
 Browse Only | Browse Only
 Buy within retail sector X|Sell within retail sector X
-Buy within price range P1 to P2
-Sell within price range P1 to P2
-Buy in jurisdiction Y
-Sell in jurisdiction Y
-Buy cross-border
-Sell cross-border
-Buy with escrow only
-Sell with escrow only
-Mediate Disputes for Approved Status Categories
-Mediate Disputes for Approved Status Categories
-Buyer Group Membership Allowed
-
-
-Invite Seller Bids
-
-
-Right to write reviews
-
-
-
-
-
-
-
-
+Buy within price range P1 to P2|Sell within price range P1 to P2
+Buy in jurisdiction Y|Sell in jurisdiction Y
+Buy cross-border|Sell cross-border
+Buy with escrow only|Sell with escrow only
+Mediate Disputes for Approved Status Categories|Mediate Disputes for Approved Status Categories
+Buyer Group Membership Allowed|
+Invite Seller Bids|
+Right to write reviews|
 
 
 Advice Articles
