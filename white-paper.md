@@ -88,15 +88,23 @@ A reputation blockchain stores for each member:
 
 ## Product Blockchain
 
+## Self-Governing
 
+1. Disputes
+2. Adding new descriptive data (languages, products, localities, retail sectors)
+3. Adding new features.
 
 ## Retail Sectors
 
-Zillerium uses the International Standard Industrial Classification to define product categories[1].
+Zillerium uses the International Standard Industrial Classification to define product categories[1]. New sectors may be added by a consensus vote.
+
+## Profiles
+
+A member profile links their badges to their trading history. 
 
 ## Languages
 
-Zillerium will store a blockchain of language used (currently 6909 languages are spoken in the world). New languages will be added by a consensus vote.
+Zillerium will store a blockchain of language used (currently 6909 languages[2] are spoken in the world). New languages will be added by a consensus vote.
 
 ## Voting
 
@@ -108,7 +116,7 @@ Badges are behaviour based and they vertical or horizontal. A badge is attached 
 
 ### Vertical Badges 
 
-A more trusted member would be trusted to act more autonomously and to engage in wider ranging activities by the ecosystem.
+Vertical badges assign a level of trust and privilege to a member.
   
 Buyer|Seller| 
 ------------- |:-------------:|  
@@ -122,7 +130,7 @@ Right to write reviews|
 
 ### Horizontal Badges
 
-These badges descriptive in nature.
+Horizontal badges describe member characteristics. There is no trust implication - they are descriptive in nature.
 
 Buyer|Seller| 
 ------------- |:-------------:|  
