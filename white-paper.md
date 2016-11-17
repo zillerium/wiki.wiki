@@ -37,7 +37,25 @@ Zillerium is free to join. Members will use an identity service such as ShoCard 
 Buyer Account 
 
 
-Seller Account
+# Functions in Zillerium
+
+## Join
+
+Joining Zillerium is achieved by a prospective member confirming their identity with an identity service such as ShoCard[3] and submitting an application to Zillerium.
+
+## Sell
+
+Any member with a Rights to Sell badge may sell goods. If the _Sell with Escrow_ only applies, then only selling under escrow is permitted.
+
+Selling rights are further limited by retail sector, price range and country. Locality and Language only define the Seller's locality and language and are for information only. 
+
+All sellers start with rights to sell goods under escrow. The Sellers defines their retail sector and price range of goods (eg commodities such a soft drinks selling at low cost or luxury items selling at high costs). 
+
+The right to sell goods may be withdrawn if buyers complain about the seller or a consensus vote states that the seller is abusing Zillerium (eg by selling goods not wanted by the community). 
+
+## Buy
+
+All Buyers start with Buy with Escrow only. As with sellers, buyers elect their normal buying sectors and price range. They can select all and Zillerium will record all sectors. Horizontal badges are all private and used internally only.  
 
 
 Completion of a Sale
@@ -114,9 +132,9 @@ Zillerium is self-governed and hence new languages or localities may be added by
 
 Badges are behaviour based and they vertical or horizontal. A badge is attached to a member reputation identity and it may be seen by third parties to Zillerium. Vertical badges imply a level of trust; horizontal ones are more descriptive in nature. 
 
-### Vertical Badges 
+### Vertical Badges (Public)
 
-Vertical badges assign a level of trust and privilege to a member.
+Vertical badges assign a level of trust and privilege to a member and are visible to all parties.
   
 Buyer|Seller| 
 ------------- |:-------------:|  
@@ -127,17 +145,19 @@ Mediate Disputes for Approved Status Categories|Mediate Disputes for Approved St
 Buyer Group Membership Allowed|
 Invite Seller Bids|
 Right to write reviews|
+Rights to Buy|Rights to Sell
+Trusted Buyer|Trusted Seller
 
-### Horizontal Badges
+### Horizontal Badges (Private)
 
-Horizontal badges describe member characteristics. There is no trust implication - they are descriptive in nature.
+Horizontal badges describe member characteristics and are used to match member preferences and to monitor unusual behaviour (which could indicate the account was compromised). 
 
 Buyer|Seller| 
 ------------- |:-------------:|  
 Buy within retail sector X|Sell within retail sector X
 Buy within price range P1 to P2|Sell within price range P1 to P2
 Buy in jurisdiction Y|Sell in jurisdiction Y
-Locality|Locality
+Locality L|Locality L
 Language Z|Language Z
 
 
@@ -188,5 +208,4 @@ User Experience
 
 1. [ISIC](http://unstats.un.org/unsd/publication/seriesM/seriesm_4rev4e.pdf)
 2. [Languages]( https://www.ethnologue.com/browse/names)
-
-
+3. [ShoCard](https://shocard.com/)
