@@ -54,7 +54,7 @@ Zillerium solves many of the barriers and issues which face sellers on tradition
 
 Zillerium is implemented on the blockchain as follows:
 
-![Ecosystem](https://s17.postimg.org/q197wjq2n/zilleriumecosystem.png)
+![Ecosystem](https://s11.postimg.org/825d7ohxv/zilleriumecosystem_1.png)
 
 # 4.0 Characteristics of Zillerium
 
