@@ -30,6 +30,7 @@ Zillerium is designed to be a credible alternative to well known private systems
 ## Alternatives
 
 Many shopping and review alternatives exist. They are nearly all proprietarily owned. A proprietary system has the following characteristics:
+
 1. Fees and costs are determined solely by the executives of the system.
 2. What may be sold is determined solely by the executives of the system.
 3. They are expensive to use. 
