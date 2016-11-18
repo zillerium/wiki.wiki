@@ -91,38 +91,39 @@ This is a ledger of the products available for sale, showing descriptions, image
 
 This is a ledger of all the decisions regarding disputes; including buyer and seller details; nature of the dispute; 
 
-## Reputation Blockchain
+## Reviews Ledger
 
-A reputation blockchain stores for each member:
+The review ledger is a record of reviews, votes for the reviews, details of the original transaction.
 
-1. Digital Identity Pointer.
-2. Vertical Badges.
-3. Horizontal Badges. 
-4. Reputation Index.
-5. Trusted Buyer.
-6. Trusted Seller. 
+## Revenues Ledger
 
-## Product Blockchain
+Transaction fees are recorded in the revenues ledger showing fees and transaction details.
 
-## Self-Governing
+## For Sale Ledger
 
-1. Disputes
-2. Adding new descriptive data (languages, products, localities, retail sectors)
-3. Adding new features.
+Products for sale are listed showing seller details, and product details.
 
-## Retail Sectors
+## Restrictions
 
-Zillerium uses the International Standard Industrial Classification to define product categories[1]. New sectors may be added by a consensus vote.
+Buyers, seller, products, and localities are all subject to restrictions. This is recorded in this ledger.
 
-Sellers may only sell in their own jurisdiction, eg country, unless they achieve a cross-border selling status. This is achieved in the same escrow is lifted. They would need to sell on a supervised basis for cross-border transactions until such time 10 buyers under those transactions all vote that the seller can be trusted for cross-border trade.
+## Reputations
+
+A ledger of reputations records the member details, and their reputation.
+
+## Badges
+
+Badges are vertical and horizontal. They are recorded in the badges ledger.
 
 ## Profiles
 
-A member profile links their badges to their trading history. 
+The ledger of profiles has details about buyers and sellers.
 
-## Languages
+## Token Payments
 
-Zillerium will store a blockchain of language used (currently 6909 languages[2] are spoken in the world). New languages will be added by a consensus vote
+This ledger has token payments recorded.
+
+
  
 # 5.0 Functions in Zillerium
 
@@ -203,7 +204,7 @@ Only goods accepted by the community as allowed to be sold. If goods which are u
 
 # 7.0 Reviews
 
-Reviews may only be made by a buyer who have received a review key from the seller following a purchase. The review key uniquely identifies the transaction. A review is made onto the public blockchain and is accessible by anyone.
+Reviews may only be made by a buyer who has received a review key from the seller following a purchase. The review key uniquely identifies the transaction. A review is made onto the public blockchain and is accessible by anyone.
 
 Reviews may receive votes from other buyers who has review keys following their purchases. These new keys entitles the buyers to leave their own reviews too. The vote generates a token payment to the author. This is recognition that the review they authored was useful.
 
