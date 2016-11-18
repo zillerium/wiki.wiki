@@ -129,11 +129,7 @@ A vote improves the reputation of the buyer who votes. There a no token for voti
 
  ![Zillerium Review](https://s17.postimg.org/qppa2ve1b/zilleriumreviewgit_1.png)
 
-
-
-
-## Profile
-
+ 
 
 
 # Tokens
