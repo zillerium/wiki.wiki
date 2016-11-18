@@ -86,7 +86,7 @@ Zillerium is completely global in nature. There is no emphasis to a particular c
 
 Zillerium is implemented on the blockchain and this causes a large amount of data to be shared. This sharing of data will allow seller costs to be reduced significantly and for new applications to be built to provide analysis of decisions, reviews, and contract sales. 
 
-![ecosystem](https://s14.postimg.org/839pgcu4x/zilleriumecosystem_2.png)
+![ecosystem](https://s14.postimg.org/mxtxjtpz5/zilleriumecosystem_3.png)
 
 ## 3.2 Operating Principles
 
@@ -121,6 +121,7 @@ Dispute Decisions| Decisions details.
   Badges| Lists of Badges for members. 
   Profiles| Buyer and Seller profiles.
    Token Payments| Token Payments.
+   Defaults| Records of Members who default on dispute decisions.
 
 <a name="functions"/>
 # 5.0 Functions in Zillerium
