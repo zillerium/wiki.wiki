@@ -7,6 +7,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
 [1.0 Introduction](#introduction)  
 
 [2.0 Purpose of Zillerium](#purpose) 
+
     * [2.1 Alternatives](#alternatives)
 
 [3.0 Zillerium Implementation](#implementation) 
