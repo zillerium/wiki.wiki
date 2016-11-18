@@ -223,8 +223,8 @@ Ledger|Description|
 Sales | Sales contracts.
 Products| Products available for sale.
 
-Decision|Place of Sale| Place of Buyer|Product|Reason 
-------------- |:-------------:|  -------------:| -------------:| 
+Decision|Place of Sale|Place of Buyer|Product|Reason 
+------------- |:-------------:|  -------------:| -------------:| -------------:| 
 Delist product and ban|New York| Iran| Beer|Product offends local customs in Iran
 
 <a name="reviews"/>
