@@ -84,82 +84,57 @@ Diversity is a key concept in Zillerium. There are 6909 languages in the world a
 
 Ledger|Description| 
 ------------- |:-------------:|  
-Sales Ledger| This is a ledger of all the sales transactions showing the products, prices, buyer, seller, and date.
-Product Ledger| This is a ledger of the products available for sale, showing descriptions, image references, categories, and manufacturer name.
-Dispute Ledger| This is a ledger of all the decisions regarding disputes; including buyer and seller details; nature of the dispute.
-  
+Sales | Sales contracts.
+Products| Products available for sale.
+Dispute Decisions| Decisions details.
+  Reviews| Reviews 
+  Revenues| Revenues to Zillerium.
+  For Sale Ledger| Products for sale.
+ Restrictions| Buying and Selling restrictions.
+ Reputations| Member Reputations.
+  Badges| Lists of Badges for members. 
+  Profiles| Buyer and Seller profiles.
+   Token Payments| Token Payments.
 
-## Reviews Ledger
-
-The review ledger is a record of reviews, votes for the reviews, details of the original transaction.
-
-## Revenues Ledger
-
-Transaction fees are recorded in the revenues ledger showing fees and transaction details.
-
-## For Sale Ledger
-
-Products for sale are listed showing seller details, and product details.
-
-## Restrictions
-
-Buyers, seller, products, and localities are all subject to restrictions. This is recorded in this ledger.
-
-## Reputations
-
-A ledger of reputations records the member details, and their reputation.
-
-## Badges
-
-Badges are vertical and horizontal. They are recorded in the badges ledger.
-
-## Profiles
-
-The ledger of profiles has details about buyers and sellers.
-
-## Token Payments
-
-This ledger has token payments recorded.
-
-
- 
 # 5.0 Functions in Zillerium
 
-## Join
+## 5.1 Join
 
 Joining Zillerium is achieved by a prospective member confirming their identity with an identity service such as ShoCard[3] and submitting an application to Zillerium.
 
-## Selling Goods
+## 5.2 Selling Goods
 
 Zillerium is designed so that sellers may sell goods on a peer-to-peer basis. 
 
-### Escrow
+### 5.2.1 Escrow
 
 Escrow will hold funds until the buyer and seller agree the goods were delivered or a dispute is raised and decided. To ensure good cash flow for sellers, escrow will only be used for unproven sellers. To remove the escrow restriction, a seller needs to obtain favourable votes from 10 buyers during a one month period, and the buyers need to non-escrow buyers themselves.
 
-### Supervision
+### 5.2.2 Supervision
 
 Supervision is how Zillerium maintains insurance for transactions. A seller may obtain supervision and be required to pay a negotiated fee to the supervisor. Supervision is not required but it may improve buying confidence. 
 
 A supervisor is liable for a claim is the seller defaults on the transaction. 
 
-### Private Profile
+### 5.2.3 Private Profile
 
 The Seller defines their selling sector, locality, normal price ranges, and language for information only purposes. Zillerium will try and match a seller's profile with a buyer's choice. Also inconsistent selling may be a signal the seller's account was hacked. 
 
-### Cross-border Trade
+### 5.2.4 Cross-border Trade
 
 Sellers may only sell in their own jurisdiction, eg country, unless they achieve a cross-border selling status. This is achieved in the same escrow is lifted. They would need to sell on a supervised basis for cross-border transactions until such time 10 buyers under those transactions all vote that the seller can be trusted for cross-border trade.
 
-### Badges
+### 5.2.5 Badges
 
 New sellers have to sell under escrow conditions. This may be lifted after buyer votes are obtained. Sellers have the option of supervision.
 
-## Buying Goods
+## 5.3 Buying Goods
 
 Buyers have a similar badge accreditation to sellers. Buyers start needing an escrow service and then after a fixed 10 trades (no voting), the restriction is lifted. This is to protect inexperienced buyers. Buyers may be supervised for large value transactions (eg buying a car).   
 
 # 6.0 Disputes
+
+## 6.1 Dispute Overview
 
 A sales transaction is between the buyer and the seller. Zillerium itself is not a party to the sales contract. The sale may be made under the following conditions:
 
@@ -169,25 +144,25 @@ A sales transaction is between the buyer and the seller. Zillerium itself is not
 
 A dispute may be raised by either party or both parties within a time limit (30 days) of the sales transaction completing.
 
-## Dispute Resolution
+## 6.2 Dispute Resolution
 
 When a dispute is raised, 3 trusted buyers and 2 trusted sellers are convened via a random electronic process. Zillerium will choose buyers and sellers matching the horizontal badges of the badges to the buyer and seller in the original transaction or as close as is possible.
 
 The dispute resolvers will vote on the case and a binding decision is reached. A decision is published.
 
-## Supervised Transaction
+## 6.3 Supervised Transaction
 
 If a supervisor was present in the transaction then the dispute action is against the original buyer/seller and their supervisor. 
 
-## Enforcement
+## 6.4 Enforcement
 
 The losing party will need to pay compensation to cover the other's loss. This will be buyer or seller. If a supervisor oversaw the transaction, the supervisor will be an insurer of the transaction and pay compensation if the buyer or seller refused.
 
-## Refusal to Pay
+## 6.5 Refusal to Pay
 
 If the losing party refuses to pay within 7 days then their rights to buy and sell may be downgraded or removed. This will be for a second panel to decide of trusted buyers and sellers (3 buyers and 2 sellers). The penalty will be proportionate to the breach of contract.
 
-## Appeal
+## 6.6 Appeal
 
 A tribunal may be convened to hear an appeal. It will consist of 3 members taken at random all of trusted status. They will all need to have badges to hear appeals. That will require them to pass tests set by Zillerium to test basic legal principles. Zillerium will also provide free courses for such materials. They will include legal principles such as proportionality and consistency. 
 
@@ -195,7 +170,7 @@ The appealing party will produce a document and they may cite earlier and simila
 
   
 
-## Illegal Trade
+## 6.7 Illegal Trade
 
 Only goods accepted by the community as allowed to be sold. If goods which are unacceptable are placed for sale, a member may raise an alert. Following an alert, 3 appeal level members will hear the case and decide on the suitability of the product. The decision is published. It is subject to appeal.
 
@@ -215,7 +190,7 @@ A vote improves the reputation of the buyer who votes. There a no token for voti
 
 # 8.0 Tokens
 
-## Creation of Tokens
+## 8.1 Creation of Tokens
 
 Tokens are rewards for using Zillerium. There are the following ways to earn tokens:
 
@@ -223,14 +198,14 @@ Tokens are rewards for using Zillerium. There are the following ways to earn tok
 2. Sell Goods.
 3. Author a review of a seller or goods which is useful in affecting a buying decision of another buyer.
 
-## Benefit of Tokens
+## 8.2 Benefit of Tokens
 
 All token holders receive a pro-rated monthly payment from Zillerium. Zillerium has funds from its commercial activities such as charging for transactions.
 
 
 # 9.0 Community Actions
 
-## Voting
+## 9.1 Voting
 
 Zillerium is self-governed and hence new languages or localities may be added by a vote. A proposal would be added and seconded and then a quorum of trusted voters need to pass the change. 
 
@@ -238,13 +213,13 @@ Zillerium is self-governed and hence new languages or localities may be added by
 
 Badges are behaviour based and they vertical or horizontal. A badge is attached to a member reputation identity and it may be seen by third parties to Zillerium. Vertical badges imply a level of trust; horizontal ones are more descriptive in nature. 
 
-## Cross-border Sales
+## 10.1 Cross-border Sales
 
 Sellers may only sell in their own jurisdiction, eg country, unless they achieve a cross-border selling status. This is achieved in the same escrow is lifted. They would need to sell on a supervised basis for cross-border transactions until such time 10 buyers under those transactions all vote that the seller can be trusted for cross-border trade.
 
 
 
-### Vertical Badges (Public)
+## 10.2 Vertical Badges (Public)
 
 Vertical badges assign a level of trust and privilege to a member and are visible to all parties.
   
@@ -261,7 +236,7 @@ Rights to Buy|Rights to Sell
 Trusted Buyer|Trusted Seller
 Supervisor Buyer| Supervisor
 
-### Horizontal Badges (Private)
+## 10.3 Horizontal Badges (Private)
 
 Horizontal badges describe member characteristics and are used to match member preferences and to monitor unusual behaviour (which could indicate the account was compromised). 
 
