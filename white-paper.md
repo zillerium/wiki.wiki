@@ -112,11 +112,17 @@ Escrow will hold funds until the buyer and seller agree the goods were delivered
 
 ### 5.2.2 Supervision
 
-Supervision is how Zillerium maintains insurance for transactions. A seller may obtain supervision and be required to pay a negotiated fee to the supervisor. Supervision is not required but it may improve buying confidence. 
+Supervision is how Zillerium maintains security and safety. For the seller, the supervisor is a member who insures the transaction. For the buyer, a supervisor guarantees the payment to the seller. 
 
-A supervisor is liable for a claim if the seller defaults on the transaction. A member may only reach a supervisor status when they have sufficient trade to ensure any decision could be settled. A supervisor status is available when the previous transactions in the last month combined would be 100 times the transaction value the supervisor is ensuring. 
+For the seller, a supervised transaction may improve buyer confidence. Disputes would be made against the supervisor and if settled in the buyer's favour would be paid more easily than if the seller had to pay.
 
-At any one time, a supervisor may have an outstanding liability of up to 10% of their last month's transactions. A liability is outstanding for 30 days after a transaction completes.
+For the buyer, a supervised transaction may add to the seller's confidence. There could be several reasons for supervising a buying transaction such as buyer who has a poor reputation. Some buyers on current platforms even get banned because they return too many goods. Some people are so hard to please, that additional security is needed when trading with them.
+
+A supervisor status is achieved as follows:
+
+1. Trade in the preceding month were at least 100 times the amount being insured or guaranteed.
+2. The Supervisor may not have liability outstanding of more than 10% of their previous month's trade.
+3. Liability is outstanding for 30 days.
 
 ![Supervision](https://s11.postimg.org/5m7qbjagj/supervision.png)
 
