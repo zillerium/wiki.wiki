@@ -9,12 +9,19 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
 [2.0 Purpose of Zillerium](#purpose) 
 
 [3.0 Zillerium Implementation](#implementation) 
+
 [4.0 Components Zillerium](#components)
+
 [5.0 Functions in Zillerium](#functions) 
+
 [6.0 Disputes](#disputes)
+
 [7.0 Reviews](#reviews)
+
 [8.0 Tokens](#tokens)
+
 [9.0 Actions](#actions)
+
 [10.0 Badges](#badges)
  
 
