@@ -14,9 +14,6 @@ Zillerium is borderless peer-to-peer e-commerce ecosystem which completes on a s
 
 Features:
 
-
-
-
 1. Payment for goods made in a cryptocurrency accepted by the buyer and seller.
 2. Zillerium Tokens are awarded to buyers and sellers when a sale of goods contract is completed.
 3. Buyers may write reviews after buying goods. These reviews earn tokens for the author when other buyers also who had purchased goods find the reviews useful. 
@@ -99,24 +96,43 @@ Buyers have a similar badge accreditation to sellers. Buyers start needing an es
 
 # Disputes
 
-Completion of a Sale
-A sale of goods contract is formed when a buyer offers to buy an item for sale and the seller accepts the offer. The Buyer makes a bitcoin payment to the Seller. 
+A sales transaction is between the buyer and the seller. Zillerium itself is not a party to the sales contract. The sale may be made under the following conditions:
 
+1. No Escrow (both parties).
+2. Escrow (at least one party).
+3. Supervised (at least one party).
 
-The Buyer earns reputation tokens when the purchase is completed and the Seller too earns tokens. 
+A dispute may be raised by either party or both parties within a time limit (30 days) of the sales transaction completing.
 
+## Dispute Resolution
 
-Dispute
-If the Seller fails to deliver the contracted item or the Buyer fails to return an item after requesting a refund, then the dispute is resolved by a consensus on a panel convened on the platform. 5 people selected at random of a trusted reputation will vote on the transaction. Their decision is binding on the platform.
+When a dispute is raised, 3 trusted buyers and 2 trusted sellers are convened via a random electronic process. Zillerium will choose buyers and sellers matching the horizontal badges of the badges to the buyer and seller in the original transaction or as close as is possible.
 
+The dispute resolvers will vote on the case and a binding decision is reached. A decision is published.
 
-An appeal may be made to the ODR. That is then binding following a judgment. 
+## Supervised Transaction
 
+If a supervisor was present in the transaction then the dispute action is against the original buyer/seller and their supervisor. 
 
+## Enforcement
 
+The losing party will need to pay compensation to cover the other's loss. This will be buyer or seller. If a supervisor oversaw the transaction, the supervisor will be an insurer of the transaction and pay compensation if the buyer or seller refused.
+
+## Refusal to Pay
+
+If the losing party refuses to pay within 7 days then their rights to buy and sell may be downgraded or removed. This will be for a second panel to decide of trusted buyers and sellers (3 buyers and 2 sellers). The penalty will be proportionate to the breach of contract.
+
+## Appeal
+
+A tribunal may be convened to hear an appeal. It will consist of 3 members taken at random all of trusted status. They will all need to have badges to hear appeals. That will require them to pass tests set by Zillerium to test basic legal principles. Zillerium will also provide free courses for such materials. They will include legal principles such as proportionality and consistency. 
+
+The appealing party will produce a document and they may cite earlier and similar cases. 
+
+  
 
 ## Illegal Trade
-Illegal trade is prevented by a member raising an alert which is then placed on a dispute for votes. Only people of a certain reputation ranking may vote. 
+
+Only goods accepted by the community as allowed to be sold. If goods which are unacceptable are placed for sale, a member may raise an alert. Following an alert, 3 appeal level members will hear the case and decide on the suitability of the product. The decision is published. It is subject to appeal.
 
 
 # Reviews
