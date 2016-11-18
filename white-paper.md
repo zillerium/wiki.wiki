@@ -18,7 +18,7 @@ Zillerium is committed to self-governance;  the public blockchain to allow data 
 
 Disputes are managed and decided by trusted members. Zillerium has badges and reputations for members to indicate their standing in the community. 
 
-Zillerium is free to use, and revenues collected from transaction fees are largely paid to members based on the member activities. 
+Zillerium is free to join, and revenues collected from transaction fees are largely paid to members based on the member activities. 
  
 # 2.0 Purpose of Zillerium
 
@@ -35,9 +35,9 @@ Many shopping and review alternatives exist. They are nearly all proprietarily o
 5. The data itself (eg reviews) belongs to the company running the system, and is subject to censorship, removal, amendment at their sole control. 
 6. Conversion rates for sales may be low when products are advertised (1-4%).
 
-Some platforms (eg Goole Shopping) operate a paid listing basis, and some as advertising based. 
+Some platforms (eg Goole Shopping) operate a paid listing basis, and some are advertising based. 
 
-Marketplaces such as eBay charge a percentage fee for concluding a sale (10%) and also fees to list products. This is a significant barrier for many sellers in the reseller market as their profits may be less than 10%. Resellers typically sell branded products and competing resellers buy at similar prices from the controlling brand which causes sellers to trade on small profit margins (due to competition). 
+Marketplaces such as eBay charge a percentage fee for concluding a sale (10%) and also fees to list products. This is a significant barrier for many sellers in the reseller market as their profits may be less than 10%. Resellers typically sell branded products.
 
 Costs are also high in building online stores at marketplace sites because product data is not shared. This means that sellers have to spend time and resources in building data catalogues.  
 
@@ -48,7 +48,7 @@ Zillerium solves many of the barriers and issues which face sellers on tradition
 1. Costs are far lower and most of the profits are returned to members on a community basis.
 2. The platform is self-governed and hence scalable whilst respecting local culture, law and customs.
 3. A large amount of the data is shared and available to anyone.
-4. Any restrictions are imposed due a community decision.
+4. Any restrictions are decided by the community.
 
 ## 2.3 Scope
 
@@ -73,10 +73,10 @@ Zillerium is self-governing but certain principles should form the basis of all 
 
 ## 3.3 Diversity
 
-Diversity is a key concept in Zillerium. There are 6909 languages in the world and 147 jurisdictions. Zillerium will respect different languages, laws, and cultures. This respect may only be found if Zillerium has members from a wide ranging backgrounds.
+Diversity is a key concept in Zillerium. There are 6909 languages in the world and 147 jurisdictions. Zillerium will respect different languages, laws, and cultures. This respect may only be found if Zillerium has members from a diverse background:
 
-1. Disputes will be resolved as far as possible by adjudicators who share a similar language and trading base as he disputed parties. 
-2. Products offensive in a local community will be respected by the Zillerium community, eg Zillerium would not allow beer to be sold in Iran unless Iran wanted such sales. In other words Zillerium is not a black market alternative. 
+1. Disputes will be resolved as far as possible by adjudicators who have commonalities in locality and language with the parties in dispute.
+2. Products unacceptable in a local community should not be sold via Zillerium in that community (eg beer in a country which forbids the sale of beer).
  
 
 # 4.0 Components of Zillerium
@@ -114,7 +114,11 @@ Escrow will hold funds until the buyer and seller agree the goods were delivered
 
 Supervision is how Zillerium maintains insurance for transactions. A seller may obtain supervision and be required to pay a negotiated fee to the supervisor. Supervision is not required but it may improve buying confidence. 
 
-A supervisor is liable for a claim is the seller defaults on the transaction. 
+A supervisor is liable for a claim if the seller defaults on the transaction. A member may only reach a supervisor status when they have sufficient trade to ensure any decision could be settled. A supervisor status is available when the previous transactions in the last month combined would be 100 times the transaction value the supervisor is ensuring. 
+
+At any one time, a supervisor may have an outstanding liability of up to 10% of their last month's transactions. A liability is outstanding for 30 days after a transaction completes.
+
+![Supervision](https://s11.postimg.org/5m7qbjagj/supervision.png)
 
 ### 5.2.3 Private Profile
 
