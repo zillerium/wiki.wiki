@@ -220,7 +220,7 @@ Only goods accepted by the community are allowed to be sold. If goods which are 
 
 Decision|Place of Sale| Place of Buyer|Product|Reason 
 ------------- |:-------------:|  -------------:| -------------:| 
-Delist product and ban|New York:| Iran:| Product offends local customs in Iran
+Delist product and ban|New York| Iran| Product offends local customs in Iran
 
 <a name="reviews"/>
 # 7.0 Reviews
