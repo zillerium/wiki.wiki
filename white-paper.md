@@ -121,10 +121,13 @@ Illegal trade is prevented by a member raising an alert which is then placed on 
 
 # Reviews
 
-When a sale completes the system generates a review key and a voting key to the buyer. A token payment is made to the buyer for completing the sale. 
+Reviews may only be made by a buyer who have received a review key from the seller following a purchase. The review key uniquely identifies the transaction. A review is made onto the public blockchain and is accessible by anyone.
 
+Reviews may receive votes from other buyers who has review keys following their purchases. These new keys entitles the buyers to leave their own reviews too. The vote generates a token payment to the author. This is recognition that the review they authored was useful.
 
-The buyer may leave a review with the review key and the voting key allows the buyer to vote on a review which influenced his buying decision. The buyer earn reputation points when votes are made. The author of the review is rewarded with a token payment when a vote is made.
+A vote improves the reputation of the buyer who votes. There a no token for voting, to discourage buyers voting for the sake of it.
+
+ ![Zillerium Review](https://s17.postimg.org/qppa2ve1b/zilleriumreviewgit_1.png)
 
 
 
