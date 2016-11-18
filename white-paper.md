@@ -1,13 +1,21 @@
 # Zillerium White Paper
 
 Originator: Trevor Oakley, November 2016, Essex, United Kingdom
-
+ 
 ##### Table of Contents  
 [Abstract](#abstract)  
-[Emphasis](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Headers
+[Introduction](#introduction)  
+[Purpose of Zillerium](#purpose) 
+[Zillerium Implementation](#implementation) 
+[Components Zillerium](#components) 
+[Functions in Zillerium](#functions) 
+[Disputes](#disputes)
+[Reviews](#reviews)
+[Tokens](#tokens)
+[Reviews](#reviews)
+[Actions](#actions)
+[Badges](#badges)
+ 
 
 <a name="abstract"/>
 # Abstract
@@ -15,7 +23,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
 Zillerium is a self-governing blockchain peer-to-peer e-commerce ecosystem. Buyers and sellers join Zillerium to buy and sell goods; or to contribute to the community in another way.
   
 
-
+<a name="introduction"/>
 # 1.0 Introduction
 
 Zillerium has been designed to promote trade globally, reduce fees to sellers, widen choice, and to allow a publicly owned system to develop. Zillerium operates in competition to established marketplaces such as eBay. 
@@ -28,6 +36,7 @@ Disputes are managed and decided by trusted members. Zillerium has badges and re
 
 Zillerium is free to join, and revenues collected from transaction fees are largely paid to members based on the member activities. 
  
+<a name="purpose"/>
 # 2.0 Purpose of Zillerium
 
 Zillerium is designed to be a credible alternative to well known private systems which today allow buyers and sellers to trade. 
@@ -62,6 +71,7 @@ Zillerium solves many of the barriers and issues which face sellers on tradition
 
 Zillerium is completely global in nature. There is no emphasis to a particular country, legal system, set of customs, or culture. Local practices should be observed so that Zillerium does not cause offence to a particular community. 
 
+<a name="implementation"/>
 # 3.0 Zillerium Implementation 
 
 ## 3.1 Ecosystem Design
@@ -86,7 +96,7 @@ Diversity is a key concept in Zillerium. There are 6909 languages in the world a
 1. Disputes will be resolved as far as possible by adjudicators who have commonalities in locality and language with the parties in dispute.
 2. Products unacceptable in a local community should not be sold via Zillerium in that community (eg beer in a country which forbids the sale of beer).
  
-
+<a name="components"/>
 # 4.0 Components of Zillerium
 
 
@@ -104,6 +114,7 @@ Dispute Decisions| Decisions details.
   Profiles| Buyer and Seller profiles.
    Token Payments| Token Payments.
 
+<a name="functions"/>
 # 5.0 Functions in Zillerium
 
 ## 5.1 Join
@@ -151,7 +162,7 @@ If they get 10 votes in a month period to lift the restriction, it will be lifte
 
 Badges indicate the status of a member and their rights.
   
-
+<a name="disputes"/>
 # 6.0 Disputes
 
 ## 6.1 Dispute Overview
@@ -195,7 +206,7 @@ The appealing party will produce a document and they may cite earlier and simila
 
 Only goods accepted by the community as allowed to be sold. If goods which are unacceptable are placed for sale, a member may raise an alert. Following an alert, 3 appeal level members will hear the case and decide on the suitability of the product. The decision is published. It is subject to appeal.
 
-
+<a name="reviews"/>
 # 7.0 Reviews
 
 Reviews may only be made by a buyer who has received a review key from the seller following a purchase. The review key uniquely identifies the transaction. A review is made onto the public blockchain and is accessible by anyone.
@@ -208,7 +219,7 @@ A vote improves the reputation of the buyer who votes. There a no token for voti
 
  
 
-
+<a name="tokens"/>
 # 8.0 Tokens
 
 ## 8.1 Creation of Tokens
@@ -223,13 +234,13 @@ Tokens are rewards for using Zillerium. There are the following ways to earn tok
 
 All token holders receive a pro-rated monthly payment from Zillerium. Zillerium has funds from its commercial activities such as charging for transactions.
 
-
+<a name="actions"/>
 # 9.0 Community Actions
 
 ## 9.1 Voting
 
 Zillerium is self-governed and hence new languages or localities may be added by a vote. A proposal would be added and seconded and then a quorum of trusted voters need to pass the change. 
-
+<a name="badges"/>
 # 10.0 Badges
 
 Badges are behaviour based and they vertical or horizontal. A badge is attached to a member reputation identity and it may be seen by third parties to Zillerium. Vertical badges imply a level of trust; horizontal ones are more descriptive in nature. 
