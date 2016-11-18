@@ -2,13 +2,13 @@
 
 Originator: Trevor Oakley, October 2016, Essex, United Kingdom
 
-# ABSTRACT
+# Abstract
 
 Zillerium is a self-governing blockchain peer-to-peer e-commerce ecosystem. Buyers and sellers join Zillerium to buy and sell goods.
   
 
 
-# INTRODUCTION
+# 1.0 Introduction
 
 Zillerium is borderless peer-to-peer e-commerce ecosystem which completes on a sale of goods. It is built on the blockchain.
 
@@ -23,7 +23,7 @@ Features:
 7. Disputes are resolved by a peer-to-peer resolution process.
 8. Ecosystem changes are subject to peer-to-peer approval.
   
-# Purpose of Zillerium
+# 2.0 Purpose of Zillerium
 
 Zillerium is designed to be a credible alternative to well known private systems which today allow buyers and sellers to trade. 
 
@@ -53,7 +53,7 @@ Zillerium solves many of the barriers and issues which face sellers on tradition
 
 
 
-# Characteristics of Zillerium
+# 3.0 Characteristics of Zillerium
 
 ## Reputation Blockchain
 
