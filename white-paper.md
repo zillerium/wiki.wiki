@@ -216,7 +216,11 @@ The appealing party will produce a document and they may cite earlier and simila
 
 ## 6.7 Illegal Trade
 
-Only goods accepted by the community as allowed to be sold. If goods which are unacceptable are placed for sale, a member may raise an alert. Following an alert, 3 appeal level members will hear the case and decide on the suitability of the product. The decision is published. It is subject to appeal.
+Only goods accepted by the community are allowed to be sold. If goods which are unacceptable are placed for sale, a member may raise an alert. Following an alert, 3 appeal level members will hear the case and decide on the suitability of the product. The decision is published. It is subject to appeal. An example decision:
+
+Decision|Place of Sale| Place of Buyer|Product|Reason 
+------------- |:-------------:|  -------------:| -------------:| 
+Delist product and ban|New York:| Iran:| Product offends local customs in Iran
 
 <a name="reviews"/>
 # 7.0 Reviews
