@@ -7,8 +7,9 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
 [1.0 Introduction](#introduction)  
 
 [2.0 Purpose of Zillerium](#purpose) 
-
   [2.1 Alternatives](#alternatives)
+  [2.2 Zillerium Uniqueness](#uniqueness)
+  [2.3 Scope](#scope)
 
 [3.0 Zillerium Implementation](#implementation) 
 
@@ -69,6 +70,7 @@ Marketplaces such as eBay charge a percentage fee for concluding a sale (10%) an
 
 Costs are also high in building online stores at marketplace sites because product data is not shared. This means that sellers have to spend time and resources in building data catalogues.  
 
+<a name="uniqueness"/>
 ## 2.2 Zillerium Uniqueness
 
 Zillerium solves many of the barriers and issues which face sellers on traditional platforms. 
@@ -78,6 +80,7 @@ Zillerium solves many of the barriers and issues which face sellers on tradition
 3. A large amount of the data is shared and available to anyone.
 4. Any restrictions are decided by the community.
 
+<a name="scope"/>
 ## 2.3 Scope
 
 Zillerium is completely global in nature. There is no emphasis to a particular country, legal system, set of customs, or culture. Local practices should be observed so that Zillerium does not cause offence to a particular community. 
