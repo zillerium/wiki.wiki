@@ -29,7 +29,7 @@ Zillerium is designed to be a credible alternative to well known private systems
 
 ## Alternatives
 
-Many shopping and review alternatives exist. They are nearly all proprietarily owned. A proprietary system has the following characteristics:
+Many shopping and review alternatives exist. They are nearly all proprietarily owned. One or more of the following characteristics apply to many of the proprietary systems presently in operation:
 
 1. Fees and costs are determined solely by the executives of the system.
 2. What may be sold is determined solely by the executives of the system.
@@ -38,9 +38,11 @@ Many shopping and review alternatives exist. They are nearly all proprietarily o
 5. The data itself (eg reviews) belongs to the company running the system, and is subject to censorship, removal, amendment at their sole control. 
 6. Conversion rates for sales may be low when products are advertised (1-4%).
 
-The high fees (eg 10%) are a significant barrier for many sellers who operate on small profit margins due to market competition. This barrier may stop sellers selling their goods. 
+Some platforms (eg Goole Shopping) operate a paid listing basis, and some as advertising based. 
 
-Also the costs to building an online shop is high as data is not shared. In the reseller market (eg branded goods) the same products are sold by several different sellers and hence sharing product data would drastically reduce seller costs.   
+Marketplaces such as eBay charge a percentage fee for concluding a sale (10%) and also fees to list products. This is a significant barrier for many sellers in the reseller market as their profits may be less than 10%. Resellers typically sell branded products and competing resellers buy at similar prices from the controlling brand which causes sellers to trade on small profit margins (due to competition). 
+
+Costs are also high in building online stores at marketplace sites because product data is not shared. This means that sellers have to spend time and resources in building data catalogues.  
 
 ## Zillerium Uniqueness
 
@@ -52,11 +54,42 @@ Zillerium solves many of the barriers and issues which face sellers on tradition
 
 # 3.0 Zillerium Implementation 
 
-Zillerium is implemented on the blockchain as follows:
+## Ecosystem Design
 
-![Ecosystem](https://s11.postimg.org/825d7ohxv/zilleriumecosystem_1.png)
+Zillerium is implemented on the blockchain and this causes a large amount of data to be shared. This sharing of data will allow seller costs to be reduced significantly and for new applications to be built to provide analysis of decisions, reviews, and contract sales. 
 
-# 4.0 Characteristics of Zillerium
+![ecosystem](https://s14.postimg.org/839pgcu4x/zilleriumecosystem_2.png)
+
+## Operating Principles
+
+Zillerium is self-governing but certain principles should form the basis of all transactions, this is similar to a constitution:
+
+1. Local laws, culture, and customs should be respected.
+2. Trade should be as free and fair as possible.
+3. A large part of profits generated will be distributed to the members. 
+4. Zillerium needs to always maintain diversity.
+
+## Diversity
+
+Diversity is a key concept in Zillerium. There are 6909 languages in the world and 147 jurisdictions. Zillerium will respect different languages, laws, and cultures. This respect may only be found if Zillerium has members from a wide ranging backgrounds.
+
+1. Disputes will be resolved as far as possible by adjudicators who share a similar language and trading base as he disputed parties. 
+2. Products offensive in a local community will be respected by the Zillerium community, eg Zillerium would not allow beer to be sold in Iran unless Iran wanted such sales. In other words Zillerium is not a black market alternative. 
+ 
+
+# 4.0 Components of Zillerium
+
+## Sales Ledger
+
+This is a ledger of all the sales transactions showing the products, prices, buyer, seller, and date.
+
+## Product Ledger
+
+This is a ledger of the products available for sale, showing descriptions, image references, categories, and manufacturer name.
+
+## Dispute Ledger
+
+This is a ledger of all the decisions regarding disputes; including buyer and seller details; nature of the dispute; 
 
 ## Reputation Blockchain
 
@@ -91,7 +124,7 @@ A member profile links their badges to their trading history.
 
 Zillerium will store a blockchain of language used (currently 6909 languages[2] are spoken in the world). New languages will be added by a consensus vote
  
-# Functions in Zillerium
+# 5.0 Functions in Zillerium
 
 ## Join
 
@@ -127,7 +160,7 @@ New sellers have to sell under escrow conditions. This may be lifted after buyer
 
 Buyers have a similar badge accreditation to sellers. Buyers start needing an escrow service and then after a fixed 10 trades (no voting), the restriction is lifted. This is to protect inexperienced buyers. Buyers may be supervised for large value transactions (eg buying a car).   
 
-# Disputes
+# 6.0 Disputes
 
 A sales transaction is between the buyer and the seller. Zillerium itself is not a party to the sales contract. The sale may be made under the following conditions:
 
@@ -168,7 +201,7 @@ The appealing party will produce a document and they may cite earlier and simila
 Only goods accepted by the community as allowed to be sold. If goods which are unacceptable are placed for sale, a member may raise an alert. Following an alert, 3 appeal level members will hear the case and decide on the suitability of the product. The decision is published. It is subject to appeal.
 
 
-# Reviews
+# 7.0 Reviews
 
 Reviews may only be made by a buyer who have received a review key from the seller following a purchase. The review key uniquely identifies the transaction. A review is made onto the public blockchain and is accessible by anyone.
 
@@ -181,7 +214,7 @@ A vote improves the reputation of the buyer who votes. There a no token for voti
  
 
 
-# Tokens
+# 8.0 Tokens
 
 ## Creation of Tokens
 
@@ -196,7 +229,7 @@ Tokens are rewards for using Zillerium. There are the following ways to earn tok
 All token holders receive a pro-rated monthly payment from Zillerium. Zillerium has funds from its commercial activities such as charging for transactions.
 
 
-# Community Actions
+# 9.0 Community Actions
 
 ## Voting
 
@@ -206,7 +239,7 @@ Zillerium is self-governed and hence new languages or localities may be added by
 
 To improve security and confidence a seller or buyer may be supervised by are more highly rated member. This would be done on the basis of a transaction fee and the supervised party would guarantee (i.e. insure the transaction). 
 
-# Badges
+# 10.0 Badges
 
 Badges are behaviour based and they vertical or horizontal. A badge is attached to a member reputation identity and it may be seen by third parties to Zillerium. Vertical badges imply a level of trust; horizontal ones are more descriptive in nature. 
 
@@ -247,49 +280,7 @@ Locality L|Locality L
 Language Z|Language Z
 Supervised by Buyer B| Supervised by Seller S
 
-
-
-
-
-Advice Articles
-Members are allowed to write and publish articles about goods which explain available products and recommendations. The articles may be upvoted by members and hence reputation points and tokens are earned. 
-Zillerium Platform Components
-
-
-Smart Contract
-
-
-Remittance
-
-
-Transaction Profile
-
-
-Cross Border Approvals
-Sellers of 
-
-
-Financials
-
-
-Transaction Fee
-The Seller is charged a transaction fee when the goods are sold and this is taken directly from the sale price. This is set as a percentage of the sale price. 
-
-
-VAT & Sales Tax
-The applicable tax will be shown according to a buyer/seller transaction profile. The seller may setup the tax rates for a buyer subject to certain conditions such as shipping address. The seller would have a default transaction profile for all transactions but he has options to assign a special profile for a particular buyer. 
-
-
-Tax rates depend a large number of factors such as  disability, locations, type of goods, and how the goods are moved. The tax position would be determined by the buyer and the seller.
-
-
-
-
-The Buyer and Seller will agree the applicable tax rates for the sale. Tax rates depend on numerous factors such as disability, locations, type of goods, and how the goods are moved. It also depends on the tax credentials of the respective parties. 
-
- 
-
-User Experience
+  
 
 ## References
 
