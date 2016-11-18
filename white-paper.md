@@ -7,6 +7,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
 [1.0 Introduction](#introduction)  
 
 [2.0 Purpose of Zillerium](#purpose) 
+    [2.1 Alternatives](#alternatives)
 
 [3.0 Zillerium Implementation](#implementation) 
 
@@ -49,6 +50,7 @@ Zillerium is free to join, and revenues collected from transaction fees are larg
 
 Zillerium is designed to be a credible alternative to well known private systems which today allow buyers and sellers to trade. 
 
+<a name="alternatives"/>
 ## 2.1 Alternatives
 
 Many shopping and review alternatives exist. They are nearly all proprietarily owned. One or more of the following characteristics apply to many of the proprietary systems presently in operation:
