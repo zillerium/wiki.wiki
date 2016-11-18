@@ -50,10 +50,13 @@ Zillerium solves many of the barriers and issues which face sellers on tradition
 2. The platform is self-governed and hence scalable whilst respecting local culture, law and customs.
 3. A large amount of the data is shared and available to anyone.
 
+# 3.0 Zillerium Implementation 
 
+Zillerium is implemented on the blockchain as follows:
 
+![Ecosystem](https://s17.postimg.org/q197wjq2n/zilleriumecosystem.png)
 
-# 3.0 Characteristics of Zillerium
+# 4.0 Characteristics of Zillerium
 
 ## Reputation Blockchain
 
