@@ -10,24 +10,21 @@ Zillerium is a self-governing blockchain peer-to-peer e-commerce ecosystem. Buye
 
 # 1.0 Introduction
 
-Zillerium is borderless peer-to-peer e-commerce ecosystem which completes on a sale of goods. It is built on the blockchain.
+Zillerium has been designed to promote trade globally, reduce fees to sellers, widen choice, and to allow a publicly owned system to develop. Zillerium operates in competition to established marketplaces such as eBay. 
 
-Features:
+Goods are bought and sold in existing cryptocurrencies and subject to fees paid to Zillerium. Members may earn tokens from trading, and engaging in community based activities. Tokens entitle members to be paid a portion of Zillerium liquid funds on a monthly basis. 
 
-1. Payment for goods made in a cryptocurrency accepted by the buyer and seller.
-2. Zillerium Tokens are awarded to buyers and sellers when a sale of goods contract is completed.
-3. Buyers may write reviews after buying goods. These reviews earn tokens for the author when other buyers also who had purchased goods find the reviews useful. 
-4. Buyers and Sellers may be supervised which provides additional safety.
-5. The transaction may be subject to escrow conditions.
-6. A series of badges define what activities are permitted.
-7. Disputes are resolved by a peer-to-peer resolution process.
-8. Ecosystem changes are subject to peer-to-peer approval.
-  
+Zillerium is committed to self-governance;  the public blockchain to allow data sharing; diversity; and respecting local laws, customs, and culture. Zillerium is not a black market alternative. Goods offensive to local communities should not be sold.
+
+Disputes are managed and decided by trusted members. Zillerium has badges and reputations for members to indicate their standing in the community. 
+
+Zillerium is free to use, and revenues collected from transaction fees are largely paid to members based on the member activities. 
+ 
 # 2.0 Purpose of Zillerium
 
 Zillerium is designed to be a credible alternative to well known private systems which today allow buyers and sellers to trade. 
 
-## Alternatives
+## 2.1 Alternatives
 
 Many shopping and review alternatives exist. They are nearly all proprietarily owned. One or more of the following characteristics apply to many of the proprietary systems presently in operation:
 
@@ -44,23 +41,28 @@ Marketplaces such as eBay charge a percentage fee for concluding a sale (10%) an
 
 Costs are also high in building online stores at marketplace sites because product data is not shared. This means that sellers have to spend time and resources in building data catalogues.  
 
-## Zillerium Uniqueness
+## 2.2 Zillerium Uniqueness
 
 Zillerium solves many of the barriers and issues which face sellers on traditional platforms. 
 
 1. Costs are far lower and most of the profits are returned to members on a community basis.
 2. The platform is self-governed and hence scalable whilst respecting local culture, law and customs.
 3. A large amount of the data is shared and available to anyone.
+4. Any restrictions are imposed due a community decision.
+
+## 2.3 Scope
+
+Zillerium is completely global in nature. There is no emphasis to a particular country, legal system, set of customs, or culture. Local practices should be observed so that Zillerium does not cause offence to a particular community. 
 
 # 3.0 Zillerium Implementation 
 
-## Ecosystem Design
+## 3.1 Ecosystem Design
 
 Zillerium is implemented on the blockchain and this causes a large amount of data to be shared. This sharing of data will allow seller costs to be reduced significantly and for new applications to be built to provide analysis of decisions, reviews, and contract sales. 
 
 ![ecosystem](https://s14.postimg.org/839pgcu4x/zilleriumecosystem_2.png)
 
-## Operating Principles
+## 3.2 Operating Principles
 
 Zillerium is self-governing but certain principles should form the basis of all transactions, this is similar to a constitution:
 
@@ -69,7 +71,7 @@ Zillerium is self-governing but certain principles should form the basis of all 
 3. A large part of profits generated will be distributed to the members. 
 4. Zillerium needs to always maintain diversity.
 
-## Diversity
+## 3.3 Diversity
 
 Diversity is a key concept in Zillerium. There are 6909 languages in the world and 147 jurisdictions. Zillerium will respect different languages, laws, and cultures. This respect may only be found if Zillerium has members from a wide ranging backgrounds.
 
@@ -79,17 +81,13 @@ Diversity is a key concept in Zillerium. There are 6909 languages in the world a
 
 # 4.0 Components of Zillerium
 
-## Sales Ledger
 
-This is a ledger of all the sales transactions showing the products, prices, buyer, seller, and date.
-
-## Product Ledger
-
-This is a ledger of the products available for sale, showing descriptions, image references, categories, and manufacturer name.
-
-## Dispute Ledger
-
-This is a ledger of all the decisions regarding disputes; including buyer and seller details; nature of the dispute; 
+Ledger|Description| 
+------------- |:-------------:|  
+Sales Ledger| This is a ledger of all the sales transactions showing the products, prices, buyer, seller, and date.
+Product Ledger| This is a ledger of the products available for sale, showing descriptions, image references, categories, and manufacturer name.
+Dispute Ledger| This is a ledger of all the decisions regarding disputes; including buyer and seller details; nature of the dispute.
+  
 
 ## Reviews Ledger
 
@@ -235,10 +233,6 @@ All token holders receive a pro-rated monthly payment from Zillerium. Zillerium 
 ## Voting
 
 Zillerium is self-governed and hence new languages or localities may be added by a vote. A proposal would be added and seconded and then a quorum of trusted voters need to pass the change. 
-
-## Supervised Trading
-
-To improve security and confidence a seller or buyer may be supervised by are more highly rated member. This would be done on the basis of a transaction fee and the supervised party would guarantee (i.e. insure the transaction). 
 
 # 10.0 Badges
 
