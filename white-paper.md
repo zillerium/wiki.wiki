@@ -102,21 +102,24 @@ Dispute Decisions| Decisions details.
 
 Joining Zillerium is achieved by a prospective member confirming their identity with an identity service such as ShoCard[3] and submitting an application to Zillerium.
 
-## 5.2 Selling Goods
-
-Zillerium is designed so that sellers may sell goods on a peer-to-peer basis. 
-
-### 5.2.1 Escrow
+## 5.1 Escrow Transactions
 
 Escrow will hold funds until the buyer and seller agree the goods were delivered or a dispute is raised and decided. To ensure good cash flow for sellers, escrow will only be used for unproven sellers. To remove the escrow restriction, a seller needs to obtain favourable votes from 10 buyers during a one month period, and the buyers need to non-escrow buyers themselves.
 
-### 5.2.2 Supervision
+## 5.2 Supervision
+
 
 Supervision is how Zillerium maintains security and safety. For the seller, the supervisor is a member who insures the transaction. For the buyer, a supervisor guarantees the payment to the seller. 
 
+### 5.2.1 Selling
+
 For the seller, a supervised transaction may improve buyer confidence. Disputes would be made against the supervisor and if settled in the buyer's favour would be paid more easily than if the seller had to pay.
 
+### 5.2.2 Buying
+
 For the buyer, a supervised transaction may add to the seller's confidence. There could be several reasons for supervising a buying transaction such as buyer who has a poor reputation. Some buyers on current platforms even get banned because they return too many goods. Some people are so hard to please, that additional security is needed when trading with them.
+
+### 5.2.3 Summary
 
 A supervisor status is achieved as follows:
 
@@ -126,21 +129,20 @@ A supervisor status is achieved as follows:
 
 ![Supervision](https://s11.postimg.org/5m7qbjagj/supervision.png)
 
-### 5.2.3 Private Profile
+### 5.3 Profile
 
-The Seller defines their selling sector, locality, normal price ranges, and language for information only purposes. Zillerium will try and match a seller's profile with a buyer's choice. Also inconsistent selling may be a signal the seller's account was hacked. 
+The member defines their normal buying and selling; locality; and language in a profile. Buying and selling profiles are matched where possible. 
 
-### 5.2.4 Cross-border Trade
+### 5.4 Cross-border Trade
 
-Sellers may only sell in their own jurisdiction, eg country, unless they achieve a cross-border selling status. This is achieved in the same escrow is lifted. They would need to sell on a supervised basis for cross-border transactions until such time 10 buyers under those transactions all vote that the seller can be trusted for cross-border trade.
+Sellers and buyers are by default limited to trade within their own jurisdiction, eg country.
 
-### 5.2.5 Badges
+If they get 10 votes in a month period to lift the restriction, it will be lifted and stay lifted unless a dispute decision requires than it is imposed again. 
 
-New sellers have to sell under escrow conditions. This may be lifted after buyer votes are obtained. Sellers have the option of supervision.
+### 5.5 Badges
 
-## 5.3 Buying Goods
-
-Buyers have a similar badge accreditation to sellers. Buyers start needing an escrow service and then after a fixed 10 trades (no voting), the restriction is lifted. This is to protect inexperienced buyers. Buyers may be supervised for large value transactions (eg buying a car).   
+Badges indicate the status of a member and their rights.
+  
 
 # 6.0 Disputes
 
@@ -148,8 +150,8 @@ Buyers have a similar badge accreditation to sellers. Buyers start needing an es
 
 A sales transaction is between the buyer and the seller. Zillerium itself is not a party to the sales contract. The sale may be made under the following conditions:
 
-1. No Escrow (both parties).
-2. Escrow (at least one party).
+1. No Escrow.
+2. Escrow.
 3. Supervised (at least one party).
 
 A dispute may be raised by either party or both parties within a time limit (30 days) of the sales transaction completing.
@@ -162,15 +164,16 @@ The dispute resolvers will vote on the case and a binding decision is reached. A
 
 ## 6.3 Supervised Transaction
 
-If a supervisor was present in the transaction then the dispute action is against the original buyer/seller and their supervisor. 
+If a supervisor was present in the transaction then they are liable to settle any decision made from the dispute.
 
-## 6.4 Enforcement
+## 6.4 Right to be Heard
 
-The losing party will need to pay compensation to cover the other's loss. This will be buyer or seller. If a supervisor oversaw the transaction, the supervisor will be an insurer of the transaction and pay compensation if the buyer or seller refused.
+The dispute panel may ask for an interactive session in skype or a similar environment to discuss a case involving large sums of money (comparatively speaking, ie a large sum of money in Africa may not be large in the USA).
 
-## 6.5 Refusal to Pay
+## 6.5 Enforcement
 
-If the losing party refuses to pay within 7 days then their rights to buy and sell may be downgraded or removed. This will be for a second panel to decide of trusted buyers and sellers (3 buyers and 2 sellers). The penalty will be proportionate to the breach of contract.
+The member is expected to pay according to a decision. If they fail to observe the decision, the supervisor will be asked to pay. If they have no supervisor and the member refuses to comply to a final decision then the member's name is entered into a default ledger. This may affect that person's trade.
+
 
 ## 6.6 Appeal
 
