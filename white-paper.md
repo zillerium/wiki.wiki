@@ -23,6 +23,35 @@ Features:
 7. Disputes are resolved by a peer-to-peer resolution process.
 8. Ecosystem changes are subject to peer-to-peer approval.
   
+# Purpose of Zillerium
+
+Zillerium is designed to be a credible alternative to well known private systems which today allow buyers and sellers to trade. 
+
+## Alternatives
+
+Many shopping and review alternatives exist. They are nearly all proprietarily owned. A proprietary system has the following characteristics:
+1. Fees and costs are determined solely by the executives of the system.
+2. What may be sold is determined solely by the executives of the system.
+3. They are expensive to use. 
+4. They operate on a profit basis. There is no community connection.
+5. The data itself (eg reviews) belongs to the company running the system, and is subject to censorship, removal, amendment at their sole control. 
+6. Conversion rates for sales may be low when products are advertised (1-4%).
+
+The high fees (eg 10%) are a significant barrier for many sellers who operate on small profit margins due to market competition. This barrier may stop sellers selling their goods. 
+
+Also the costs to building an online shop is high as data is not shared. In the reseller market (eg branded goods) the same products are sold by several different sellers and hence sharing product data would drastically reduce seller costs.   
+
+## Zillerium Uniqueness
+
+Zillerium solves many of the barriers and issues which face sellers on traditional platforms. 
+
+1. Costs are far lower and most of the profits are returned to members on a community basis.
+2. The platform is self-governed and hence scalable whilst respecting local culture, law and customs.
+3. A large amount of the data is shared and available to anyone.
+
+
+
+
 # Characteristics of Zillerium
 
 ## Reputation Blockchain
