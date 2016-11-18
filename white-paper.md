@@ -232,7 +232,7 @@ Reviews may receive votes from other buyers who has review keys following their 
 A vote improves the reputation of the buyer who votes. There a no token for voting, to discourage buyers voting for the sake of it.
 Example, rate is 1/2 token per vote:
 
-Review|Votes|Token Earned
+Review|Votes|Tokens Earned
 -------------:| -------------:| -------------:| 
 Product was excellent, it needs high pressure, and a water purifying system to remove minerals. I recommend draining the old water system first.|40| 20
 Product was great|3|1.5
@@ -254,7 +254,11 @@ Tokens are rewards for using Zillerium. There are the following ways to earn tok
 
 ## 8.2 Benefit of Tokens
 
-All token holders receive a pro-rated monthly payment from Zillerium. Zillerium has funds from its commercial activities such as charging for transactions.
+All token holders receive a pro-rated monthly payment from Zillerium (75% of liquid funds). Zillerium has funds from its commercial activities such as charging for transactions.
+
+Liquid Funds|Tokens in Circulation|Payment for each Token
+-------------:| -------------:| -------------:| 
+500 bitcoins|250|0.666666 bitcoins
 
 <a name="actions"/>
 # 9.0 Community Actions
