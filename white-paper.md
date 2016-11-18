@@ -230,6 +230,12 @@ Reviews may only be made by a buyer who has received a review key from the selle
 Reviews may receive votes from other buyers who has review keys following their purchases. These new keys entitles the buyers to leave their own reviews too. The vote generates a token payment to the author. This is recognition that the review they authored was useful.
 
 A vote improves the reputation of the buyer who votes. There a no token for voting, to discourage buyers voting for the sake of it.
+Example, rate is 1/2 token per vote:
+
+Review|Votes|Token Earned
+-------------:| -------------:| -------------:| 
+Product was excellent, it needs high pressure, and a water purifying system to remove minerals. I recommend draining the old water system first.|40| 20
+Product was great|3|1.5
 
  ![Zillerium Review](https://s17.postimg.org/qppa2ve1b/zilleriumreviewgit_1.png)
 
