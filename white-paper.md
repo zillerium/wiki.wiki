@@ -3,12 +3,13 @@
 Originator: Trevor Oakley, November 2016, Essex, United Kingdom
 
 ##### Table of Contents  
-[Headers](#headers)  
+[Abstract](#abstract)  
 [Emphasis](#emphasis)  
 ...snip...    
 <a name="headers"/>
 ## Headers
 
+<a name="abstract"/>
 # Abstract
 
 Zillerium is a self-governing blockchain peer-to-peer e-commerce ecosystem. Buyers and sellers join Zillerium to buy and sell goods; or to contribute to the community in another way.
