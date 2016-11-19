@@ -23,9 +23,9 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
     + [5.2.1 Selling](#521-selling)
     + [5.2.2 Buying](#522-buying)
     + [5.2.3 Summary](#523-summary)
-    + [5.3 Profile](#53-profile)
-    + [5.4 Cross-border Trade](#54-cross-border-trade)
-    + [5.5 Badges](#55-badges)
+  * [5.3 Profile](#53-profile)
+  * [5.4 Cross-border Trade](#54-cross-border-trade)
+  * [5.5 Badges](#55-badges)
   * [5.6 Buying, Selling, Reviews](#56-buying-selling-reviews)
   * [5.7 Searching](#57-searching)
 - [6.0 Disputes](#60-disputes)
@@ -60,7 +60,6 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [12.3 Developing Nations](#123-developing-nations)
   * [12.4 Public Ownership & Communities](#124-public-ownership--communities)
   * [References](#references)
-  
  
 
 
