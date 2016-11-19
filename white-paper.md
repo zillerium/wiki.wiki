@@ -379,9 +379,9 @@ Zillerium will help buyers, sellers, communities, and the general economy.
 
 The reseller market involves people selling branded goods (ie fungible and they may be purchased in many places). These type of sales have typically low profit margins and the reduced fee structure at Zillerium will very heavily impact this market.
 
-## 12.2 Small Traders
+## 12.2 Earnings
 
-Trading in small business is very demanding. Cash flow and uncertainty dog the small trader's life. Zillerium has an income system which pays out every month. Active traders will get back a regular income. For people in small business a regular certain income will make a big difference.
+Zillerium has a reward system which shares out liquid funds at the end of the month. As people buy and sell goods they earn tokens (also by get their reviews voted upon). They get a payment back based on how many tokens they own. 
 
 ## 12.3 Developing Nations
 
