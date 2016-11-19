@@ -24,6 +24,10 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
 
 [10.0 Badges](#badges)
  
+[11.0 Reputation](#reputation)
+
+[12.0 Impact](#impact)
+
 
 <a name="abstract"/>
 # Abstract
@@ -206,7 +210,27 @@ The dispute panel may ask for an interactive session in skype or a similar envir
 The member is expected to pay according to a decision. If they fail to observe the decision, the supervisor will be asked to pay. If they have no supervisor and the member refuses to comply to a final decision then the member's name is entered into a default ledger. This may affect that person's trade.
 
 
-## 6.6 Appeal
+
+
+## 6.6 Illegal Trade
+
+Only goods accepted by the community are allowed to be sold. If goods which are unacceptable are placed for sale, a member may raise an alert. Following an alert, 3 appeal level members will hear the case and decide on the suitability of the product. The decision is published. It is subject to appeal. An example decision:
+
+Decision|Place of Seller|Place of Buyer|Product|Reason 
+------------- |:-------------:|  -------------:| -------------:| -------------:| 
+Delist product and ban|New York| Iran| Beer|Product offends local customs in Iran
+
+## 6.7 Recording Decisions
+
+Legal systems record judgments so that people know what the law says. These are called legal authorities and they are cited in new cases.  Zillerium will work in the same way. Decisions will be recorded and will be public. When bringing a dispute a principle of Zillerium law may be referred by citing an earlier decision. This applies only to the principle (ie someone cannot say member X did something wrong before and hence they are wrong again - this is not a valid legal argument).
+
+Example:
+
+Decision|Facts|Reason|Principle 
+ -------------:| -------------:| -------------:| -------------:| 
+Refund money to buyer| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller;| Conditional Purchase based on Seller Promise
+
+## 6.8 Appeal
 
 A tribunal may be convened to hear an appeal. It will consist of 3 members taken at random all of trusted status. They will all need to have badges to hear appeals. That will require them to pass tests set by Zillerium to test basic legal principles. Zillerium will also provide free courses for such materials. They will include legal principles such as proportionality and consistency. 
 
@@ -219,25 +243,6 @@ As in the normal legal system, appeals may only consider legal principles - they
 Decision|Facts|Reason|Principle 
  -------------:| -------------:| -------------:| -------------:| 
 No refund| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller; but buyer failed to communicate to the seller he had purchased elsewhere| Conditional Purchase based on Seller Promise
-
-## 6.7 Illegal Trade
-
-Only goods accepted by the community are allowed to be sold. If goods which are unacceptable are placed for sale, a member may raise an alert. Following an alert, 3 appeal level members will hear the case and decide on the suitability of the product. The decision is published. It is subject to appeal. An example decision:
-
-Decision|Place of Seller|Place of Buyer|Product|Reason 
-------------- |:-------------:|  -------------:| -------------:| -------------:| 
-Delist product and ban|New York| Iran| Beer|Product offends local customs in Iran
-
-## 6.8 Recording Decisions
-
-Legal systems record judgments so that people know what the law says. These are called legal authorities and they are cited in new cases.  Zillerium will work in the same way. Decisions will be recorded and will be public. When bringing a dispute a principle of Zillerium law may be referred by citing an earlier decision. This applies only to the principle (ie someone cannot say member X did something wrong before and hence they are wrong again - this is not a valid legal argument).
-
-Example:
-
-Decision|Facts|Reason|Principle 
- -------------:| -------------:| -------------:| -------------:| 
-Refund money to buyer| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller;| Conditional Purchase based on Seller Promise
-
 
 <a name="reviews"/>
 # 7.0 Reviews
@@ -252,6 +257,8 @@ Example, rate is 1/2 token per vote:
 Reviews are made by a member but their real member is now shown. Reviews are made in a pseudonym name. This is prevent a reviewer receiving ill will from a seller after leaving a negative reviews. Also it is to prevent a reviewer getting paid to write reviews (ie without votes). 
 
 Paid-for reviews are damaging to the community and evidence of such practices would be penalised. 
+
+Reviews may be voted down if the review itself is not a real review or contains language which causes offence. Free speech is an important principle in Zillerium, so voting down for disagreeing only is not a recommended use of the vote down option (that would simply be someone's view which disagrees with your own). But someone actually using a review to hurl abuse should be subject to a vote down.   
  
 Review|Votes|Tokens Earned
 -------------:| -------------:| -------------:| 
@@ -330,7 +337,7 @@ Locality L|Locality L
 Language Z|Language Z
 Supervised by Buyer B| Supervised by Seller S
 
-# 11. Reputation
+# 11 Reputation
 
 Reputation reflects community activity of a member and is used to determine the likelihood of someone being effective in meditation. There is no direct monetary benefit for reputation but it will be displayed for members and may act to give people confidence in a member.
 
@@ -351,8 +358,49 @@ Reputation points are gained  as follows:
 9. Successfully referring friends to join,
 10. Achieving good publicity for Zillerium (eg in the local press).
 
+## 11.2 Losing
+
+Sometimes members may engage in actions which are harmful to Zillerium and this is penalised. 
+
+1. Losing a dispute.
+2. Listing illegal products (determined by the community).
+3. Vexatious Litigation (bringing endless disputes).
+4. Reviews which are voted down a lot.
+5. Failing to observe a dispute decision.
+6. Attempting harm to Zillerium by hacking or other such activities.
+
+# 12 Impact of Zillerium
+
+Zillerium will help buyers, seller, communities, and the general economy. 
+
+## 12.1 Resellers
+
+The reseller market involves people selling branded goods (ie fungible and they may be purchased in many places). These type of sales have typically low profit margins and the reduced fee structure at Zillerium will very heavily impact this market.
+
+## 12.2 Small Traders
+
+Trading in small business is very demanding. Cash flow and uncertainty dog the small trader's life. Zillerium has an income system which pays out every month. Active traders will get back a regular income. For people in small business a regular certain income will make a big difference.
+
+## 12.3 Developing Nations
+
+There are many regions in which trade is almost impossible. There is significant corruption, organised crime, lack of regulations, lack of infrastructure, lack of confidence, and traders feel discouraged. The SADC[4] is an example of a market which is waiting for e-commerce. The region has mobile broadband developing but it lacks other elements to make e-commerce work.
+
+Zillerium provides the basic infrastructure so that transactions could in effect be guaranteed (by supervisors), and the legal framework is provided by Zillerium to resolve disputes.
+
+In such regions, Zillerium could make a real difference.
+
+## 12.4 Public Ownership & Communities
+
+Tim Berners-Lee and others have expressed concern about the dominance of corporations of the Internet. These corporations control data, the flow of information, they censor information, they work on a profit basis and many make billions of dollars which is never returned to the community or to the users of their systems. Some of the founders of those companies have so much money, they could not even ever count it. For someone who has 20 billion dollars in one dollar bills, it would take 650 years just to count their own money.
+
+Zillerium has almost all public data, it is a community platform which as it grows actually rewards everyone. It helps local economies, distribution of goods, provides greater access to goods, and lowers costs. 
+  
+
+ 
+
 ## References
 
 1. [ISIC](http://unstats.un.org/unsd/publication/seriesM/seriesm_4rev4e.pdf)
 2. [Languages]( https://www.ethnologue.com/browse/names)
 3. [ShoCard](https://shocard.com/)
+4. [SADC](http://www.blog.kpmgafrica.com/e-commerce-trends-angola/)
