@@ -254,7 +254,7 @@ Reviews may receive votes from other buyers who has review keys following their 
 A vote improves the reputation of the buyer who votes. There a no token for voting, to discourage buyers voting for the sake of it.
 Example, rate is 1/2 token per vote:
 
-Reviews are made by a member but their real member is now shown. Reviews are made in a pseudonym name. This is prevent a reviewer receiving ill will from a seller after leaving a negative reviews. Also it is to prevent a reviewer getting paid to write reviews (ie without votes). 
+Reviews are made by a member but their real member is now shown. Reviews are made in a pseudonym name. This is prevent a reviewer receiving ill will from a seller after leaving a negative review. Also it is to prevent a reviewer getting paid to write reviews (ie without votes). 
 
 Paid-for reviews are damaging to the community and evidence of such practices would be penalised. 
 
