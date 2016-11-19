@@ -301,7 +301,7 @@ As in the normal legal system, appeals may only consider legal principles - they
 
 Decision|Facts|Reason|Principle 
  -------------:| -------------:| -------------:| -------------:| 
-No refund| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller; but buyer failed to communicate to the seller he had purchased elsewhere| Conditional Purchase based on Seller Promise
+No refund| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller; **but buyer failed to communicate to the seller he had purchased elsewhere**| Conditional Purchase based on Seller Promise
 
 <a name="reviews"/>
 # 7.0 Reviews
