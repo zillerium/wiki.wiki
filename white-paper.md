@@ -117,6 +117,15 @@ Diversity is a key concept in Zillerium. There are 6909 languages in the world a
 
 Members may buy, sell, review, and load data catalogues. These are the main activities under Zillerium. 
 
+## 3.5 Contract of Sale
+
+A contract of sale is formed when the buyer offers to buy an item from the seller, the seller accepts the buyer's offer, and the buyer pays. The contract is between the buyer and the seller. Zillerium is not a party to their contract. 
+
+This principle deviates from the one used by eBay and other established marketplaces. They use a principle that the buyer and the seller do not have a sales contract, but the two parties both have separate contracts with the marketplace which then acts as a intermediary. 
+
+The Zillerium design allows for much faster growth and scalability across regions than older established trading practices. It also allows public access to data. 
+
+ 
 
 <a name="components"/>
 # 4.0 Components of Zillerium
