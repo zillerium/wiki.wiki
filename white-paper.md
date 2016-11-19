@@ -127,7 +127,7 @@ Zillerium is completely global in nature. There is no emphasis to a particular c
 
 Zillerium is implemented on the blockchain and this causes a large amount of data to be shared. This sharing of data will allow seller costs to be reduced significantly and for new applications to be built to provide analysis of decisions, reviews, and contract sales. 
 
-![ecosystem](https://s14.postimg.org/mxtxjtpz5/zilleriumecosystem_3.png)
+ ![Ecosystem](https://s18.postimg.org/6yur1ufh5/zilleriumecosystem_4.png)
 
 ## 3.2 Operating Principles
 
@@ -168,7 +168,7 @@ Ledger|Description|
 Sales | Sales contracts.
 Products| Products available for sale.
 Dispute Decisions| Decisions details.
-  Reviews| Reviews 
+  Reviews| Reviews.
   Revenues| Revenues to Zillerium.
   For Sale Ledger| Products for sale.
  Restrictions| Buying and Selling restrictions.
@@ -177,6 +177,9 @@ Dispute Decisions| Decisions details.
   Profiles| Buyer and Seller profiles.
    Token Payments| Token Payments.
    Defaults| Records of Members who default on dispute decisions.
+   Approvals| Decisions about sales tax.
+
+Sales tax is not payable under many circumstances. The approvals blockchain has a record of approval checks. There are many online facilities to check a buyer's status to see if sales tax applies. 
 
 <a name="functions"/>
 # 5.0 Functions in Zillerium
