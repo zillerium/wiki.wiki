@@ -2,7 +2,7 @@
 
 Originator: Trevor Oakley, November 2016, Essex, United Kingdom
 
-**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+ 
  
 ##### Table of Contents  
 [Abstract](#abstract)  
@@ -281,6 +281,7 @@ Tokens are rewards for using Zillerium. There are the following ways to earn tok
 1. Buy Goods.
 2. Sell Goods.
 3. Author a review of a seller or goods which is useful in affecting a buying decision of another buyer.
+4. Loading Data Catalogues which are used by other sellers.
 
 ## 8.2 Benefit of Tokens
 
@@ -296,6 +297,18 @@ Liquid Funds|Tokens in Circulation|Payment for each Token
 ## 9.1 Voting
 
 Zillerium is self-governed and hence new languages or localities may be added by a vote. A proposal would be added and seconded and then a quorum of trusted voters need to pass the change. 
+
+## 9.2 Data Catalogues
+
+New catalogues may be created and when they are uploaded and used by others they are deemed useful and a token payment is paid to the author. 
+
+Example:
+
+Product Name|Brand| Part Number|Description|Image Location
+------------- |:-------------:| -------------:|  -------------:| 
+GROHE F-Digital |Grohe|36292000|GROHE F-Digital Veris F-Digital
+Digital controller for bath or shower|http://cdn.cloud.grohe.com/prod/30/36/36292000/480/36292000_1_1.jpg
+
 <a name="badges"/>
 # 10.0 Badges
 
