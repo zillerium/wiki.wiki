@@ -61,7 +61,7 @@ Many shopping and review alternatives exist. They are nearly all proprietarily o
 5. The data itself (eg reviews) belongs to the company running the system, and is subject to censorship, removal, amendment at their sole control. 
 6. Conversion rates for sales may be low when products are advertised (1-4%).
 
-Some platforms (eg Goole Shopping) operate a paid listing basis, and some are advertising based. 
+Some platforms (eg Google Shopping) operate a paid listing basis, and some are advertising based. 
 
 Marketplaces such as eBay charge a percentage fee for concluding a sale (10%) and also fees to list products. This is a significant barrier for many sellers in the reseller market as their profits may be less than 10%. Resellers typically sell branded products.
 
@@ -222,6 +222,17 @@ Decision|Place of Seller|Place of Buyer|Product|Reason
 ------------- |:-------------:|  -------------:| -------------:| -------------:| 
 Delist product and ban|New York| Iran| Beer|Product offends local customs in Iran
 
+## 6.8 Recording Decisions
+
+Legal systems record judgments so that people know what the law says. These are called legal authorities and they are cited in new cases.  Zillerium will work in the same way. Decisions will be recorded and will be public. When bring a dispute a principle of Zillerium law may be referred by citing an earlier decision. This applies only to the principle (ie someone cannot say member X did something wrong before and hence they are wrong again - this is not a valid legal argument).
+
+Example:
+
+Decision|Seller|Buyer|Facts|Reason|Principle 
+------------- |:-------------:|  -------------:| -------------:| -------------:| -------------:| 
+Refund money to buyer|BigBuddy| ProShopper| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller;| Conditional Purchase based on Seller Promise
+
+
 <a name="reviews"/>
 # 7.0 Reviews
 
@@ -293,6 +304,7 @@ Right to write reviews| | Default
 Rights to Buy|Rights to Sell | Default
 Trusted |Trusted | Trading History
 Supervisor Allowed | Supervisor Allowed | Trading History
+Appeal Mediator|Appeal Mediator| Trading History
 
 ## 10.3 Horizontal Badges (Private)
 
@@ -308,7 +320,26 @@ Locality L|Locality L
 Language Z|Language Z
 Supervised by Buyer B| Supervised by Seller S
 
-  
+# 11. Reputation
+
+Reputation reflects community activity of a member and is used to determine the likelihood of someone being effective in meditation. There is no direct monetary benefit for reputation but it will be displayed for members and may act to give people confidence in a member.
+
+Zillerium already has ways to reward members with tokens for activities such as buying and selling.
+
+## 11.1 Earning
+
+Reputation points are gained  as follows:
+
+1. Voting on Reviews.
+2. Receiving votes on authored reviews.
+3. Buying and Selling without a dispute.
+4. Having new badges assigned.
+5. Meditating disputes.
+6. Hearing dispute appeals.
+7. Responsibly promoting Zillerium in social media.
+8. Successfully inviting friends to join (eg Facebook friends).
+9. Successfully referring friends to join,
+10. Achieving good publicity for Zillerium (eg in the local press).
 
 ## References
 
