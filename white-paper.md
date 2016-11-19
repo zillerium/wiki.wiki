@@ -212,7 +212,13 @@ A tribunal may be convened to hear an appeal. It will consist of 3 members taken
 
 The appealing party will produce a document and they may cite earlier and similar cases. 
 
-  
+As in the normal legal system, appeals may only consider legal principles - they do no rehear all the evidence. This is because an appeal principle is there for more experienced people to examine a point of law.
+
+  Example:
+
+Decision|Facts|Reason|Principle 
+ -------------:| -------------:| -------------:| -------------:| 
+No refund| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller; but buyer failed to communicate to the seller he had purchased elsewhere| Conditional Purchase based on Seller Promise
 
 ## 6.7 Illegal Trade
 
@@ -224,7 +230,7 @@ Delist product and ban|New York| Iran| Beer|Product offends local customs in Ira
 
 ## 6.8 Recording Decisions
 
-Legal systems record judgments so that people know what the law says. These are called legal authorities and they are cited in new cases.  Zillerium will work in the same way. Decisions will be recorded and will be public. When bring a dispute a principle of Zillerium law may be referred by citing an earlier decision. This applies only to the principle (ie someone cannot say member X did something wrong before and hence they are wrong again - this is not a valid legal argument).
+Legal systems record judgments so that people know what the law says. These are called legal authorities and they are cited in new cases.  Zillerium will work in the same way. Decisions will be recorded and will be public. When bringing a dispute a principle of Zillerium law may be referred by citing an earlier decision. This applies only to the principle (ie someone cannot say member X did something wrong before and hence they are wrong again - this is not a valid legal argument).
 
 Example:
 
