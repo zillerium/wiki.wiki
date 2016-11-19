@@ -305,13 +305,38 @@ Zillerium is self-governed and hence new languages or localities may be added by
 
 ## 9.2 Data Catalogues
 
-New catalogues may be created and when they are uploaded and used by others they are deemed useful and a token payment is paid to the author. 
+New catalogues may be created and when they are uploaded and used by others they are deemed useful and a token payment is paid to the author. This is important in the reseller market in which the same goods are sold by many different retailers. The success of the sale could depend on locality, reputation, selling price, speed of delivery, or special deals (eg buy one get one free).
+
+Data may just be loaded once and the system will check the data is unique. For most product lines the part number is the sole identifier. Some product lines are very complex (for example industrial pumps) and there thousands of combinations. 
+
+For product lines which clearly require extensive work in preparing the data, licensing options will exist which allow a token payment to be made every time the catalogue is used in a sales process. The reason for this is that the data is very costly to produce and this provides a means of the author recovering their costs.  
+
+The decision about licensing would be made probably by intelligent systems which interpreted the complexity of the product lines. 
 
 Example:
 
 Product Name|Brand| Part Number|Description|Image Location
 ------------- |:-------------:| -------------:|  -------------:| -------------:|
 GROHE F Digital |Grohe|36292000|Digital controller for bath or shower|[Image](http://cdn.cloud.grohe.com/prod/30/36/36292000/480/36292000_1_1.jpg )
+
+## 9.3 Retail Sectors
+
+Also retail sector data may be added to provide categories of retail. This is used in finding dispute handlers with similar experience, eg Home & Garden trade.
+
+## 9.4 Product Connections
+
+An important part of retail is linking products, eg a bath to a basin. Someone may want for example Dornbracht brassware, a Kaldewei bath and sanitaryware to match. It requires extensive retail experience to design these suites. Similar themes exist in many retail sectors. 
+
+A significant part of retail is also finding the correct product for a consumer or trade customer. For example finding a spare part for a underperforming product, or finding a product which has a certain size, and many more combinations.  
+
+Zillerium will allow sellers to load data relationships and when they are used by other sellers, a token payment will be made. The amounts of the payments will be linked back to the trade generated from the data. 
+
+Example:
+
+Product|Related Product
+------------- |:-------------:|  
+Kaldewei Bath Duo Pool|Dornbracht Lulu Bath Filler  
+ 
 
 <a name="badges"/>
 # 10.0 Badges
