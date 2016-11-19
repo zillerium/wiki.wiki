@@ -228,7 +228,7 @@ Legal systems record judgments so that people know what the law says. These are 
 
 Example:
 
-Decision||Facts|Reason|Principle 
+Decision|Facts|Reason|Principle 
  -------------:| -------------:| -------------:| -------------:| 
 Refund money to buyer| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller;| Conditional Purchase based on Seller Promise
 
