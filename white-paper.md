@@ -220,6 +220,18 @@ If they get 10 votes in a month period to lift the restriction, it will be lifte
 
 Badges indicate the status of a member and their rights.
   
+## 5.6 Buying, Selling, Reviews
+
+Normal buying and selling processes exist as in any e-commerce system. A review system exists and is explained later in more detail.
+
+## 5.7 Searching 
+
+Zillerium has an extensive search facility with feedback. Feedback is used to determine the accuracy of the search. When several people agree in an improvement in the search process (empirically from feedback) changes are made to the systems intelligence, and also all members who gave feedback receive a token payment. This is calculated based on the estimated overall impact to the system.  
+
+Searches will have filters which work to incorporate user preferences into the search results.
+
+
+
 <a name="disputes"/>
 # 6.0 Disputes
 
