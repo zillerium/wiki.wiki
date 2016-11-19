@@ -311,8 +311,7 @@ Example:
 
 Product Name|Brand| Part Number|Description|Image Location
 ------------- |:-------------:| -------------:|  -------------:| -------------:|
-GROHE F-Digital |Grohe|36292000|GROHE F-Digital Veris F-Digital
-Digital controller for bath or shower|http://cdn.cloud.grohe.com/prod/30/36/36292000/480/36292000_1_1.jpg
+GROHE F Digital |Grohe|36292000|Digital controller for bath or shower|http://cdn.cloud.grohe.com/prod/30/36/36292000/480/36292000_1_1.jpg
 
 <a name="badges"/>
 # 10.0 Badges
