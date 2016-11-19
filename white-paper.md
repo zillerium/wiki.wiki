@@ -213,17 +213,17 @@ A supervisor status is achieved as follows:
 
 ![Supervision](https://s11.postimg.org/5m7qbjagj/supervision.png)
 
-### 5.3 Profile
+## 5.3 Profile
 
 The member defines their normal buying and selling; locality; and language in a profile. Buying and selling profiles are matched where possible. 
 
-### 5.4 Cross-border Trade
+## 5.4 Cross-border Trade
 
 Sellers and buyers are by default limited to trade within their own jurisdiction, eg country.
 
 If they get 10 votes in a month period to lift the restriction, it will be lifted and stay lifted unless a dispute decision requires than it is imposed again. 
 
-### 5.5 Badges
+## 5.5 Badges
 
 Badges indicate the status of a member and their rights.
   
