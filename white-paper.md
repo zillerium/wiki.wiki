@@ -3,32 +3,58 @@
 Originator: Trevor Oakley, November 2016, Essex, United Kingdom
 
  
+  [Zillerium White Paper](#zillerium-white-paper)
+        * [Table of Contents](#table-of-contents)
+- [Abstract](#abstract)
+- [1.0 Introduction](#10-introduction)
+- [2.0 Purpose of Zillerium](#20-purpose-of-zillerium)
+  * [2.1 Alternatives](#21-alternatives)
+  * [2.2 Zillerium Uniqueness](#22-zillerium-uniqueness)
+  * [2.3 Scope](#23-scope)
+- [3.0 Zillerium Implementation](#30-zillerium-implementation)
+  * [3.1 Ecosystem Design](#31-ecosystem-design)
+  * [3.2 Operating Principles](#32-operating-principles)
+  * [3.3 Diversity](#33-diversity)
+- [4.0 Components of Zillerium](#40-components-of-zillerium)
+- [5.0 Functions in Zillerium](#50-functions-in-zillerium)
+  * [5.1 Join](#51-join)
+  * [5.1 Escrow Transactions](#51-escrow-transactions)
+  * [5.2 Supervision](#52-supervision)
+    + [5.2.1 Selling](#521-selling)
+    + [5.2.2 Buying](#522-buying)
+    + [5.2.3 Summary](#523-summary)
+    + [5.3 Profile](#53-profile)
+    + [5.4 Cross-border Trade](#54-cross-border-trade)
+    + [5.5 Badges](#55-badges)
+- [6.0 Disputes](#60-disputes)
+  * [6.1 Dispute Overview](#61-dispute-overview)
+  * [6.2 Dispute Resolution](#62-dispute-resolution)
+  * [6.3 Supervised Transaction](#63-supervised-transaction)
+  * [6.4 Right to be Heard](#64-right-to-be-heard)
+  * [6.5 Enforcement](#65-enforcement)
+  * [6.6 Illegal Trade](#66-illegal-trade)
+  * [6.7 Recording Decisions](#67-recording-decisions)
+  * [6.8 Appeal](#68-appeal)
+- [7.0 Reviews](#70-reviews)
+- [8.0 Tokens](#80-tokens)
+  * [8.1 Creation of Tokens](#81-creation-of-tokens)
+  * [8.2 Benefit of Tokens](#82-benefit-of-tokens)
+- [9.0 Community Actions](#90-community-actions)
+  * [9.1 Voting](#91-voting)
+- [10.0 Badges](#100-badges)
+  * [10.1 Cross-border Sales](#101-cross-border-sales)
+  * [10.2 Vertical Badges (Public)](#102-vertical-badges-public)
+  * [10.3 Horizontal Badges (Private)](#103-horizontal-badges-private)
+- [11 Reputation](#11-reputation)
+  * [11.1 Earning](#111-earning)
+  * [11.2 Losing](#112-losing)
+- [12 Impact of Zillerium](#12-impact-of-zillerium)
+  * [12.1 Resellers](#121-resellers)
+  * [12.2 Small Traders](#122-small-traders)
+  * [12.3 Developing Nations](#123-developing-nations)
+  * [12.4 Public Ownership & Communities](#124-public-ownership--communities)
+  * [References](#references)
  
-##### Table of Contents  
-[Abstract](#abstract)  
-[1.0 Introduction](#introduction)  
-
-[2.0 Purpose of Zillerium](#purpose) 
-
-[3.0 Zillerium Implementation](#implementation) 
-
-[4.0 Components Zillerium](#components)
-
-[5.0 Functions in Zillerium](#functions) 
-
-[6.0 Disputes](#disputes)
-
-[7.0 Reviews](#reviews)
-
-[8.0 Tokens](#tokens)
-
-[9.0 Actions](#actions)
-
-[10.0 Badges](#badges)
- 
-[11.0 Reputation](#reputation)
-
-[12.0 Impact](#impact)
 
 
 <a name="abstract"/>
