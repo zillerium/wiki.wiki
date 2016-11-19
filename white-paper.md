@@ -341,6 +341,7 @@ Tokens are rewards for using Zillerium. There are the following ways to earn tok
 2. Sell Goods.
 3. Author a review of a seller or goods which is useful in affecting a buying decision of another buyer.
 4. Loading Data Catalogues which are used by other sellers.
+5. Feedback on search results - endorsed by others.
 
 ## 8.2 Benefit of Tokens
 
