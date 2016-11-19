@@ -1,6 +1,8 @@
 # Zillerium White Paper
 
 Originator: Trevor Oakley, November 2016, Essex, United Kingdom
+
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
  
 ##### Table of Contents  
 [Abstract](#abstract)  
