@@ -113,6 +113,11 @@ Diversity is a key concept in Zillerium. There are 6909 languages in the world a
 1. Disputes will be resolved as far as possible by adjudicators who have commonalities in locality and language with the parties in dispute.
 2. Products unacceptable in a local community should not be sold via Zillerium in that community (eg beer in a country which forbids the sale of beer).
  
+## 3.4 Main Actions
+
+Members may buy, sell, review, and load data catalogues. These are the main activities under Zillerium. 
+
+
 <a name="components"/>
 # 4.0 Components of Zillerium
 
@@ -305,7 +310,7 @@ New catalogues may be created and when they are uploaded and used by others they
 Example:
 
 Product Name|Brand| Part Number|Description|Image Location
-------------- |:-------------:| -------------:|  -------------:| 
+------------- |:-------------:| -------------:|  -------------:| -------------:|
 GROHE F-Digital |Grohe|36292000|GROHE F-Digital Veris F-Digital
 Digital controller for bath or shower|http://cdn.cloud.grohe.com/prod/30/36/36292000/480/36292000_1_1.jpg
 
