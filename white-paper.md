@@ -26,7 +26,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [5.3 Profile](#53-profile)
   * [5.4 Cross-border Trade](#54-cross-border-trade)
   * [5.5 Badges](#55-badges)
-  * [5.6 Buying, Selling, Reviews](#56-buying-selling-reviews)
+  * [5.6 Buying, Selling, Reviews, Messaging](#56-buying-selling-reviews)
   * [5.7 Searching](#57-searching)
 - [6.0 Disputes](#60-disputes)
   * [6.1 Dispute Overview](#61-dispute-overview)
@@ -226,9 +226,9 @@ If they get 10 votes in a month period to lift the restriction, it will be lifte
 
 Badges indicate the status of a member and their rights.
   
-## 5.6 Buying, Selling, Reviews
+## 5.6 Buying, Selling, Reviews, Messaging
 
-Normal buying and selling processes exist as in any e-commerce system. A review system exists and is explained later in more detail.
+Normal buying and selling processes exist as in any e-commerce system. A review system exists and is explained later in more detail. A messaging system exists so that members may communicate with one another and be alerted to special deals.
 
 ## 5.7 Searching 
 
