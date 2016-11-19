@@ -2,9 +2,7 @@
 
 Originator: Trevor Oakley, November 2016, Essex, United Kingdom
 
- 
-  [Zillerium White Paper](#zillerium-white-paper)
-        * [Table of Contents](#table-of-contents)
+- [Zillerium White Paper](#zillerium-white-paper)
 - [Abstract](#abstract)
 - [1.0 Introduction](#10-introduction)
 - [2.0 Purpose of Zillerium](#20-purpose-of-zillerium)
@@ -15,6 +13,8 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [3.1 Ecosystem Design](#31-ecosystem-design)
   * [3.2 Operating Principles](#32-operating-principles)
   * [3.3 Diversity](#33-diversity)
+  * [3.4 Main Actions](#34-main-actions)
+  * [3.5 Contract of Sale](#35-contract-of-sale)
 - [4.0 Components of Zillerium](#40-components-of-zillerium)
 - [5.0 Functions in Zillerium](#50-functions-in-zillerium)
   * [5.1 Join](#51-join)
@@ -26,6 +26,8 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
     + [5.3 Profile](#53-profile)
     + [5.4 Cross-border Trade](#54-cross-border-trade)
     + [5.5 Badges](#55-badges)
+  * [5.6 Buying, Selling, Reviews](#56-buying-selling-reviews)
+  * [5.7 Searching](#57-searching)
 - [6.0 Disputes](#60-disputes)
   * [6.1 Dispute Overview](#61-dispute-overview)
   * [6.2 Dispute Resolution](#62-dispute-resolution)
@@ -41,6 +43,10 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [8.2 Benefit of Tokens](#82-benefit-of-tokens)
 - [9.0 Community Actions](#90-community-actions)
   * [9.1 Voting](#91-voting)
+  * [9.2 Data Catalogues](#92-data-catalogues)
+  * [9.3 Retail Sectors](#93-retail-sectors)
+  * [9.4 Product Connections](#94-product-connections)
+  * [9.5 Data Catalogues Summary](#95-data-catalogues-summary)
 - [10.0 Badges](#100-badges)
   * [10.1 Cross-border Sales](#101-cross-border-sales)
   * [10.2 Vertical Badges (Public)](#102-vertical-badges-public)
@@ -50,10 +56,11 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [11.2 Losing](#112-losing)
 - [12 Impact of Zillerium](#12-impact-of-zillerium)
   * [12.1 Resellers](#121-resellers)
-  * [12.2 Small Traders](#122-small-traders)
+  * [12.2 Earnings](#122-earnings)
   * [12.3 Developing Nations](#123-developing-nations)
   * [12.4 Public Ownership & Communities](#124-public-ownership--communities)
   * [References](#references)
+  
  
 
 
