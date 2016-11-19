@@ -371,7 +371,7 @@ Sometimes members may engage in actions which are harmful to Zillerium and this 
 
 # 12 Impact of Zillerium
 
-Zillerium will help buyers, seller, communities, and the general economy. 
+Zillerium will help buyers, sellers, communities, and the general economy. 
 
 ## 12.1 Resellers
 
