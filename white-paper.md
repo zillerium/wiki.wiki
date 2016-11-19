@@ -228,9 +228,9 @@ Legal systems record judgments so that people know what the law says. These are 
 
 Example:
 
-Decision|Seller|Buyer|Facts|Reason|Principle 
-------------- |:-------------:|  -------------:| -------------:| -------------:| -------------:| 
-Refund money to buyer|BigBuddy| ProShopper| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller;| Conditional Purchase based on Seller Promise
+Decision||Facts|Reason|Principle 
+ -------------:| -------------:| -------------:| -------------:| 
+Refund money to buyer| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller;| Conditional Purchase based on Seller Promise
 
 
 <a name="reviews"/>
@@ -243,6 +243,10 @@ Reviews may receive votes from other buyers who has review keys following their 
 A vote improves the reputation of the buyer who votes. There a no token for voting, to discourage buyers voting for the sake of it.
 Example, rate is 1/2 token per vote:
 
+Reviews are made by a member but their real member is now shown. Reviews are made in a pseudonym name. This is prevent a reviewer receiving ill will from a seller after leaving a negative reviews. Also it is to prevent a reviewer getting paid to write reviews (ie without votes). 
+
+Paid-for reviews are damaging to the community and evidence of such practices would be penalised. 
+ 
 Review|Votes|Tokens Earned
 -------------:| -------------:| -------------:| 
 Product was excellent, it needs high pressure, and a water purifying system to remove minerals. I recommend draining the old water system first.|40| 20
