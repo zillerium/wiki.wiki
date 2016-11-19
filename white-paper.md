@@ -273,7 +273,7 @@ Badges are behaviour based and they vertical or horizontal. A badge is attached 
 
 ## 10.1 Cross-border Sales
 
-Sellers may only sell in their own jurisdiction, eg country, unless they achieve a cross-border selling status. This is achieved in the same escrow is lifted. They would need to sell on a supervised basis for cross-border transactions until such time 10 buyers under those transactions all vote that the seller can be trusted for cross-border trade.
+Sellers may only sell in their own jurisdiction, eg country, unless they achieve a cross-border selling status. This is achieved in the same way that escrow is lifted. They would need to sell on a supervised basis for cross-border transactions until such time 10 buyers under those transactions all vote that the seller can be trusted for cross-border trade.
 
 
 
@@ -281,18 +281,18 @@ Sellers may only sell in their own jurisdiction, eg country, unless they achieve
 
 Vertical badges assign a level of trust and privilege to a member and are visible to all parties.
   
-Buyer|Seller| 
+Buyer|Seller| Criteria
 ------------- |:-------------:|  
-Browse Only | Browse Only
-Buy cross-border|Sell cross-border
-Buy with escrow only|Sell with escrow only
-Mediate Disputes for Approved Status Categories|Mediate Disputes for Approved Status Categories
-Buyer Group Membership Allowed|
-Invite Seller Bids|
-Right to write reviews|
-Rights to Buy|Rights to Sell
-Trusted Buyer|Trusted Seller
-Supervisor Buyer| Supervisor
+Browse Only | Browse Only | Default
+Buy cross-border|Sell cross-border | 10 votes
+ |Sell with escrow only | Default
+Mediate Disputes|Mediate Disputes | Trading History
+Buyer Group Membership Allowed| | Default
+Invite Seller Bids| | Default
+Right to write reviews| | Default
+Rights to Buy|Rights to Sell | Default
+Trusted |Trusted | Trading History
+Supervisor Allowed | Supervisor Allowed | Trading History
 
 ## 10.3 Horizontal Badges (Private)
 
