@@ -207,8 +207,8 @@ For the buyer, a supervised transaction may add to the seller's confidence. Ther
 A supervisor status is achieved as follows:
 
 1. Trade in the preceding month were at least 100 times the amount being insured or guaranteed.
-2. The Supervisor may not have liability outstanding of more than 10% of their previous month's trade.
-3. Liability is outstanding for 30 days.
+2. The Supervisor may not have a potential liability outstanding of more than 10% of their previous month's trade.
+3. Potential Liability is outstanding for 30 days after the insured transaction started.
 
 ![Supervision](https://s11.postimg.org/5m7qbjagj/supervision.png)
 
