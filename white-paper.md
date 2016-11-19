@@ -391,7 +391,7 @@ In such regions, Zillerium could make a real difference.
 
 ## 12.4 Public Ownership & Communities
 
-Tim Berners-Lee and others have expressed concern about the dominance of corporations of the Internet. These corporations control data, the flow of information, they censor information, they work on a profit basis and many make billions of dollars which is never returned to the community or to the users of their systems. Some of the founders of those companies have so much money, they could not even ever count it. For someone who has 20 billion dollars in one dollar bills, it would take 650 years just to count their own money.
+Tim Berners-Lee and others have expressed concern[5] about the dominance of corporations of the Internet. These corporations control data, the flow of information, they censor information, they work on a profit basis and many make billions of dollars which is never returned to the community or to the users of their systems. 
 
 Zillerium has almost all public data, it is a community platform which as it grows actually rewards everyone. It helps local economies, distribution of goods, provides greater access to goods, and lowers costs. 
   
@@ -404,3 +404,4 @@ Zillerium has almost all public data, it is a community platform which as it gro
 2. [Languages]( https://www.ethnologue.com/browse/names)
 3. [ShoCard](https://shocard.com/)
 4. [SADC](http://www.blog.kpmgafrica.com/e-commerce-trends-angola/)
+5. [Berners-Lee](http://www.dailymail.co.uk/sciencetech/article-3631018/Tim-Berners-Lee-s-vision-internet-future-revealed-Pioneers-says-wants-no-censorship-centralised-control.html)
