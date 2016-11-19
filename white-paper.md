@@ -282,7 +282,7 @@ Sellers may only sell in their own jurisdiction, eg country, unless they achieve
 Vertical badges assign a level of trust and privilege to a member and are visible to all parties.
   
 Buyer|Seller| Criteria
-------------- |:-------------:|  
+------------- |:-------------:| -------------:|  
 Browse Only | Browse Only | Default
 Buy cross-border|Sell cross-border | 10 votes
  |Sell with escrow only | Default
