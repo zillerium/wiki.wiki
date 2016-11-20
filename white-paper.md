@@ -525,7 +525,7 @@ Moderation and control of what can be sold is an essential feature of maintainin
  
 # 14 Future
 
-Zillerium is able to expand and grow in many directions. It is by design an ecosystem. Zillerium is also designed to be an evolving system so that it can adapt to market requirements and be used in different ways. It could for example be used by existing large stores as an architecture and they could integrate reviews into the Zillerium review blockchain.
+Zillerium is able to expand and grow in many directions. It is by design an ecosystem. Zillerium is also designed to be an evolving system so that it can adapt to market requirements and be used in different ways. 
 
 ## 14.1 Channels by Store
 
