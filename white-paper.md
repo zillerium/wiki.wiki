@@ -70,7 +70,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [14.6 Recommendation Engines](#146-recommendation-engines)
   * [14.7 Price aggregation](#147-price-aggregation)
   * [14.8 Zillerium Law](#148-zillerium-law)
-  * [References](#references)
+  * [References](#references) 
 
 <a name="abstract"/>
 # Abstract
