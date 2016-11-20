@@ -523,7 +523,7 @@ Moderation and control of what can be sold is an essential feature of maintainin
  
 # 14 Future
 
-Zillerium is able to expand and grow in many directions. It is by design an ecosystem. 
+Zillerium is able to expand and grow in many directions. It is by design an ecosystem. Zillerium is also designed to be an evolving system so that it can adapt to market requirements and be used in different ways. It could for example be used by existing large stores as an architecture and they could integrate reviews into the Zillerium review blockchain.
 
 ## 14.1 Channels by Store
 
@@ -556,6 +556,14 @@ Price and product aggregation systems could operate on top of Zillerium.
 ## 14.8 Zillerium Law
 
 Zillerium could be develop to have a mediation service with its own court.
+
+14.9 Reviews
+
+Transactions from third parties (eg payment service providers) could be fed into Zillerium and used for the purposes of recording reviews. That would maintain a blockchain of reviews. For example, every time someone uses a VISA card, Zillerium could get a copy of the transaction and then tokens used to manage and reward reviews as before. This would extend the review system to all VISA transactions (2000 a second). 
+
+14.10 Reputation
+
+As with reviews, a global reputation could be built and used on any commerce based site or offline too. The main difference is that Zillerium is not processing the sale but only the reviews and then the reputation calculations. 
 
 ## References
 
