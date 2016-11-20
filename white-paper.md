@@ -2,7 +2,8 @@
 
 Originator: Trevor Oakley, November 2016, Essex, United Kingdom
  
- - [Zillerium White Paper](#zillerium-white-paper)
+  
+- [Zillerium White Paper](#zillerium-white-paper)
 - [Abstract](#abstract)
 - [1.0 Introduction](#10-introduction)
 - [2.0 Purpose of Zillerium](#20-purpose-of-zillerium)
