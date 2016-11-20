@@ -514,7 +514,41 @@ Brands are very careful in how their goods are sold. If a major brand, eg a soft
 
 Moderation and control of what can be sold is an essential feature of maintaining an ecosystem. Under Zillerium, Zillerium does not control what can be sold but the community itself. It is in fact the complete opposite OpenBazaar: they say sell anything two people want to trade; we say trade only what the community allows.  
  
- 
+ # 14 Future
+
+Zillerium is able to expand and grow in many directions. It is by design an ecosystem. 
+
+## 14.1 Channels by Store
+
+Channels can easily develop allowing certain sellers the ability to create stores which have their own standards.
+
+## 14.2 Credit
+
+Credit services can develop under Zillerium, which is very common for how trade is done.
+
+## 14.3 Contracts
+
+Selling by contract is very common and Zillerium can grow into contract sales.
+
+## 14.4 Channels by Community Type
+
+Zillerium can easily be extended to support communities under the main brand name, eg car enthusiasts.
+
+## 14.5 Sellers Offer
+
+Currently the seller accepts an offer to buy but this can be reversed, eg a buyer can state they want something and sellers offer to sell it. 
+
+## 14.6 Recommendation Engines
+
+Intelligent systems could be built on top of Zillerium to offer recommendations.
+
+## 14.7 Price aggregation
+
+Price and product aggregation systems could operate on top of Zillerium.
+
+## 14.8 Zillerium Law
+
+Zillerium could be develop to have a mediation service with its own court.
 
 ## References
 
