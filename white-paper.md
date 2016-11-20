@@ -70,6 +70,8 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [14.6 Recommendation Engines](#146-recommendation-engines)
   * [14.7 Price aggregation](#147-price-aggregation)
   * [14.8 Zillerium Law](#148-zillerium-law)
+  * [14.9 Reviews](#149-reviews)
+  * [14.10 Reputation](#1410-reputation)
   * [References](#references) 
 
 <a name="abstract"/>
@@ -557,11 +559,11 @@ Price and product aggregation systems could operate on top of Zillerium.
 
 Zillerium could be develop to have a mediation service with its own court.
 
-14.9 Reviews
+## 14.9 Reviews
 
 Transactions from third parties (eg payment service providers) could be fed into Zillerium and used for the purposes of recording reviews. That would maintain a blockchain of reviews. For example, every time someone uses a VISA card, Zillerium could get a copy of the transaction and then tokens used to manage and reward reviews as before. This would extend the review system to all VISA transactions (2000 a second). 
 
-14.10 Reputation
+## 14.10 Reputation
 
 As with reviews, a global reputation could be built and used on any commerce based site or offline too. The main difference is that Zillerium is not processing the sale but only the reviews and then the reputation calculations. 
 
