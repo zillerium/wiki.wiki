@@ -61,6 +61,15 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [12.4 Public Ownership & Communities](#124-public-ownership--communities)
 - [13 Competition](#13-competition)
   * [13.1 OpenBazaar](#131-openbazaar)
+- [14 Future](#14-future)
+  * [14.1 Channels by Store](#141-channels-by-store)
+  * [14.2 Credit](#142-credit)
+  * [14.3 Contracts](#143-contracts)
+  * [14.4 Channels by Community Type](#144-channels-by-community-type)
+  * [14.5 Sellers Offer](#145-sellers-offer)
+  * [14.6 Recommendation Engines](#146-recommendation-engines)
+  * [14.7 Price aggregation](#147-price-aggregation)
+  * [14.8 Zillerium Law](#148-zillerium-law)
   * [References](#references)
 
 <a name="abstract"/>
