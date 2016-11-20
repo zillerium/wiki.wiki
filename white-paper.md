@@ -1,65 +1,7 @@
 # Zillerium White Paper
 
 Originator: Trevor Oakley, November 2016, Essex, United Kingdom
-
-- [Zillerium White Paper](#zillerium-white-paper)
-- [Abstract](#abstract)
-- [1.0 Introduction](#10-introduction)
-- [2.0 Purpose of Zillerium](#20-purpose-of-zillerium)
-  * [2.1 Alternatives](#21-alternatives)
-  * [2.2 Zillerium Uniqueness](#22-zillerium-uniqueness)
-  * [2.3 Scope](#23-scope)
-- [3.0 Zillerium Implementation](#30-zillerium-implementation)
-  * [3.1 Ecosystem Design](#31-ecosystem-design)
-  * [3.2 Operating Principles](#32-operating-principles)
-  * [3.3 Diversity](#33-diversity)
-  * [3.4 Main Actions](#34-main-actions)
-  * [3.5 Contract of Sale](#35-contract-of-sale)
-- [4.0 Components of Zillerium](#40-components-of-zillerium)
-- [5.0 Functions in Zillerium](#50-functions-in-zillerium)
-  * [5.1 Join](#51-join)
-  * [5.1 Escrow Transactions](#51-escrow-transactions)
-  * [5.2 Supervision](#52-supervision)
-    + [5.2.1 Selling](#521-selling)
-    + [5.2.2 Buying](#522-buying)
-    + [5.2.3 Summary](#523-summary)
-  * [5.3 Profile](#53-profile)
-  * [5.4 Cross-border Trade](#54-cross-border-trade)
-  * [5.5 Badges](#55-badges)
-  * [5.6 Buying, Selling, Reviews, Messaging](#56-buying-selling-reviews)
-  * [5.7 Searching](#57-searching)
-- [6.0 Disputes](#60-disputes)
-  * [6.1 Dispute Overview](#61-dispute-overview)
-  * [6.2 Dispute Resolution](#62-dispute-resolution)
-  * [6.3 Supervised Transaction](#63-supervised-transaction)
-  * [6.4 Right to be Heard](#64-right-to-be-heard)
-  * [6.5 Enforcement](#65-enforcement)
-  * [6.6 Illegal Trade](#66-illegal-trade)
-  * [6.7 Recording Decisions](#67-recording-decisions)
-  * [6.8 Appeal](#68-appeal)
-- [7.0 Reviews](#70-reviews)
-- [8.0 Tokens](#80-tokens)
-  * [8.1 Creation of Tokens](#81-creation-of-tokens)
-  * [8.2 Benefit of Tokens](#82-benefit-of-tokens)
-- [9.0 Community Actions](#90-community-actions)
-  * [9.1 Voting](#91-voting)
-  * [9.2 Data Catalogues](#92-data-catalogues)
-  * [9.3 Retail Sectors](#93-retail-sectors)
-  * [9.4 Product Connections](#94-product-connections)
-  * [9.5 Data Catalogues Summary](#95-data-catalogues-summary)
-- [10.0 Badges](#100-badges)
-  * [10.1 Cross-border Sales](#101-cross-border-sales)
-  * [10.2 Vertical Badges (Public)](#102-vertical-badges-public)
-  * [10.3 Horizontal Badges (Private)](#103-horizontal-badges-private)
-- [11 Reputation](#11-reputation)
-  * [11.1 Earning](#111-earning)
-  * [11.2 Losing](#112-losing)
-- [12 Impact of Zillerium](#12-impact-of-zillerium)
-  * [12.1 Resellers](#121-resellers)
-  * [12.2 Earnings](#122-earnings)
-  * [12.3 Developing Nations](#123-developing-nations)
-  * [12.4 Public Ownership & Communities](#124-public-ownership--communities)
-  * [References](#references)
+ 
  
 
 
@@ -498,7 +440,20 @@ Tim Berners-Lee and others have expressed concern[5] about the dominance of corp
 
 Zillerium has almost all public data, it is a community platform which as it grows actually rewards everyone. It helps local economies, distribution of goods, provides greater access to goods, and lowers costs. 
   
+# 13 Competition
 
+## 13.1 OpenBazaar
+
+OpenBazaar is a protocol[6] allowing a buyer and seller to connect on a peer to peer basis. The only moderation is to ensure the buyer and seller complete on the initial transaction. There is no appeal procedure, no means to delist illegal products, and no means to stop the protocol being extensively used to sell guns, drugs, pornographic materials, bombs, stolen goods, slaves, stolen government information, or anything else.
+
+OpenBazaar see themselves by analogy as providing two phones and then not controlling what is said. 
+
+Zillerium is different because Zillerium is a community by design. It is not simply a means of buying and selling something. Zillerium has community values. 
+
+Brands are very careful in how their goods are sold. If a major brand, eg a soft drinks brand, were sold on a protocol alongside child pornography the damage to the brand would be immeasurable. The executives would take action to stop the sale of goods - and they would achieve that by just stopping supply to the seller. 
+
+Moderation and control of what can be sold is an essential feature of maintaining an ecosystem. Under Zillerium, Zillerium does not control what can be sold but the community itself. It is in fact the complete opposite OpenBazaar: they say sell anything two people want to trade; we say trade only what the community allows.  
+ 
  
 
 ## References
@@ -508,3 +463,4 @@ Zillerium has almost all public data, it is a community platform which as it gro
 3. [ShoCard](https://shocard.com/)
 4. [SADC](http://www.blog.kpmgafrica.com/e-commerce-trends-angola/)
 5. [Berners-Lee](http://www.dailymail.co.uk/sciencetech/article-3631018/Tim-Berners-Lee-s-vision-internet-future-revealed-Pioneers-says-wants-no-censorship-centralised-control.html)
+6. [OpenBazaar](http://www.newsbtc.com/2016/11/19/openbazaar-offers-decentralized-free-trade-platform-silk-road-never/)
