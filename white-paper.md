@@ -514,7 +514,7 @@ Brands are very careful in how their goods are sold. If a major brand, eg a soft
 
 Moderation and control of what can be sold is an essential feature of maintaining an ecosystem. Under Zillerium, Zillerium does not control what can be sold but the community itself. It is in fact the complete opposite OpenBazaar: they say sell anything two people want to trade; we say trade only what the community allows.  
  
- # 14 Future
+# 14 Future
 
 Zillerium is able to expand and grow in many directions. It is by design an ecosystem. 
 
