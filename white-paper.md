@@ -168,7 +168,12 @@ This principle deviates from the one used by eBay and other established marketpl
 
 The Zillerium design allows for much faster growth and scalability across regions than older established trading practices. It also allows public access to data. 
 
- 
+## 3.6 Technology
+
+By default all products may be sold, and via an alert process a decision is made and recorded. Products are filtered against a decision ledger and approved or disapproved.
+
+
+ ![Moderate](https://s16.postimg.org/3s05v036t/moderatezillerium.png)
 
 <a name="components"/>
 # 4.0 Components of Zillerium
