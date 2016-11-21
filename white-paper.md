@@ -333,6 +333,14 @@ Decision|Facts|Reason|Principle
  -------------:| -------------:| -------------:| -------------:| 
 No refund| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller; **but buyer failed to communicate to the seller he had purchased elsewhere**| Conditional Purchase based on Seller Promise
 
+## 6.9 Procedural Impropriety
+
+An established principle in law is that in self-governing systems (and they are many, for example universities are self-governing) a safeguard exists to stop the self-governing system itself being corrupted. This is limited to the actual internal procedures being met and not re-hearing the case.
+
+In Zillerium, someone may allege procedure Impropriety and the case is heard via a voting system in the main Zillerium system. An example could be for example members making the decisions had a prejudice against a type of product and the decision made did not reflect the community view due to procedural impropriety.
+
+If the voting community states there was procedural impropriety all the decisions are reversed in the case, and the reputations of the people involved are adjusted. Also a trusted status would be removed and have to be earned back. 
+
 <a name="reviews"/>
 # 7.0 Reviews
 
