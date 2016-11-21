@@ -2,6 +2,7 @@
 
 Originator: Trevor Oakley, November 2016, Essex, United Kingdom
  
+ 
 - [Zillerium White Paper](#zillerium-white-paper)
 - [Abstract](#abstract)
 - [1.0 Introduction](#10-introduction)
@@ -40,6 +41,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [6.6 Illegal Trade](#66-illegal-trade)
   * [6.7 Recording Decisions](#67-recording-decisions)
   * [6.8 Appeal](#68-appeal)
+  * [6.9 Procedural Impropriety](#69-procedural-impropriety)
 - [7.0 Reviews](#70-reviews)
 - [8.0 Tokens](#80-tokens)
   * [8.1 Creation of Tokens](#81-creation-of-tokens)
