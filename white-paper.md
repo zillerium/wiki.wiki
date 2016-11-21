@@ -40,8 +40,9 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [6.6 Illegal Trade](#66-illegal-trade)
   * [6.7 Recording Decisions](#67-recording-decisions)
   * [6.8 Appeal](#68-appeal)
-  * [6.9 Procedural Impropriety](#69-procedural-impropriety)
-  * [6.10 Vexatious Litigant](#610-vexatious-litigant)
+  * [6.9 Supreme Decisions](#69-supreme-decisions)
+  * [6.10 Procedural Impropriety](#610-procedural-impropriety)
+  * [6.11 Vexatious Litigant](#611-vexatious-litigant)
 - [7.0 Reviews](#70-reviews)
 - [8.0 Tokens](#80-tokens)
   * [8.1 Creation of Tokens](#81-creation-of-tokens)
@@ -337,7 +338,15 @@ Decision|Facts|Reason|Principle
  -------------:| -------------:| -------------:| -------------:| 
 No refund| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller; **but buyer failed to communicate to the seller he had purchased elsewhere**| Conditional Purchase based on Seller Promise
 
-## 6.9 Procedural Impropriety
+## 6.9 Supreme Decisions
+
+In a normal judicial court process a final court exists to decide matters of fundamental law. The Court at this level only considers legal principles which serve the wider interest and it will only consider a principle of law. 
+
+In Zillerium, a supreme panel may meet to assess a principle of Zillerium law which is fundamental to the operation of trade or governance in Zillerium. The earlier panels must agree to send the case up the Supreme Panel. Panel members are drawn from the community and they must have a law qualification at a university law. Nine people are selected to sit on the panel. 
+
+Decisions may not be overruled. They can be developed if the community feels strongly about it, then the governance procedures of Zillerium may be changed by a voting mechanism if two thirds want a change. The new change may render the decision ineffective. 
+
+## 6.10 Procedural Impropriety
 
 An established principle in law is that in self-governing systems (and they are many, for example universities are self-governing) a safeguard exists to stop the self-governing system itself being corrupted. This is limited to the actual internal procedures being met and not re-hearing the case.
 
@@ -345,7 +354,7 @@ In Zillerium, someone may allege procedure Impropriety and the case is heard via
 
 If the voting community states there was procedural impropriety all the decisions are reversed in the case, and the reputations of the people involved are adjusted. Also a trusted status would be removed and have to be earned back. 
 
-## 6.10 Vexatious Litigant
+## 6.11 Vexatious Litigant
 
 A vexatious litigant is someone who pursues legal action to exact revenge or cause annoyance. The litigant has no interest in resolving the case. Such litigants in normal judicial processes may be banned from bringing legal actions in the future.
 
