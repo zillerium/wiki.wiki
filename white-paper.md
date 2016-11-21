@@ -339,6 +339,8 @@ Decision|Facts|Reason|Principle
  -------------:| -------------:| -------------:| -------------:| 
 No refund| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller; **but buyer failed to communicate to the seller he had purchased elsewhere**| Conditional Purchase based on Seller Promise
 
+As with the High Court in England, the Zillerium Appeal Panel may be split into divisions to reflect the complexity of certain cases, eg disputes, governance, constitutional, cross-border. 
+
 ## 6.9 Supreme Decisions
 
 In a normal judicial court process a final court exists to decide matters of fundamental law. The Court at this level only considers legal principles which serve the wider interest and it will only consider a principle of law. 
