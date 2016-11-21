@@ -170,10 +170,18 @@ The Zillerium design allows for much faster growth and scalability across region
 
 ## 3.6 Technology
 
+### 3.6.1. Moderation
+
 By default all products may be sold, and via an alert process a decision is made and recorded. Products are filtered against a decision ledger and approved or disapproved.
 
 
  ![Moderate](https://s16.postimg.org/3s05v036t/moderatezillerium.png)
+
+### 3.6.2 User Interface
+
+The users will have an interface to find deals and communicate. This will be similar to a social media feel.
+
+![UI](https://s14.postimg.org/85t66tb6p/zilleriumui.png)
 
 <a name="components"/>
 # 4.0 Components of Zillerium
