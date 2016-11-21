@@ -363,6 +363,10 @@ A vexatious litigant is someone who pursues legal action to exact revenge or cau
 
 In Zillerium if the dispute and appeal panels find that someone is bringing cases just to case annoyance or to pursue another vexatious interest, then the party involved will have their reputation adjusted to show they have been a vexatious litigant. 
 
+# 6.12 Summary
+
+![Legal Structure](https://s11.postimg.org/qf0g1qxfn/zilleriumlegalstructure.png)
+
 <a name="reviews"/>
 # 7.0 Reviews
 
