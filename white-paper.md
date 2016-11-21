@@ -284,7 +284,7 @@ A dispute may be raised by either party or both parties within a time limit (30 
 
 When a dispute is raised, 3 trusted buyers and 2 trusted sellers are convened via a random electronic process. Zillerium will choose buyers and sellers matching the horizontal badges of the badges to the buyer and seller in the original transaction or as close as is possible.
 
-The dispute resolvers will vote on the case and a binding decision is reached. A decision is published.
+The dispute resolvers will vote on the case and a binding decision is reached. A decision is published. People making the decision must be independent to one another and to the parties involved in the dispute. This is measured by the degree of chat they have or friend links. People personally friendly with others in the dispute process may not contribute.
 
 ## 6.3 Supervised Transaction
 
