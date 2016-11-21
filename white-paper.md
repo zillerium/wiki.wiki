@@ -2,7 +2,6 @@
 
 Originator: Trevor Oakley, November 2016, Essex, United Kingdom
  
- 
 - [Zillerium White Paper](#zillerium-white-paper)
 - [Abstract](#abstract)
 - [1.0 Introduction](#10-introduction)
@@ -42,6 +41,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [6.7 Recording Decisions](#67-recording-decisions)
   * [6.8 Appeal](#68-appeal)
   * [6.9 Procedural Impropriety](#69-procedural-impropriety)
+  * [6.10 Vexatious Litigant](#610-vexatious-litigant)
 - [7.0 Reviews](#70-reviews)
 - [8.0 Tokens](#80-tokens)
   * [8.1 Creation of Tokens](#81-creation-of-tokens)
@@ -311,6 +311,8 @@ Decision|Place of Seller|Place of Buyer|Product|Reason
 ------------- |:-------------:|  -------------:| -------------:| -------------:| 
 Delist product and ban|New York| Iran| Beer|Product offends local customs in Iran
 
+Law is a complex subject and there are rarely cut and dry answers. In cases where it is obvious the actions of the buyers and sellers are criminal in nature, then the case may be referred to an external law enforcement agency. This would only be done in cases in which there was little doubt and the interests of the community were served.
+
 ## 6.7 Recording Decisions
 
 Legal systems record judgments so that people know what the law says. These are called legal authorities and they are cited in new cases.  Zillerium will work in the same way. Decisions will be recorded and will be public. When bringing a dispute a principle of Zillerium law may be referred by citing an earlier decision. This applies only to the principle (ie someone cannot say member X did something wrong before and hence they are wrong again - this is not a valid legal argument).
@@ -342,6 +344,12 @@ An established principle in law is that in self-governing systems (and they are 
 In Zillerium, someone may allege procedure Impropriety and the case is heard via a voting system in the main Zillerium system. An example could be for example members making the decisions had a prejudice against a type of product and the decision made did not reflect the community view due to procedural impropriety.
 
 If the voting community states there was procedural impropriety all the decisions are reversed in the case, and the reputations of the people involved are adjusted. Also a trusted status would be removed and have to be earned back. 
+
+## 6.10 Vexatious Litigant
+
+A vexatious litigant is someone who pursues legal action to exact revenge or cause annoyance. The litigant has no interest in resolving the case. Such litigants in normal judicial processes may be banned from bringing legal actions in the future.
+
+In Zillerium if the dispute and appeal panels find that someone is bringing cases just to case annoyance or to pursue another vexatious interest, then the party involved will have their reputation adjusted to show they have been a vexatious litigant. 
 
 <a name="reviews"/>
 # 7.0 Reviews
