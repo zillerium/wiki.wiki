@@ -43,6 +43,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [6.9 Supreme Decisions](#69-supreme-decisions)
   * [6.10 Procedural Impropriety](#610-procedural-impropriety)
   * [6.11 Vexatious Litigant](#611-vexatious-litigant)
+  * [6.12 Summary](#612-summary)
 - [7.0 Reviews](#70-reviews)
 - [8.0 Tokens](#80-tokens)
   * [8.1 Creation of Tokens](#81-creation-of-tokens)
@@ -363,7 +364,7 @@ A vexatious litigant is someone who pursues legal action to exact revenge or cau
 
 In Zillerium if the dispute and appeal panels find that someone is bringing cases just to case annoyance or to pursue another vexatious interest, then the party involved will have their reputation adjusted to show they have been a vexatious litigant. 
 
-# 6.12 Summary
+## 6.12 Summary
 
 ![Legal Structure](https://s11.postimg.org/qf0g1qxfn/zilleriumlegalstructure.png)
 
