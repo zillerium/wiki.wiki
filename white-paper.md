@@ -78,6 +78,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [14.8 Zillerium Law](#148-zillerium-law)
   * [14.9 Reviews](#149-reviews)
   * [14.10 Reputation](#1410-reputation)
+  * [14.11 Services](#1411-services)
   * [References](#references)
 
 <a name="abstract"/>
@@ -609,6 +610,10 @@ Transactions from third parties (eg payment service providers) could be fed into
 ## 14.10 Reputation
 
 As with reviews, a global reputation could be built and used on any commerce based site or offline too. The main difference is that Zillerium is not processing the sale but only the reviews and then the reputation calculations. 
+
+## 14.11 Services
+
+Services may develop within Zilerium, eg representation in disputes, and hence markets under Zillerium may develop. 
 
 ## References
 
