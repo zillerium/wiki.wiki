@@ -15,6 +15,9 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [3.3 Diversity](#33-diversity)
   * [3.4 Main Actions](#34-main-actions)
   * [3.5 Contract of Sale](#35-contract-of-sale)
+  * [3.6 Technology](#36-technology)
+    + [3.6.1. Moderation](#361-moderation)
+    + [3.6.2 User Interface](#362-user-interface)
 - [4.0 Components of Zillerium](#40-components-of-zillerium)
 - [5.0 Functions in Zillerium](#50-functions-in-zillerium)
   * [5.1 Join](#51-join)
@@ -72,7 +75,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [14.8 Zillerium Law](#148-zillerium-law)
   * [14.9 Reviews](#149-reviews)
   * [14.10 Reputation](#1410-reputation)
-  * [References](#references) 
+  * [References](#references)
 
 <a name="abstract"/>
 # Abstract
