@@ -80,8 +80,10 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [14.9 Reviews](#149-reviews)
   * [14.10 Reputation](#1410-reputation)
   * [14.11 Services](#1411-services)
+  * [14.12 Supply Chain](#1412-supply-chain)
   * [References](#references)
-
+ 
+ 
 <a name="abstract"/>
 # Abstract
 
@@ -621,6 +623,10 @@ As with reviews, a global reputation could be built and used on any commerce bas
 ## 14.11 Services
 
 Services may develop within Zilerium, eg representation in disputes, and hence markets under Zillerium may develop. 
+
+## 14.12 Supply Chain
+
+Zillerium could be extended to allow supply chain architectures so that products can be identified via other systems and product identity be communicated into Zillerium. This will assist in catalogue building, permitted products, and marketing with the Zillerium ecosystem. 
 
 ## References
 
