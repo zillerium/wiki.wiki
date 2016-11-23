@@ -628,6 +628,10 @@ Services may develop within Zilerium, eg representation in disputes, and hence m
 
 Zillerium could be extended to allow supply chain architectures so that products can be identified via other systems and product identity be communicated into Zillerium. This will assist in catalogue building, permitted products, and marketing with the Zillerium ecosystem. 
 
+## 14.13 Identity
+
+Integration into identity systems is possible, eg [Identi](http://identi.fi/). Hence uses could see a user profile in terms of web reputation.
+
 ## References
 
 1. [ISIC](http://unstats.un.org/unsd/publication/seriesM/seriesm_4rev4e.pdf)
