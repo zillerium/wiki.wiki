@@ -54,6 +54,7 @@ Under Zillerium a user is really autonomous and defined by a reputation. A user 
 
 Hence as Zillerium lists more products and services, the indirect network effect grows, and as more users join, then the direct effect grows.
 
+![Network Effects](https://s13.postimg.org/6i5851c87/networkeffects.png)
 
 
 # References
