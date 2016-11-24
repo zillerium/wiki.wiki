@@ -39,5 +39,22 @@ Allowing for taxes (which would be about 50% in many countries) the earnings wou
 Zillerium under these conditions just like any buyer/seller relationship would be focused on an offer for something for sale, an offer to buy it, and then an acceptance of the offer to buy to form a contract.
 
  
+# Ecosystem 
 
+There are no exact definitions on digital ecosystems and digital platforms, but we find an interesting paper[1] describing platforms in terms of innovation and transaction; and integrated. Zillerium is an integrated platform -
+
+1. Allowing new apps to be built on top of it (innovation).
+2. Allowing transactions to be completed (transaction).
+
+# Network Effects
+
+Under Zillerium a user is really autonomous and defined by a reputation. A user interacts with Zillerium but really a Zillerium identity is portable. There are two network effects reported by Evans[1], one is direct - users interacting with other users, and one is indirect (users interacting with products/services).
+
+Hence as Zillerium lists more products and services, the indirect network effect grows, and as more users join, then the direct effect grows.
+
+
+
+# References
+
+1. [Rise of the Platform Enterprise](http://thecge.net/wp-content/uploads/2016/01/PDF-WEB-Platform-Survey_01_12.pdf)
 
