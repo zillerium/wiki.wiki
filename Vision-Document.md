@@ -46,6 +46,8 @@ There are no exact definitions on digital ecosystems and digital platforms, but 
 1. Allowing new apps to be built on top of it (innovation).
 2. Allowing transactions to be completed (transaction).
 
+![Zillerium Ecosystem](https://s21.postimg.org/am66afe93/reputationsystem_1.png)
+
 # Network Effects
 
 Under Zillerium a user is really autonomous and defined by a reputation. A user interacts with Zillerium but really a Zillerium identity is portable. There are two network effects reported by Evans[1], one is direct - users interacting with other users, and one is indirect (users interacting with products/services).
