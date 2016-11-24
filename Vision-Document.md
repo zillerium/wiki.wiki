@@ -56,6 +56,15 @@ Hence as Zillerium lists more products and services, the indirect network effect
 
 ![Network Effects](https://s13.postimg.org/6i5851c87/networkeffects.png)
 
+# Vertical and Horizontal Integration
+
+## Vertical
+
+Users earn reputation and trust. This grants them more authority to buy/sell and to make decisions about others (in disputes).
+
+## Horizontal 
+
+Users are classified by location and buying habits (eg price range). This is useful when assembling panels so that peers are collected to judge an issue (eg sales in Japan are judged by people in Japan). 
 
 # References
 
