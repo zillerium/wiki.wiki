@@ -9,7 +9,8 @@ This document describes how to take Zillerium from a white paper to a production
 1. Load Data
 2. Find Buyers and Seller
 3. Settle Disputes
-4. Implement the Final System
+4. Website 
+5. Implement the Final System
 
 # Loading Data
 
@@ -60,6 +61,10 @@ We need only take some of the trade from these companies and we have a viable sy
 # Disputes
 
 If we limit early sales to our catalogues then we do need to worry about illegal sales. For disputes we can handle them via the normal eWallet processes (eg at paypal).
+
+# Website
+
+We can have a website as a starter to avoid any downloads or browser plugins.
 
 # Final System
 
