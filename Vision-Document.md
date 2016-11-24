@@ -52,7 +52,7 @@ There are no exact definitions on digital ecosystems and digital platforms, but 
 
 Under Zillerium a user is really autonomous and defined by a reputation. A user interacts with Zillerium but really a Zillerium identity is portable. There are two network effects reported by Evans[1], one is direct - users interacting with other users, and one is indirect (users interacting with products/services).
 
-Hence as Zillerium lists more products and services, the indirect network effect grows, and as more users join, then the direct effect grows.
+Hence as Zillerium lists more products and services, the indirect network effect grows, and as more users join, then the direct effect grows. Users may be machines (IoT).
 
 ![Network Effects](https://s13.postimg.org/6i5851c87/networkeffects.png)
 
