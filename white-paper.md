@@ -216,6 +216,7 @@ Dispute Decisions| Decisions details.
    Token Payments| Token Payments.
    Defaults| Records of Members who default on dispute decisions.
    Approvals| Decisions about sales tax.
+Statute| Statues passed by votes.
 
 Sales tax is not payable under many circumstances. The approvals blockchain has a record of approval checks. There are many online facilities to check a buyer's status to see if sales tax applies. 
 
