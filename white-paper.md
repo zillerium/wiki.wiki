@@ -5,7 +5,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
 - [Zillerium White Paper](#zillerium-white-paper)
 - [Abstract](#abstract)
 - [1.0 Introduction](#10-introduction)
-- [2.0 Purpose of Zillerium](#20-purpose-of-zillerium)A
+- [2.0 Purpose of Zillerium](#20-purpose-of-zillerium)
   * [2.1 Alternatives](#21-alternatives)
   * [2.2 Zillerium Uniqueness](#22-zillerium-uniqueness)
   * [2.3 Scope](#23-scope)
@@ -46,7 +46,8 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [6.13 Failing to Observe Decisions](#613-failing-to-observe-decisions)
   * [6.14 Constitutional Law](#614-constitutional-law)
   * [6.15 Legislation](#615-legislation)
-  * [6.16 Summary](#616-summary)
+  * [6.16 Costs](#616-costs)
+  * [6.17 Summary](#617-summary)
 - [7.0 Reviews](#70-reviews)
 - [8.0 Tokens](#80-tokens)
   * [8.1 Creation of Tokens](#81-creation-of-tokens)
@@ -401,7 +402,17 @@ In Zillerium, communities via a petition system may produce a general vote in a 
 
 Prior to the vote, a legal professional must word the proposal with the agreement of the petitioners to ensure it has a legal meaning. Legal professionals are recognised via a badge allocation.
 
-## 6.16 Summary
+## 6.16 Costs
+
+Justice must always be accessible to everyone regardless of their wealth. In Zillerium the panels may only charge a small admin fee to cover some costs of processing a dispute. 
+
+Professionals helping litigants in the cases can only work on a no win no fee basis and costs cannot be inflated. One of the main issues in law is the costs are often more than the settlements themselves. This is not a productive system for the interests of the community or of law. 
+
+The original Equity system in England grew from a principle that fairness and not procedure should dominate a judicial process. 
+
+Therefore, in Zillerium costs would be kept to reasonable levels and awarded by the equivalent of a "cost judge" in real cases. This would work by a member of the Appeals Panel assigns costs. That member is independent to the original case and the actual litigants. The panels need to be aware that costs should be kept to reasonable levels. 
+
+## 6.17 Summary
 
 ![Legal Structure](https://s11.postimg.org/qf0g1qxfn/zilleriumlegalstructure.png)
 
