@@ -410,7 +410,7 @@ Professionals helping litigants in the cases can only work on a no win no fee ba
 
 The original Equity system in England grew from a principle that fairness and not procedure should dominate a judicial process. 
 
-Therefore, in Zillerium costs would be kept to reasonable levels and awarded by the equivalent of a "cost judge" in real cases. This would work by a member of the Appeals Panel assigns costs. That member is independent to the original case and the actual litigants. The panels need to be aware that costs should be kept to reasonable levels. 
+Therefore, in Zillerium costs would be kept to reasonable levels and awarded by the equivalent of a "cost judge" in real cases. This would work by a member of the Appeals Panel assigning costs. That member is independent to the original case and the actual litigants. The panels need to be aware that costs should be kept to reasonable levels. A cost judgment would list the reasons and be expected to meet the standards of other similar cases.
 
 ## 6.17 Summary
 
