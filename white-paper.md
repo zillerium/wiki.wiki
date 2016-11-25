@@ -5,7 +5,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
 - [Zillerium White Paper](#zillerium-white-paper)
 - [Abstract](#abstract)
 - [1.0 Introduction](#10-introduction)
-- [2.0 Purpose of Zillerium](#20-purpose-of-zillerium)
+- [2.0 Purpose of Zillerium](#20-purpose-of-zillerium)A
   * [2.1 Alternatives](#21-alternatives)
   * [2.2 Zillerium Uniqueness](#22-zillerium-uniqueness)
   * [2.3 Scope](#23-scope)
@@ -336,7 +336,7 @@ Refund money to buyer| Goods delivered late and buyer has purchased elsewhere| P
 
 ## 6.8 Appeal
 
-A tribunal may be convened to hear an appeal. It will consist of 3 members taken at random all of trusted status. They will all need to have badges to hear appeals. That will require them to pass tests set by Zillerium to test basic legal principles. Zillerium will also provide free courses for such materials. They will include legal principles such as proportionality and consistency. 
+A tribunal may be convened to hear an appeal. It will consist of 3 members taken at random all of trusted status. They will all need to have badges to hear appeals. That will require them to pass tests set by Zillerium to test basic legal principles. Zillerium will also provide free courses for such materials. They will include legal principles such as proportionality and consistency. At least one member of the Appeal Panel must hold a professional status.
 
 The appealing party will produce a document and they may cite earlier and similar cases. 
 
