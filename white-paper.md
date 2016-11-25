@@ -526,7 +526,9 @@ Supervisor Allowed | Supervisor Allowed | Trading History
 Appeal Mediator|Appeal Mediator| Trading History
 Professional (Law)|Professional (Law)|Qualifications
 
-A Supervisor status is an advanced status in Zillerium and subject to identity proof being presented before the Dispute Panel. The Dispute Panel sitting in an abridged form (3 people) will make a determination of professional status. This will require proof of a professional law qualification. 
+A Supervisor status is an advanced status in Zillerium and subject to identity proof being presented before the Dispute Panel. The decision in the Dispute Panel needs to also be approved by the Appeal Panel to confirm a Supervisor Status. 
+
+The Dispute Panel sitting in an abridged form (3 people) will make a determination of professional status. This will require proof of a professional law qualification. 
 
 ## 10.3 Horizontal Badges (Private)
 
