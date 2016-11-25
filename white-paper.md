@@ -43,7 +43,8 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [6.9 Supreme Decisions](#69-supreme-decisions)
   * [6.10 Procedural Impropriety](#610-procedural-impropriety)
   * [6.11 Vexatious Litigant](#611-vexatious-litigant)
-  * [6.12 Summary](#612-summary)
+  * [6.13 Failing to Observe Decisions](#613-failing-to-observe-decisions)
+  * [6.14 Summary](#614-summary)
 - [7.0 Reviews](#70-reviews)
 - [8.0 Tokens](#80-tokens)
   * [8.1 Creation of Tokens](#81-creation-of-tokens)
@@ -247,6 +248,7 @@ A supervisor status is achieved as follows:
 1. Trade in the preceding month were at least 100 times the amount being insured or guaranteed.
 2. The Supervisor may not have a potential liability outstanding of more than 10% of their previous month's trade.
 3. Potential Liability is outstanding for 30 days after the insured transaction started.
+4. A Supervisor badge must be granted by a discretionary hearing in a Dispute Panel. This will be one of licensing functions of the Dispute Panel (similar to how the Magistrates Court in English Law grants licenses and also hears cases).
 
 ![Supervision](https://s11.postimg.org/5m7qbjagj/supervision.png)
 
@@ -367,7 +369,17 @@ A vexatious litigant is someone who pursues legal action to exact revenge or cau
 
 In Zillerium if the dispute and appeal panels find that someone is bringing cases just to case annoyance or to pursue another vexatious interest, then the party involved will have their reputation adjusted to show they have been a vexatious litigant. 
 
-## 6.12 Summary
+## 6.13 Failing to Observe Decisions
+
+Failing to observe decisions is a serious offence under Zillerium law. If someone cannot pay, the Supervisor will be asked to pay. If the Supervisor refuses to pay, the Supervisor has committed an offence under Zillerium law. This will allow pursuit in the legal system outside of Zillerium. Supervisors are selected because they are solvent. 
+
+It is never acceptable for a party to lose money from a transaction who has won their case via the dispute process. If the party in the contract and the Supervisor both refuse to observe a decision, Zillerium would have to pay from its own funds. Zillerium would seek insurance to cover this possibility and also the defaulting parties would be subject to legal pursuit.
+
+Non-supervised transactions are not guaranteed. If the losing party refuses to observe a decision, then Zillerium only has power in the context of limiting further trade or taking the decision amount from further trade.   
+
+Zillerium will always seek to recover any lost funds subject to the decisions made in the panels. 
+
+## 6.14 Summary
 
 ![Legal Structure](https://s11.postimg.org/qf0g1qxfn/zilleriumlegalstructure.png)
 
@@ -490,6 +502,8 @@ Rights to Buy|Rights to Sell | Default
 Trusted |Trusted | Trading History
 Supervisor Allowed | Supervisor Allowed | Trading History
 Appeal Mediator|Appeal Mediator| Trading History
+
+A Supervisor status is an advanced status in Zillerium and subject to identity proof being presented before the Dispute Panel. 
 
 ## 10.3 Horizontal Badges (Private)
 
