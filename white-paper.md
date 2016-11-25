@@ -152,7 +152,7 @@ Zillerium is completely global in nature. There is no emphasis to a particular c
 
 Zillerium is implemented on the blockchain and this causes a large amount of data to be shared. This sharing of data will allow seller costs to be reduced significantly and for new applications to be built to provide analysis of decisions, reviews, and contract sales. 
 
- ![Ecosystem](https://s18.postimg.org/6yur1ufh5/zilleriumecosystem_4.png)
+ ![Ecosystem](https://s21.postimg.org/8hg5ch36v/zilleriumecosystem_5.png)
 
 ## 3.2 Operating Principles
 
