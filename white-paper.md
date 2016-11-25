@@ -44,7 +44,9 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [6.10 Procedural Impropriety](#610-procedural-impropriety)
   * [6.11 Vexatious Litigant](#611-vexatious-litigant)
   * [6.13 Failing to Observe Decisions](#613-failing-to-observe-decisions)
-  * [6.14 Summary](#614-summary)
+  * [6.14 Constitutional Law](#614-constitutional-law)
+  * [6.15 Legislation](#615-legislation)
+  * [6.16 Summary](#616-summary)
 - [7.0 Reviews](#70-reviews)
 - [8.0 Tokens](#80-tokens)
   * [8.1 Creation of Tokens](#81-creation-of-tokens)
@@ -379,7 +381,26 @@ Non-supervised transactions are not guaranteed. If the losing party refuses to o
 
 Zillerium will always seek to recover any lost funds subject to the decisions made in the panels. 
 
-## 6.14 Summary
+## 6.14 Constitutional Law
+
+Constitutional law is the highest form of law in a jurisdiction but also it is law which is more concerned with general rights and policies. In Zillerium, matters of constitutional law are determined by trusted people who may vote only on a set of alternatives as proposed by people qualified to sit on the Supreme Panel. 
+
+Zillerium law at this level would define the scope of panels, the rights given to all members, and the scope of decisions. A two third majority is needed to pass any constitutional change. 
+
+## 6.15 Legislation
+
+In common law jurisdictions, law itself is made in the Court. But legislation provides a general statement of law. There are many instances of cases in which the Court has "struck down" legislation. So the Court - or the panels in Zillerium - have the final say.
+
+In Zillerium, communities via a petition system may produce a general vote in a community (defined by horizontal badges - eg by location), which produces a statute which is then recorded. The statute is subject to interpretation in the panels and the Supreme Court may strike it out on a point of law. This is to ensure consistency. Sometimes laws conflict with one another and the judicial process needs to ensure consistency. 
+
+1. A petition of 100 people sharing horizontal badge status (eg by location) may table a new statute proposal.
+2. Everyone with that badge status as the proposers may vote.
+3. A simple majority is needed to pass it.
+4. It is recorded then onto the statute ledger.
+
+Prior to the vote, a legal professional must word the proposal with the agreement of the petitioners to ensure it has a legal meaning. Legal professionals are recognised via a badge allocation.
+
+## 6.16 Summary
 
 ![Legal Structure](https://s11.postimg.org/qf0g1qxfn/zilleriumlegalstructure.png)
 
@@ -502,8 +523,9 @@ Rights to Buy|Rights to Sell | Default
 Trusted |Trusted | Trading History
 Supervisor Allowed | Supervisor Allowed | Trading History
 Appeal Mediator|Appeal Mediator| Trading History
+Professional (Law)|Professional (Law)|Qualifications
 
-A Supervisor status is an advanced status in Zillerium and subject to identity proof being presented before the Dispute Panel. 
+A Supervisor status is an advanced status in Zillerium and subject to identity proof being presented before the Dispute Panel. The Dispute Panel sitting in an abridged form (3 people) will make a determination of professional status. This will require proof of a professional law qualification. 
 
 ## 10.3 Horizontal Badges (Private)
 
