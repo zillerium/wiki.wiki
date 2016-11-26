@@ -369,6 +369,8 @@ In Zillerium, someone may allege procedure Impropriety and the case is heard via
 
 If the voting community states there was procedural impropriety all the decisions are reversed in the case, and the reputations of the people involved are adjusted. Also a trusted status would be removed and have to be earned back. 
 
+The panellists involved in the decision making stemming from procedural impropriety are subject to have the rights to judge cases removed - the final decision is made by the Appeals Panel sitting with 3 professionally qualified judges. 
+
 ## 6.11 Vexatious Litigant
 
 A vexatious litigant is someone who pursues legal action to exact revenge or cause annoyance. The litigant has no interest in resolving the case. Such litigants in normal judicial processes may be banned from bringing legal actions in the future.
