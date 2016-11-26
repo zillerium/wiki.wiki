@@ -325,6 +325,8 @@ Delist product and ban|New York| Iran| Beer|Product offends local customs in Ira
 
 Law is a complex subject and there are rarely cut and dry answers. In cases where it is obvious the actions of the buyers and sellers are criminal in nature, then the case may be referred to an external law enforcement agency. This would only be done in cases in which there was little doubt and the interests of the community were served.
 
+All 3 panel judges must be professionally qualified for deciding this type of issue. 
+
 ## 6.7 Recording Decisions
 
 Legal systems record judgments so that people know what the law says. These are called legal authorities and they are cited in new cases.  Zillerium will work in the same way. Decisions will be recorded and will be public. When bringing a dispute a principle of Zillerium law may be referred by citing an earlier decision. This applies only to the principle (ie someone cannot say member X did something wrong before and hence they are wrong again - this is not a valid legal argument).
@@ -337,7 +339,7 @@ Refund money to buyer| Goods delivered late and buyer has purchased elsewhere| P
 
 ## 6.8 Appeal
 
-A tribunal may be convened to hear an appeal. It will consist of 3 members taken at random all of trusted status. They will all need to have badges to hear appeals. That will require them to pass tests set by Zillerium to test basic legal principles. Zillerium will also provide free courses for such materials. They will include legal principles such as proportionality and consistency. At least one member of the Appeal Panel must hold a professional status.
+A tribunal may be convened to hear an appeal. It will consist of 3 members taken at random all of trusted status. They will all need to have badges to hear appeals. That will require them to pass tests set by Zillerium to test basic legal principles. Zillerium will also provide free courses for such materials. They will include legal principles such as proportionality and consistency. At least one member of the Appeal Panel must hold a professional status. If the panel hears a cross border case, all three panellists must be professionally recognised.
 
 The appealing party will produce a document and they may cite earlier and similar cases. 
 
