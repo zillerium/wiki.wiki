@@ -47,7 +47,8 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [6.14 Constitutional Law](#614-constitutional-law)
   * [6.15 Legislation](#615-legislation)
   * [6.16 Costs](#616-costs)
-  * [6.17 Summary](#617-summary)
+  * [6.18 Legal Systems](#618-legal-systems)
+  * [6.18 Summary](#618-summary)
 - [7.0 Reviews](#70-reviews)
 - [8.0 Tokens](#80-tokens)
   * [8.1 Creation of Tokens](#81-creation-of-tokens)
@@ -416,7 +417,17 @@ The original Equity system in England grew from a principle that fairness and no
 
 Therefore, in Zillerium costs would be kept to reasonable levels and awarded by the equivalent of a "cost judge" in real cases. This would work by a member of the Appeals Panel assigning costs. That member is independent to the original case and the actual litigants. The panels need to be aware that costs should be kept to reasonable levels. A cost judgment would list the reasons and be expected to meet the standards of other similar cases.
 
-## 6.17 Summary
+## 6.18 Legal Systems
+
+Most people are under law based on a few legal principles. The list below shows some main ones by population[7]:
+
+1. English Common Law (30%)
+2. Napoleonic Law (23%)
+3. Roman Germanic (11%)
+ 
+Panellists when sitting would be expected to understand the relevant legal principles which applied to the locations of the parties involved. In cases involving a conflict between two legal principles then the panel should decide on the least offensive solution. 
+
+## 6.18 Summary
 
 ![Legal Structure](https://s11.postimg.org/qf0g1qxfn/zilleriumlegalstructure.png)
 
@@ -695,3 +706,4 @@ Integration into identity systems is possible, eg [Identi](http://identi.fi/). H
 4. [SADC](http://www.blog.kpmgafrica.com/e-commerce-trends-angola/)
 5. [Berners-Lee](http://www.dailymail.co.uk/sciencetech/article-3631018/Tim-Berners-Lee-s-vision-internet-future-revealed-Pioneers-says-wants-no-censorship-centralised-control.html)
 6. [OpenBazaar](http://www.newsbtc.com/2016/11/19/openbazaar-offers-decentralized-free-trade-platform-silk-road-never/)
+7. [Legal Systems](https://www.sweetandmaxwell.co.uk/about-us/press-releases/061108.pdf)
