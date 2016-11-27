@@ -301,6 +301,11 @@ When a dispute is raised, 3 trusted buyers and 2 trusted sellers are convened vi
 
 The dispute resolvers will vote on the case and a binding decision is reached. A decision is published. People making the decision must be independent to one another and to the parties involved in the dispute. This is measured by the degree of chat they have or friend links. People personally friendly with others in the dispute process may not contribute.
 
+Litigants may not proceed to the dispute panel until a genuine effort was made to resolve the dispute at a peer to peer level. The Dispute Panel (DP) will ask for evidence (eg emails) to confirm such an effort was made. The 
+DP is not there is resolve trivial disagreements but genuine disputes. Most disputes would be resolved by P2P action directly between the parties. 
+
+To convene a DP is a costly process and time consuming: parties not serious about negotiation and resolution would be penalised by the DP (eg reputation adjusted accordingly).
+
 ## 6.3 Supervised Transaction
 
 If a supervisor was present in the transaction then they are liable to settle any decision made from the dispute.
