@@ -2,6 +2,7 @@
 
 Originator: Trevor Oakley, November 2016, Essex, United Kingdom
  
+ 
 - [Zillerium White Paper](#zillerium-white-paper)
 - [Abstract](#abstract)
 - [1.0 Introduction](#10-introduction)
@@ -87,7 +88,8 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [14.11 Services](#1411-services)
   * [14.12 Supply Chain](#1412-supply-chain)
   * [14.13 Identity](#1413-identity)
-  * [References](#references)
+- [15.0 Free Speech](#150-free-speech)
+- [References](#references)
  
  
 <a name="abstract"/>
