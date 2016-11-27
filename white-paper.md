@@ -227,7 +227,9 @@ Sales tax is not payable under many circumstances. The approvals blockchain has 
 
 ## 5.1 Join
 
-Joining Zillerium is achieved by a prospective member confirming their identity with an identity service such as ShoCard[3] and submitting an application to Zillerium.
+Zillerium has full membership - achieved by using a full identity service such as ShoCard[3] or uPort- and cash members who register without confirming their identity (not open to sellers - only buyers).
+
+Cash members may not use any dispute resolution services. 
 
 ## 5.1 Escrow Transactions
 
@@ -465,7 +467,11 @@ Product was great|3|1.5
 
  ![Zillerium Review](https://s17.postimg.org/qppa2ve1b/zilleriumreviewgit_1.png)
 
- 
+Reviews heavily voted down (determined by a statistical system) will be hidden (ie class as offensive or spam) and if a reviewer persists in such reviews, their rights to review will be restricted - this is done by the Dispute Panel following an alert from the review systems about abuse. 
+
+Free speech is a core value in Zillerium, hence the DP will only take action in cases of obvious abuse (not simply expressing unpopular views).
+
+Members may block another's persons reviews from their own displays, if they find the reviews offensive. 
 
 <a name="tokens"/>
 # 8.0 Tokens
