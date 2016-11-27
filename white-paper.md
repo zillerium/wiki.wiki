@@ -231,6 +231,10 @@ Zillerium has full membership - achieved by using a full identity service such a
 
 Cash members may not use any dispute resolution services. 
 
+Buyers who buy regularly or large purchases need to register as a full member. What constitutes large or regular is defined by statistical procedures relative to other trade and locality (eg a 1000 dollars in New York may not be much but a 1000 dollars in India may be a lot). 
+
+These procedures are required to ensure Zillerium is used for genuine trade and not money laundering or some other illegal purpose. 
+
 ## 5.1 Escrow Transactions
 
 Escrow will hold funds until the buyer and seller agree the goods were delivered or a dispute is raised and decided. To ensure good cash flow for sellers, escrow will only be used for unproven sellers. To remove the escrow restriction, a seller needs to obtain favourable votes from 10 buyers during a one month period, and the buyers need to non-escrow buyers themselves.
@@ -407,6 +411,8 @@ Constitutional law is the highest form of law in a jurisdiction but also it is l
 
 Zillerium law at this level would define the scope of panels, the rights given to all members, and the scope of decisions. A two third majority is needed to pass any constitutional change. 
 
+Certain key policies in the operation of Zillerium (eg how to identify reviews as spam) are subject to constitutional law. 
+
 ## 6.15 Legislation
 
 In common law jurisdictions, law itself is made in the Court. But legislation provides a general statement of law. There are many instances of cases in which the Court has "struck down" legislation. So the Court - or the panels in Zillerium - have the final say.
@@ -569,6 +575,7 @@ Supervisor Allowed | Supervisor Allowed | Trading & Reputation
 Appeal Mediator|Appeal Mediator| Trading & Reputation
 Professional (Law)|Professional (Law)|Qualifications
 Reputation|Reputation|Earned
+Request Information Rights|Request Information Rights|Default
 
 A Supervisor status is an advanced status in Zillerium and subject to identity proof being presented before the Dispute Panel. The decision in the Dispute Panel needs to also be approved by the Appeal Panel to confirm a Supervisor Status. 
 
@@ -717,6 +724,9 @@ Zillerium could be extended to allow supply chain architectures so that products
 
 Integration into identity systems is possible, eg [Identi](http://identi.fi/). Hence uses could see a user profile in terms of web reputation.
 
+# 15.0 Free Speech
+
+Zillerium is committed to free speech. Members may ask for Zillerium policies via a request. If this is abused (eg by one person making hundreds of requests who is not a journalist) then the right to seek information may be restricted by an AP. 
  
 # References
 
