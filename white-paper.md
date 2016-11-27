@@ -587,6 +587,7 @@ Buy in jurisdiction Y|Sell in jurisdiction Y
 Locality L|Locality L
 Language Z|Language Z
 Supervised by Buyer B| Supervised by Seller S
+Membership Type|Membership Type
 
 # 11 Reputation
 
