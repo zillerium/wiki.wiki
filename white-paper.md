@@ -710,7 +710,8 @@ Zillerium could be extended to allow supply chain architectures so that products
 
 Integration into identity systems is possible, eg [Identi](http://identi.fi/). Hence uses could see a user profile in terms of web reputation.
 
-## References
+ 
+# References
 
 1. [ISIC](http://unstats.un.org/unsd/publication/seriesM/seriesm_4rev4e.pdf)
 2. [Languages]( https://www.ethnologue.com/browse/names)
