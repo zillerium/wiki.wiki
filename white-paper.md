@@ -542,15 +542,16 @@ Buyer|Seller| Criteria
 Browse Only | Browse Only | Default
 Buy cross-border|Sell cross-border | 10 votes
  |Sell with escrow only | Default
-Mediate Disputes|Mediate Disputes | Trading History
+Mediate Disputes|Mediate Disputes | Trading & Reputation
 Buyer Group Membership Allowed| | Default
 Invite Seller Bids| | Default
 Right to write reviews| | Default
 Rights to Buy|Rights to Sell | Default
 Trusted |Trusted | Trading History
-Supervisor Allowed | Supervisor Allowed | Trading History
-Appeal Mediator|Appeal Mediator| Trading History
+Supervisor Allowed | Supervisor Allowed | Trading & Reputation
+Appeal Mediator|Appeal Mediator| Trading & Reputation
 Professional (Law)|Professional (Law)|Qualifications
+Reputation|Reputation|Earned
 
 A Supervisor status is an advanced status in Zillerium and subject to identity proof being presented before the Dispute Panel. The decision in the Dispute Panel needs to also be approved by the Appeal Panel to confirm a Supervisor Status. 
 
