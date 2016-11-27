@@ -357,15 +357,21 @@ Decision|Facts|Reason|Principle
  -------------:| -------------:| -------------:| -------------:| 
 No refund| Goods delivered late and buyer has purchased elsewhere| Promise made to the buyer conditional on his purchase; seller failed to deliver on time; buyer purchased from a new seller; **but buyer failed to communicate to the seller he had purchased elsewhere**| Conditional Purchase based on Seller Promise
 
-As with the High Court in England, the Zillerium Appeal Panel may be split into divisions to reflect the complexity of certain cases, eg disputes, governance, constitutional, cross-border. 
+As with the High Court in England, the Zillerium Appeal Panel (AP) may be split into divisions to reflect the complexity of certain cases, eg disputes, governance, constitutional, cross-border. 
+
+There is no automatic right of access to the AP. The DP must grant permission to appeal. In cases of alleged procedural impropriety (PI) then no DP permission would be needed by the procedural impropriety mechanisms would be followed. 
+
+Zillerium is committed to free speech and in cases where unfairness exists but cannot be proved, the free speech mechanisms would expose it anyway and the AP would be convened to take action (via PI procedures).
 
 ## 6.9 Supreme Decisions
 
 In a normal judicial court process a final court exists to decide matters of fundamental law. The Court at this level only considers legal principles which serve the wider interest and it will only consider a principle of law. 
 
-In Zillerium, a supreme panel may meet to assess a principle of Zillerium law which is fundamental to the operation of trade or governance in Zillerium. The earlier panels must agree to send the case up the Supreme Panel. Panel members are drawn from the community and they must have a law qualification at a university law. Nine people are selected to sit on the panel. 
+In Zillerium, a supreme panel may meet to assess a principle of Zillerium law which is fundamental to the operation of trade or governance in Zillerium. The earlier panels must agree to send the case up the Supreme Panel (SP). Panel members are drawn from the community and they must have a law qualification at a university law. Nine people are selected to sit on the panel. 
 
 Decisions may not be overruled. They can be developed if the community feels strongly about it, then the governance procedures of Zillerium may be changed by a voting mechanism if two thirds want a change. The new change may render the decision ineffective. 
+
+Permission is needed by the AP to take a case to the SP.
 
 ## 6.10 Procedural Impropriety
 
