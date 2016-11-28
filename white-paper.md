@@ -246,6 +246,8 @@ Escrow will hold funds until the buyer and seller agree the goods were delivered
 
 Supervision is how Zillerium maintains security and safety. For the seller, the supervisor is a member who insures the transaction. For the buyer, a supervisor guarantees the payment to the seller. 
 
+The Supervisor of last resort is Zillerium itself. Zillerium is able to supervise transactions (this is basically insurance). Zillerium would only do this when no other supervisors are available (ie supervision of a n existing supervisor). There would be a fee for this insurance based on the level of risk involved. 
+
 ### 5.2.1 Selling
 
 For the seller, a supervised transaction may improve buyer confidence. Disputes would be made against the supervisor and if settled in the buyer's favour would be paid more easily than if the seller had to pay.
