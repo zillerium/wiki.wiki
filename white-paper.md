@@ -2,7 +2,6 @@
 
 Originator: Trevor Oakley, November 2016, Essex, United Kingdom
  
- 
 - [Zillerium White Paper](#zillerium-white-paper)
 - [Abstract](#abstract)
 - [1.0 Introduction](#10-introduction)
@@ -32,6 +31,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [5.5 Badges](#55-badges)
   * [5.6 Buying, Selling, Reviews, Messaging](#56-buying-selling-reviews-messaging)
   * [5.7 Searching](#57-searching)
+  * [5.8 Invoicing](#58-invoicing)
 - [6.0 Disputes](#60-disputes)
   * [6.1 Dispute Overview](#61-dispute-overview)
   * [6.2 Dispute Resolution](#62-dispute-resolution)
@@ -64,6 +64,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [10.1 Cross-border Sales](#101-cross-border-sales)
   * [10.2 Vertical Badges (Public)](#102-vertical-badges-public)
   * [10.3 Horizontal Badges (Private)](#103-horizontal-badges-private)
+  * [10.4](#104)
 - [11 Reputation](#11-reputation)
   * [11.1 Earning](#111-earning)
   * [11.2 Losing](#112-losing)
@@ -89,7 +90,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [14.12 Supply Chain](#1412-supply-chain)
   * [14.13 Identity](#1413-identity)
 - [15.0 Free Speech](#150-free-speech)
-- [References](#references)
+- [References](#references)  
  
  
 <a name="abstract"/>
@@ -291,6 +292,9 @@ Zillerium has an extensive search facility with feedback. Feedback is used to de
 
 Searches will have filters which work to incorporate user preferences into the search results.
 
+## 5.8 Invoicing
+
+Zillerium will also invoice the buyer and seller automatically when the relationship is B2B. 
 
 <a name="disputes"/>
 # 6.0 Disputes
@@ -315,6 +319,8 @@ Litigants may not proceed to the dispute panel until a genuine effort was made t
 DP is not there is resolve trivial disagreements but genuine disputes. Most disputes would be resolved by P2P action directly between the parties. 
 
 To convene a DP is a costly process and time consuming: parties not serious about negotiation and resolution would be penalised by the DP (eg reputation adjusted accordingly).
+
+It is possible for the buyer and seller to select a professional arbitration service and this service must be approved by the Appeals Panel as a valid professional service. 
 
 ## 6.3 Supervised Transaction
 
@@ -599,6 +605,10 @@ Locality L|Locality L
 Language Z|Language Z
 Supervised by Buyer B| Supervised by Seller S
 Membership Type|Membership Type
+
+## 10.4
+
+Professionals under Zillerium who do not buy and sell will have vertical badge to signify their professional status and horizontal badges to describe their languages and location. 
 
 # 11 Reputation
 
