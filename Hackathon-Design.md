@@ -36,6 +36,8 @@ The screen has a button for showing all disputes. No filtering, no date selectio
 
  [Prodash](http://zillerium.com/hackathon/prodash.html)
 
+![proscreenshot](http://zillerium.com/img/proscreenshot.jpg)
+
 ### Dispute Screen
 
 - List of disputes (all). There is no filtering. No scrolling. The professional can award dispute to buyer or seller. 
@@ -43,6 +45,8 @@ The screen has a button for showing all disputes. No filtering, no date selectio
 ![prodispute](http://zillerium.com/img/professionalscreen.jpg)
 
 [Pro Disputes](http://zillerium.com/hackathon/disputescreen.html)
+
+![proscreenshot](http://zillerium.com/img/prodisputescreenshot.jpg)
 
 ## Buyer Screen
 
