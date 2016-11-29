@@ -15,17 +15,17 @@ No sign up - three accounts manually added - one for buyer, seller, and professi
 
 User signs in with a username and pwd. No reminder, no additional functions, just sign in. 
 
-![sign in](zillerium.com/img/loginscreen.jog)
+![sign in](http://zillerium.com/img/loginscreen.jog)
 
 # Dashboard
 
 The user sees one of three screens according to status (buyer, seller, pro).
 
-![pro](zillerium.com/img/prodashboard.jpg)
+![pro](http://zillerium.com/img/prodashboard.jpg)
 
-![buyer](zillerium.com/img/buyerdashboard.jpg)
+![buyer](http://zillerium.com/img/buyerdashboard.jpg)
 
-![seller](zillerium.com/img/sellerdashboard.jpg)
+![seller](http://zillerium.com/img/sellerdashboard.jpg)
 
 
 
