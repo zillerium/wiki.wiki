@@ -27,17 +27,21 @@ The user sees one of three screens according to status (buyer, seller, pro).
 
 The screen has a button for showing all disputes. No filtering, no date selection.
 
- [Prodash](http://zillerium.com/hackathon/prodash.html)
+
 
 ### Show Disputes
 
 ![pro](http://zillerium.com/img/prodashboard.jpg)
+
+ [Prodash](http://zillerium.com/hackathon/prodash.html)
 
 ### Dispute Screen
 
 - List of disputes (all). There is no filtering. No scrolling. The professional can award dispute to buyer or seller. 
 
 ![prodispute](http://zillerium.com/img/professionalscreen.jpg)
+
+[Pro Disputes](http://zillerium.com/hackathon/disputescreen.html)
 
 ## Buyer Screen
 
@@ -148,5 +152,4 @@ A real system would be much more complex with buying terms negotiation screens, 
 For the hackathon we just want to show the blockchain can handle a buying transaction and handle a dispute process. The invoicing is shown in real time. 
 
  
-
 
