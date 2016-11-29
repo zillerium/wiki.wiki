@@ -28,7 +28,7 @@ The user sees one of three screens according to status (buyer, seller, pro).
 
 The screen has a button for showing all disputes. No filtering, no date selection.
 
-![Login](http://zillerium.com/img/proscreenshot.jpg)
+ 
 
 ### Show Disputes
 
@@ -66,7 +66,7 @@ Buyer can see orders or make an order.
 
 [Purchase Screen](http://zillerium.com/hackathon/purchasescreen.html)
 
-
+![zilleriumbuyerscreenshot2](http://zillerium.com/img/zilleriumbuyerscreenshot2.jpg)
 
 ## Seller Screen
 
@@ -75,6 +75,9 @@ Seller has button to show all orders. No filtering.
 ![seller](http://zillerium.com/img/sellerdashboard.jpg)
 
 [Seller List Screen](http://zillerium.com/hackathon/sellerorders.html)
+
+
+
 
 
 ### Seller List Screen
