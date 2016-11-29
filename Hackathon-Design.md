@@ -7,6 +7,11 @@ B2B system:
 2. Seller
 3. Professional (mediate)
 
+# Priorities
+
+1. Buyer/Seller only at first.
+2. Add mediation if time allows.
+
 # Accounts
 
 No sign up - three accounts manually added - one for buyer, seller, and professional. The blockchain for usernames has a name, pwd, flag (for buyer, seller, professional status).
