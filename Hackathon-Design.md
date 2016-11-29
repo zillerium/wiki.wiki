@@ -51,7 +51,7 @@ Buyer can see orders or make an order.
 
  ![buyingscreen](http://zillerium.com/img/buyinglist.jpg)
 
-[List Orders](http://zillerium.com/hackathon/buyingscreen.html)
+[List Orders](http://zillerium.com/hackathon/buyerscreen.html)
 
 ### Buying Screen
 
