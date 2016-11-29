@@ -91,6 +91,7 @@ Seller has button to show all orders. No filtering.
 
 - screen to change system date for testing.
 
+[sys date](http://zillerium.com/hackathon/sysdate.html)
 # Use Cases
 
 ## Normal Txn
