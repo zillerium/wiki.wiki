@@ -16,8 +16,8 @@ No sign up - three accounts manually added - one for buyer, seller, and professi
 User signs in with a username and pwd. No reminder, no additional functions, just sign in. 
 
 ![sign in](http://zillerium.com/img/loginscreen.jpg)
-
-[http://zillerium.com/hackathon/userlogin.html](Signin)
+ [Signin](http://zillerium.com/hackathon/userlogin.html)
+ 
 
 # Dashboard
 
@@ -27,7 +27,7 @@ The user sees one of three screens according to status (buyer, seller, pro).
 
 The screen has a button for showing all disputes. No filtering, no date selection.
 
-[http://zillerium.com/hackathon/prodash.html](Prodash)
+ [Prodash](http://zillerium.com/hackathon/prodash.html)
 
 ### Show Disputes
 
@@ -148,6 +148,5 @@ A real system would be much more complex with buying terms negotiation screens, 
 For the hackathon we just want to show the blockchain can handle a buying transaction and handle a dispute process. The invoicing is shown in real time. 
 
  
-
 
 
