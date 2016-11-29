@@ -25,18 +25,36 @@ The user sees one of three screens according to status (buyer, seller, pro).
 
 The screen has a button for showing all disputes. No filtering, no date selection.
 
+### Show Disputes
+
 ![pro](http://zillerium.com/img/prodashboard.jpg)
+
+### Dispute Screen
+
+- List of disputes (all). There is no filtering. No scrolling. The professional can award dispute to buyer or seller. 
+
+![prodispute](http://zillerium.com/img/professionalscreen.jpg)
 
 ## Buyer Screen
 
 Buyer can see orders or make an order.
 
-![buyer](http://zillerium.com/img/buyerdashboard.jpg)
+### See Orders
+
+ 
+
+### Buying Screen
+
+![buyingscreen](http://zillerium.com/img/buyingscreen.jpg)
 
 ## Seller Screen
 
+Seller has button to show all orders. No filtering.
+
 ![seller](http://zillerium.com/img/sellerdashboard.jpg)
 
+
+![sellerscreen](http://zillerium.com/img/sellerscreen.jpg)
 
 
 
