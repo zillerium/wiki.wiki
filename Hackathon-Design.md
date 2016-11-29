@@ -54,7 +54,7 @@ Seller has button to show all orders. No filtering.
 ![seller](http://zillerium.com/img/sellerdashboard.jpg)
 
 
-![sellerscreen](http://zillerium.com/img/sellerscreen.jpg)
+![sellerscreen](http://zillerium.com/img/sellingscreen.jpg)
 
 
 
