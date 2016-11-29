@@ -28,7 +28,7 @@ The user sees one of three screens according to status (buyer, seller, pro).
 
 The screen has a button for showing all disputes. No filtering, no date selection.
 
-
+![Login](http://zillerium.com/img/proscreenshot.jpg)
 
 ### Show Disputes
 
