@@ -41,7 +41,8 @@ Buyer can see orders or make an order.
 
 ### See Orders
 
- 
+ ![buyingscreen](http://zillerium.com/img/buyinglist.jpg)
+
 
 ### Buying Screen
 
@@ -50,11 +51,99 @@ Buyer can see orders or make an order.
 ## Seller Screen
 
 Seller has button to show all orders. No filtering.
-
+### seller dash Screen
 ![seller](http://zillerium.com/img/sellerdashboard.jpg)
 
-
+### Seller List Screen
 ![sellerscreen](http://zillerium.com/img/sellingscreen.jpg)
+
+
+# System Date
+
+- screen to change system date for testing.
+
+# Use Cases
+
+## Normal Txn
+
+1. Order Today
+2. Change date for 30 days 
+3. Payment due
+4. Buyer Makes Payment
+
+
+## Disputed Txn
+
+1. Order Today
+2. Dispute
+3. Pro settles.
+4. Buyer Pays
+
+## Late Txn
+
+1. Order Today
+2. Change Date to 60 days
+3. Buyer is Late
+
+# Hackathon Notes
+
+## Scope
+
+All screens to be as simple as possible. No scrolling functions, no searches, no dropdown boxes.
+
+The buyer order screen - all data hardcoded except qty.
+
+Dispute screen - just two options - buyer or seller award.
+
+
+# Processing
+
+## Signin
+
+User enters correct details and is direct to one of three dashboards (buyer, seller, pro). Wrong entry displays a message there is an error - no reminder. 
+
+## Dashboards
+
+The screens should be as simple as possible. Just showing one or two buttons and a system date.
+
+## Buyer Screen
+
+All data is hardcoded except qty. Only one product on system. No chance to change it. All purchases on 30 day credit. No negotiation on price.
+
+## Seller Screen
+
+- a list only - no user functions. No scrolling.
+
+## Pro Screen
+
+- a list with an award button. If this is difficult use a list, and one button at the top of the screen stating:
+
+Case Number: _______  Decision: Buyer/Seller
+
+
+# Blockchain Processing
+
+1. Identity BC - username, pwd
+2. PurchaseLedger - buyer username, purchaseid, qty, partNumber, Price
+3. PartLedger - partNumber, description, image location on web (http)
+4. SalesLeder - seller username, salesid, qty, partNumber, Price
+5. DisputeLedger - Case, purchaseid, salesid, decision
+6. AccountLedger - partNumber, buyer username, seller username, price
+
+AccountLedger has agreed pricing for products. B2B sales have agreed pricing by account - they depend on volume etc for the buyer account. 
+
+# System 
+
+This is a cut down system to show the following basic functions - 
+
+1. Order
+2. Settlement
+
+A real system would be much more complex with buying terms negotiation screens, volume targets, rebates, search options, and many more options. 
+
+For the hackathon we just want to show the blockchain can handle a buying transaction and handle a dispute process. The invoicing is shown in real time. 
+
+ 
 
 
 
