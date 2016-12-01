@@ -64,7 +64,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [10.1 Cross-border Sales](#101-cross-border-sales)
   * [10.2 Vertical Badges (Public)](#102-vertical-badges-public)
   * [10.3 Horizontal Badges (Private)](#103-horizontal-badges-private)
-  * [10.4](#104)
+  * [10.4 Professionals](#104-professionals)
 - [11 Reputation](#11-reputation)
   * [11.1 Earning](#111-earning)
   * [11.2 Losing](#112-losing)
@@ -91,7 +91,8 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [14.13 Identity](#1413-identity)
   * [14.14 Third Party Apps](#1414-third-party-apps)
   * [14.15 Video integrations](#1415-video-integrations)
-  * [14.16 Channels](#1416-channels)
+  * [14.16 Digital Products](#1416-digital-products)
+  * [14.17 Channels](#1417-channels)
 - [15.0 Free Speech](#150-free-speech)
 - [References](#references)
  
@@ -610,9 +611,9 @@ Language Z|Language Z
 Supervised by Buyer B| Supervised by Seller S
 Membership Type|Membership Type
 
-## 10.4
+## 10.4 Professionals
 
-Professionals under Zillerium who do not buy and sell will have vertical badge to signify their professional status and horizontal badges to describe their languages and location. 
+Professionals under Zillerium who do not buy and sell will have their vertical badge to signify their professional status and horizontal badges to describe their languages and location. 
 
 # 11 Reputation
 
@@ -749,9 +750,15 @@ We expect that many third party apps will be added, including apps such as purse
 
 ## 14.15 Video integrations
 
-Many product videos exist, such as via sites on keek, vine and others. We expect integration of these types of videos into Zillerium.
+Many product videos exist, such as via sites on keek, vine and others. We expect integration of these types of videos into Zillerium. Here is an example of a product video at  [Product Hunt](https://www.producthunt.com/posts/flowmotion-one-2); another [Flow Motion](https://www.youtube.com/watch?v=sOn3FVrcrJA) shows how a camera can be used on a bike. Videos of this kind can be linked into voting systems as outlined already with token rewards for the video producers. 
 
-## 14.16 Channels
+These type of options allow people to see the role and availability of what products exist. 
+
+## 14.16 Digital Products
+
+Digital products are now becoming important in many markets, this post from Product Hunter shows a [12K Filter](https://www.producthunt.com/posts/12k-filter) product. Zillerium can integrate digital products supported by the normal framework at Zillerium.
+
+## 14.17 Channels
 
 The concept of channels is very important in a sales and media process. We expect users to define channels to reflect special purposes such as sale of goods within a country. 
 
