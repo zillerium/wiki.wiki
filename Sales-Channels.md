@@ -22,10 +22,35 @@ We present some sites now selling actively. These types of sites could be integr
 
 Reference - [Top 50 Sites](https://paulnrogers.com/top-50-ecommerce-websites/)
 
-1. [Clothing, Jewellery](www.netaporter.com)
-2. [Fashion](https://www.mrporter.com/)
-3. [Clothing](http://www.gievesandhawkes.com/)
+1. [Net A Porter (fashion)](www.netaporter.com)
+2. [Mr Porter (Fashion)](https://www.mrporter.com/)
+3. [Grieves and Hawkes (Fashion)](http://www.gievesandhawkes.com/)
+4. [Watch Gallery](https://www.thewatchgallery.com/)
+5. [Body Shop](https://www.thebodyshop.com/en-gb/)
+6. [Made.com (furniture)](http://www.made.com/)
+7. [Bloomingdales](http://www.bloomingdales.com/)
+8. [Selfridges](http://www.selfridges.com/GB/en/)
+9. [Jessops (electricals)](http://www.jessops.com/)
+10. [Harrods](http://www.harrods.com/)
+11. [ASOS (Fashion)](http://www.asos.com/men/)
+12. [Myla (Fashion)](http://www.myla.com/)
+13. [House of Fraser](http://www.houseoffraser.co.uk/)
+14. [Harvey Nichols (fashion)](http://www.harveynichols.com/)
+15. [Watch Shop](http://www.watchshop.com/)
+16. [Sports](http://www.wiggle.co.uk/)
+17. [Beds](http://www.dreams.co.uk/)
 
 
+
+
+# Brand Identity
+
+The channel owners can maintain their own brand identities.
+
+# Big Data
+
+Many ecommerce services (eg shopify) are designed for small catalogues compared to Big Data based catalogues. We can offer solutions for large amounts of data.
+
+There are many templates and similar products but really are helpers to building websites. Zillerium is more of a solution which includes the data and the structure to build a sales channel. 
 
 
