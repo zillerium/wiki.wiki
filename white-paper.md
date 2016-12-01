@@ -89,8 +89,12 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [14.11 Services](#1411-services)
   * [14.12 Supply Chain](#1412-supply-chain)
   * [14.13 Identity](#1413-identity)
+  * [14.14 Third Party Apps](#1414-third-party-apps)
+  * [14.15 Video integrations](#1415-video-integrations)
+  * [14.16 Channels](#1416-channels)
 - [15.0 Free Speech](#150-free-speech)
-- [References](#references)  
+- [References](#references)
+ 
  
  
 <a name="abstract"/>
@@ -737,6 +741,19 @@ Zillerium could be extended to allow supply chain architectures so that products
 ## 14.13 Identity
 
 Integration into identity systems is possible, eg [Identi](http://identi.fi/). Hence uses could see a user profile in terms of web reputation.
+
+## 14.14 Third Party Apps
+
+We expect that many third party apps will be added, including apps such as purse.io and others.
+
+
+## 14.15 Video integrations
+
+Many product videos exist, such as via sites on keek, vine and others. We expect integration of these types of videos into Zillerium.
+
+## 14.16 Channels
+
+The concept of channels is very important in a sales and media process. We expect users to define channels to reflect special purposes such as sale of goods within a country. 
 
 # 15.0 Free Speech
 
