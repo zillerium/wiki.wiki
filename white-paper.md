@@ -51,6 +51,9 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [6.18 Legal Systems](#618-legal-systems)
   * [6.19 Summary](#619-summary)
 - [7.0 Reviews](#70-reviews)
+  * [7.1 Votes](#71-votes)
+  * [7.2 Free Speech](#72-free-speech)
+  * [7.3 Rewards](#73-rewards)
 - [8.0 Tokens](#80-tokens)
   * [8.1 Creation of Tokens](#81-creation-of-tokens)
   * [8.2 Benefit of Tokens](#82-benefit-of-tokens)
@@ -472,6 +475,8 @@ As a general guide, people buying and selling under Zillerium are expected to ob
 
 Reviews may only be made by a buyer who has received a review key from the seller following a purchase. The review key uniquely identifies the transaction. A review is made onto the public blockchain and is accessible by anyone.
 
+## 7.1 Votes
+
 Reviews may receive votes from other buyers who has review keys following their purchases. These new keys entitles the buyers to leave their own reviews too. The vote generates a token payment to the author. This is recognition that the review they authored was useful.
 
 A vote improves the reputation of the buyer who votes. There a no token for voting, to discourage buyers voting for the sake of it.
@@ -492,9 +497,16 @@ Product was great|3|1.5
 
 Reviews heavily voted down (determined by a statistical system) will be hidden (ie class as offensive or spam) and if a reviewer persists in such reviews, their rights to review will be restricted - this is done by the Dispute Panel following an alert from the review systems about abuse. 
 
+## 7.2 Free Speech
+
 Free speech is a core value in Zillerium, hence the DP will only take action in cases of obvious abuse (not simply expressing unpopular views).
 
 Members may block another's persons reviews from their own displays, if they find the reviews offensive. 
+
+## 7.3 Rewards
+
+Rewards are also based on a statistical analysis of the voting process. This is to maintain stability in tokens. If there were steep increases in the number of upvotes, the size of the token payment would be adjusted to maintain stability. 
+
 
 <a name="tokens"/>
 # 8.0 Tokens
