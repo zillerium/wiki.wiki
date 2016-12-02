@@ -49,7 +49,7 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [6.15 Legislation](#615-legislation)
   * [6.16 Costs](#616-costs)
   * [6.18 Legal Systems](#618-legal-systems)
-  * [6.18 Summary](#618-summary)
+  * [6.19 Summary](#619-summary)
 - [7.0 Reviews](#70-reviews)
 - [8.0 Tokens](#80-tokens)
   * [8.1 Creation of Tokens](#81-creation-of-tokens)
@@ -461,7 +461,9 @@ Most people are under law based on a few legal principles. The list below shows 
  
 Panellists when sitting would be expected to understand the relevant legal principles which applied to the locations of the parties involved. In cases involving a conflict between two legal principles then the panel should decide on the least offensive solution. 
 
-## 6.18 Summary
+As a general guide, people buying and selling under Zillerium are expected to observe the relevant laws in their jurisdiction. 
+
+## 6.19 Summary
 
 ![Legal Structure](https://s11.postimg.org/qf0g1qxfn/zilleriumlegalstructure.png)
 
