@@ -49,7 +49,9 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [6.15 Legislation](#615-legislation)
   * [6.16 Costs](#616-costs)
   * [6.18 Legal Systems](#618-legal-systems)
-  * [6.19 Summary](#619-summary)
+  * [6.19 Arbitration - Alternative Dispute Resolution (ADR)](#619-arbitration---alternative-dispute-resolution-adr)
+  * [6.20 Online Dispute Resolution](#620-online-dispute-resolution)
+  * [6.21 Summary](#621-summary)
 - [7.0 Reviews](#70-reviews)
   * [7.1 Votes](#71-votes)
   * [7.2 Free Speech](#72-free-speech)
@@ -98,7 +100,6 @@ Originator: Trevor Oakley, November 2016, Essex, United Kingdom
   * [14.17 Channels](#1417-channels)
 - [15.0 Free Speech](#150-free-speech)
 - [References](#references)
- 
  
  
 <a name="abstract"/>
@@ -466,9 +467,20 @@ Panellists when sitting would be expected to understand the relevant legal princ
 
 As a general guide, people buying and selling under Zillerium are expected to observe the relevant laws in their jurisdiction. 
 
-## 6.19 Summary
+## 6.19 Arbitration - Alternative Dispute Resolution (ADR)
+
+For resolving disputes the buyer and the seller may agree on a third party arbitration service. Any decisions would be enforced under the scheme shown in this document, optionally they could proceed to a law court under international treaties.
+
+
+## 6.20 Online Dispute Resolution
+
+Parties may choose to use an ODR service - there is one in the EU and one being implemented in the UK in 2017. These services are full legal services.  
+
+## 6.21 Summary
 
 ![Legal Structure](https://s11.postimg.org/qf0g1qxfn/zilleriumlegalstructure.png)
+
+ODR and ADR services could be used in conjunction with the internal Zillerium resolution services - ie panel decisions could be subject to an ODR decision if the parties agreed that at the time of the sales contract. 
 
 <a name="reviews"/>
 # 7.0 Reviews
