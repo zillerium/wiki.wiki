@@ -1,5 +1,8 @@
 # Business Proposition
 
+Retail is a complex market and one which is highly diverse. Since the 1990s there has been an interest in online sales but they are still a small percentage of overall retail (about 10% in many advanced countries). The issues faced by the retail sector are summarised below. 
+
+Consumer demand to buy online is high but to eliminate the barriers which exist, dramatic changes are needed.
 
 # Problem we are solving
 
@@ -14,6 +17,7 @@
 9. Retail is very competitive.
 10. Reviews are not owned by the reviewers.
 11. Deliveries can be hard for large items.
+12. Retailers are living on borrowed time, and not understanding the revolution which is taking place.
 
 # Solution
 
@@ -28,6 +32,7 @@
 9. Reputation can distinguish retailers.
 10. Reviews publicly owned. 
 11. Deliveries via networks (eg using branch based systems as owned by Travis Perkins, Plumb Center).
+12. We will allow consumers to act on their information to enact a purchase.
 
 # Why Solution Works
 
@@ -41,5 +46,6 @@
 8. Enormous choice for consumers requiring reviews and reputation systems to help make decisions.
 9. Reviews are now very influential in buying decisions.
 10. Adoption of the blockchain is now accepted by major institutions and governments.
+11. Consumers are engaged in a long buying journey. This can be dramatically shortened to meet consumer demand.
 
-
+ 
