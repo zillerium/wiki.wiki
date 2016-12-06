@@ -1,4 +1,4 @@
-Zillerium projects - Distribution & Retail Ecosystem
+# Zillerium projects - Distribution & Retail Ecosystem
 
 Zillerium is by design one of the biggest shake ups in distribution since the mercantile revolution in the 1800s.
 
