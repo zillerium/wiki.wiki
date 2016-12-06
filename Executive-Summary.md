@@ -3,6 +3,7 @@
 Retail today is very costly and it has been costly since the mercantile revolution in the 1800s. The market has changed rapidly due to the role of digital media, imported goods from China, and increased living standards, reviews, reputation, consumer focused demands, and high consumer expectations.
 
 Market demands are not being met, and an opportunity exists to meet market demand by implementing a new low-cost global ecosystem built on certain key concepts:
+
 1. Reputation based.
 2. Reviews widely available and identified as being genuine.
 3. Dispute resolution methods.
