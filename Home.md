@@ -7,3 +7,5 @@ Zillerium is by design one of the biggest shake ups in distribution since the me
 [Exec Summary](https://github.com/zillerium/wiki/wiki/Executive-Summary)
  
 [Business Proposition](https://github.com/zillerium/wiki/wiki/Business-Proposition)
+
+[Vision Document](https://github.com/zillerium/wiki/wiki/Vision-Document)
