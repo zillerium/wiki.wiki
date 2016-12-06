@@ -1,4 +1,4 @@
-Introduction
+# Introduction
 
 Retail today is very costly and it has been costly since the mercantile revolution in the 1800s. The market has changed rapidly due to the role of digital media, imported goods from China, and increased living standards, reviews, reputation, consumer focused demands, and high consumer expectations.
 
