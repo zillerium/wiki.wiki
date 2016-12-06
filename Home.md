@@ -1,6 +1,8 @@
-Zillerium projects
+Zillerium projects - Distribution & Retail Ecosystem
 
-[white-paper](https://github.com/zillerium/wiki/wiki/white-paper)
+Zillerium is by design one of the biggest shake ups in distribution since the mercantile revolution in the 1800s.
+
+[White Paper](https://github.com/zillerium/wiki/wiki/white-paper)
 
 [Exec Summary](https://github.com/zillerium/wiki/wiki/Executive-Summary)
  
