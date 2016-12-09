@@ -12,6 +12,18 @@ B2B system:
 1. Buyer/Seller only at first.
 2. Add mediation if time allows.
 
+# use cases
+
+## buyer - seller dispute resolution
+
+### pre-condition
+
+a sale contract exists between one buyer and one seller. 
+
+### steps
+
+1. 
+
 # Accounts
 
 No sign up - three accounts manually added - one for buyer, seller, and professional. The blockchain for usernames has a name, pwd, flag (for buyer, seller, professional status).
