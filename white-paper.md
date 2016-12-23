@@ -535,7 +535,7 @@ Tokens are rewards for using Zillerium. There are the following ways to earn tok
 
 ## 8.2 Benefit of Tokens
 
-All token holders receive a pro-rated monthly payment from Zillerium (75% of liquid funds). Zillerium has funds from its commercial activities such as charging for transactions.
+All token holders receive a pro-rated monthly payment from Zillerium (a percentage of liquid funds). Zillerium has funds from its commercial activities such as charging for transactions.
 
 Liquid Funds|Tokens in Circulation|Payment for each Token
 -------------:| -------------:| -------------:| 
