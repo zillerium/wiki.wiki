@@ -4,7 +4,7 @@
 
 We propose an ecosystem which will revolutionise e-commerce. The ecosystem is called Zillerium. It will act as a Kernel for commerce and have the following features:
 
-1. Facilitation of buying and selling of physical goods.
+1. Facilitation of buying and selling of physical goods without a geographical limitation.
 2. Creation, and access of public reviews.
 3. Dispute Handling via insurance companies and escrow.
 4. Reputation Building.
@@ -52,7 +52,7 @@ We propose allowing options such as Online Dispute Resolution (ODR), Arbitration
 
 # Regulation
 
-Some goods are illegal to sell. We propose "policing" this by using a community "alert" button following by a community driven process based on panels to judge whether or not a product should be sold in the ecosystem. 
+Some goods are illegal to sell. We propose "policing" this by using a community "alert" button followed by a community driven process based on panels to judge whether or not a product should be sold in the ecosystem. 
 
 The panel will consist of buyers and sellers of a certain standing in the community (trading record) and drawn from a diverse background but from the geographical location of the trader (ie people in London will judge want can be sold in London). 
 
