@@ -32,6 +32,11 @@ We propose a Proof of Value method to value reviews. A review may only be create
 
 Upvotes convert into token payments for the reviewer. Reviewer identities will be a pseudonym to stop people writing fake reviews for reward (ie upvoters will not actually know who left the review). 
 
+We propose usually the blockchain under Ethereum to manage Hash codes for reviews on IPFS, this will reduce gas costs.
+
+![Reviews & IPFS](https://s29.postimg.org/3s2bqug5j/reviewipfs.png)
+
+
 # Disputes
 
 Today banking transactions are insured normally and also card transactions. This is designed to build customer confidence. 
