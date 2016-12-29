@@ -1,0 +1,78 @@
+# Technical White Paper
+
+# Project Aims
+
+We propose an ecosystem which will revolutionise e-commerce. The ecosystem is called Zillerium. It will act as a Kernel for commerce and have the following features:
+
+1. Facilitation of buying and selling of physical goods.
+2. Creation, and access of public reviews.
+3. Dispute Handling via insurance companies and escrow.
+4. Reputation Building.
+5. Token rewards based on buying/selling/useful review creation/loading catalogues.
+
+# Buying and Selling Goods
+
+We propose an ecosystem which allows retailers to keep their own branding and still use Zillerium. We also propose that smaller retailers can use our own interface.
+
+The buying/selling mechanism will allow a buyer to find a product which is desirable and then buy that product from the seller. 
+
+The buyer and seller will trade in normal fiat currencies, but the movement of the payment will be via a cryto transaction. This has the following benefits:
+
+1. No bank account is needed for the buyer and/or the seller. This is very important in developing nations.
+2. Processing fees may be far less.
+3. A realtime invoice may be raised by the seller onto the blockchain. This is important for B2B credit accounts which have invoices delayed for weeks. 
+
+# Reviews
+
+We propose a Proof of Value method to value reviews. A review may only be created as follows:
+
+1. Proof of Purchase is obtained (ie the buyer is a confirmed buyer).
+2. Proof of Value (upvote) is obtained. 
+3. An upvoter may only upvote when they also have a Proof of Purchase confirmation. 
+
+Upvotes convert into token payments for the reviewer. Reviewer identities will be a pseudonym to stop people writing fake reviews for reward (ie upvoters will not actually know who left the review). 
+
+# Disputes
+
+Today banking transactions are insured normally and also card transactions. This is designed to build customer confidence. 
+
+We propose in Zillerium for an insurance company to cover the value of the buying transaction, this will include cover for sellers or buyers defaulting on their contractual duties. In B2B trade, insurance is very common. We are extending that practice onto the blockchain, via a third party, so that all transactions are insured. 
+
+Buyers and Sellers may elect to drop insurance from the contract but they then lose protection. 
+
+Escrow will be used for traders who have a bad reputation or no reputation. 
+
+Reputation is affected when buyers complain that the seller has defaulted and this is confirmed as being valid.
+
+# Arbitration Process
+
+Rarely in ecommerce will disputes arise because most sellers want to maintain their good names. In the rare cases when disputes arise, then the buyer and seller would have agreed at the start of the contract the preferred resolution method. 
+
+We propose allowing options such as Online Dispute Resolution (ODR), Arbitration Companies, and a nominated third party on the blockchain. The buyer and seller mutually agree to which process should be used. The insurer would agree to abide by the decisions made under these processes.
+
+# Regulation
+
+Some goods are illegal to sell. We propose "policing" this by using a community "alert" button following by a community driven process based on panels to judge whether or not a product should be sold in the ecosystem. 
+
+The panel will consist of buyers and sellers of a certain standing in the community (trading record) and drawn from a diverse background but from the geographical location of the trader (ie people in London will judge want can be sold in London). 
+
+In most cases it will be obvious that something is illegal (eg drugs, guns) but in complex cases (approved products) the panel would have someone who was legally qualified. This would be confirmed by an agreed third party (eg Solicitors Regulation Authority in the UK). 
+
+# Catalogues
+
+Many products are sold via catalogues (eg branded products). We propose loading catalogues with user data and then Proof of Value will apply when sellers access and use the data. This will result in the uploaded earning tokens.
+
+# Tokens
+
+Token holders are entitled to a share of the profits made by Zillerium.
+
+# Profits
+
+Zillerium will charge a transaction fee in the same way paypal, VISA etc charge fees. The fee structure will be comparable to existing banking services. 
+
+
+
+
+
+
+ 
