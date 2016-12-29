@@ -22,6 +22,8 @@ The buyer and seller will trade in normal fiat currencies, but the movement of t
 2. Processing fees may be far less.
 3. A realtime invoice may be raised by the seller onto the blockchain. This is important for B2B credit accounts which have invoices delayed for weeks. 
 
+![Buying](https://s28.postimg.org/l0le8565p/buyingselling.png)
+
 ## Payment Processing
 
 We propose using Waves or a similar platform for processing payments.This allows fees to be reduced dramatically and also global commerce is possible. This also allows commerce in any currency. 
