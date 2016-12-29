@@ -60,7 +60,7 @@ In most cases it will be obvious that something is illegal (eg drugs, guns) but 
 
 # Catalogues
 
-Many products are sold via catalogues (eg branded products). We propose loading catalogues with user data and then Proof of Value will apply when sellers access and use the data. This will result in the uploaded earning tokens.
+Many products are sold via catalogues (eg branded products). We propose loading catalogues with user data and then Proof of Value will apply when sellers access and use the data. This will result in the uploader earning tokens.
 
 # Tokens
 
