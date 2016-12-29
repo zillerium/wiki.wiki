@@ -26,7 +26,7 @@ The buyer and seller will trade in normal fiat currencies, but the movement of t
 
 We propose using Waves or a similar platform for processing payments.This allows fees to be reduced dramatically and also global commerce is possible. This also allows commerce in any currency. 
 
-![Payment](https://s23.postimg.org/jkl1lpht7/cryptotransmit.png)
+![Payment](https://s30.postimg.org/fmunfsz75/cryptotransmit_1.png)
 
 # Reviews
 
