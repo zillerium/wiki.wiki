@@ -40,7 +40,7 @@ It is not practical or effective to use escrow in the course of normal trade or 
 
 Advanced features build onto the core system reviews, reputation, catalogues, advanced searches, messaging, ability to interact with buyers and sellers (eg following, asking questions), and many more features. These are all optional and enhance the core system. 
 
-The focus is on building a core system so someone can buy and sell with confidence via a trusted transaction. Trusted is obtained by an escrow service for some people and insurance. 
+The focus is on building a core system so someone can buy and sell with confidence via a trusted transaction. Trust is obtained by an escrow service for some people and insurance. 
 
 # What is our uniqueness?
 
