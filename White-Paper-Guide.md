@@ -68,7 +68,7 @@ Our selling point has to be **trust** which in any trade or retail is very valua
 | All Currencies | No | No | No  | No | Yes (planned) |
 | Publicly Owned Reviews | No | No | No  | No | Yes |
 | Reputation | Yes | Yes | No  | Yes | Yes |
-
+| Self Branding | No | No | No  | No | Yes (planned) |
 
  
 
