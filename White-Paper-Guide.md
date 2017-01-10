@@ -52,8 +52,22 @@ Our uniqueness will be our ability to scale and produce trust on a global scale.
 
 Our selling point has to be **trust** which in any trade or retail is very valuable. 
 
+# Comparison Table
 
 
+
+| Aspect | ebay | Amazon | OB  | Google Shopping | Zillerium |
+| ------ |:----:| ------:|----:|----------------:|----------:|
+| Fees | 10% | 7-15% | 0%  | Variable | TBA (under 10%) |
+| Product Data Fees | Limited | Limited | None | None | User Based |
+| User Rewards | No | No | No  | No | Yes |
+| Self Governing | No | No | Yes  | No | Yes |
+| Global (completely) | No | No | Yes  | No | Yes |
+| Dispute Resolution | Yes | Yes | No  | Yes | Yes |
+| Customisable | Yes | No | No  | No | Yes (later) |
+| All Currencies | No | No | No  | No | Yes (planned) |
+| Publicly Owned Reviews | No | No | No  | No | Yes |
+| Reputation | Yes | Yes | No  | Yes | Yes |
 
 
  
