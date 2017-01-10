@@ -59,7 +59,7 @@ Our selling point has to be **trust** which in any trade or retail is very valua
 | Aspect | ebay | Amazon | OB  | Google Shopping | Zillerium |
 | ------ |:----:| ------:|----:|----------------:|----------:|
 | Fees | 10% | 7-15% | 0%  | Variable | TBA (under 10%) |
-| Product Data Fees | Limited | Limited | None | None | User Based |
+| Product Data Feeds | Limited | Limited | None | None | User Based |
 | User Rewards | No | No | No  | No | Yes |
 | Self Governing | No | No | Yes  | No | Yes |
 | Global (completely) | No | No | Yes  | No | Yes |
