@@ -8,6 +8,8 @@ The user may read and write reviews. He may also upvote reviews and raise an ale
 
 The project has a OO design and the review module is designed to meet normal OO criteria - encapsulation, etc. Hence the module will interact with the rest of the system without understanding exactly how the rest of the system is working.
 
+
+
 # Creating a Review
 
 ## Input
@@ -15,10 +17,13 @@ The project has a OO design and the review module is designed to meet normal OO 
 1. Proof of Purchase
 2. User Identity
 3. Purchase details.
+4. User Type.
 
 The review module does not understand how the proof of purchase was generated but just that the proof of purchase was awarded and a user. These are inputs to the review system.
 
 The user has purchase details connected to himself in this Use Case. 
+
+Cash Buyers (ie ones who have not fully registered with their details) may not leave reviews. One users who have provided email address or phone numbers can leave reviews. 
 
 ## Output
 
@@ -51,6 +56,12 @@ When users have proof of value, they get rewarded with tokens. There is a token 
 eg 
 
 10 upvotes - 1 token with exchange rate of 1 upvote to 0.1 token. 
+
+# Spam
+
+Users can raise an alert by clicking a screen option. This sends a alert to a dispute module. The dispute module returns a decision (spam, not-spam).
+
+The user is informed via his dashboard, and then the spammed ones are flagged and made invisible to users. The user who wrote the spam is identified and a message is sent to the reputation module that the user spammed the system.
 
 
 
