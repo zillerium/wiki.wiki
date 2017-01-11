@@ -135,7 +135,7 @@ We track the user by a cookie.
 This is only an example. 
 # Out of Scope
 
-The actual design could be very different. But we **do not need **something like this:
+The actual design could be very different. But we **do not need** something like this:
 
 User accesses a screen written under node.js using an Ubuntu operating system - screen below. He enters his name which is verified using Javascript and the modules listed below. We create a cookie using the following methods and then store the data under the following formats into Ethereum.
 
