@@ -23,7 +23,7 @@ The digital revolution which has swept across so much of the world, has now turn
 
 The decentralisation impact engendered by the blockchain is far greater than a technological change: it heralds a social engineering change which at its heart will move power and control from corporations to individuals. 
 
-Berners-Lee, the founder of the Web, has spoken out on the centralisation of the Web[4] describing the adoption of web technologies as a "social problem." The centralisation of the Web is part of a far greater centralised system which has seen 737 companies of out 37 million companies control 80% of all commercial wealth[5].
+Berners-Lee, the founder of the Web, has spoken out on the centralisation of the Web[4] describing the adoption of web technologies as a "social problem." The centralisation of the Web is part of a far greater centralised system which has seen 737 companies out 37 million companies control 80% of all commercial wealth[5].
 
 The blockchain provides not only for a new architecture but also the opportunity to take control and data away from a small number of corporations and allow communities and individuals to have greater control and ownership of their own affairs.
 
@@ -120,8 +120,8 @@ Zillerium will charge a transaction fee in the same way paypal, VISA etc charge 
 
 1. [The Retailer as a Technology Company](http://www.mckinsey.com/industries/retail/our-insights/the-retailer-as-technology-company), http://www.mckinsey.com/industries/retail/our-insights/the-retailer-as-technology-company, extract from the book: Reshaping Retail: Why Technology is Transforming the Industry and How to Win in the New Consumer-Driven World
 2. [Meeting the innovation imperative: How large defenders can go on the attack](http://www.mckinseyonmarketingandsales.com/meeting-the-innovation-imperative-how-large-defenders-can-go-on-the-attack), http://www.mckinseyonmarketingandsales.com/meeting-the-innovation-imperative-how-large-defenders-can-go-on-the-attack
-3. [E-commerce and ICT activity: 2015](https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/ecommerceandictactivity/2015), https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/ecommerceandictactivity/2015
-4. [Tim Berners-Lee’s vision for the internet revealed: Web founder says he wants 'no censorship or centralised control'](http://www.dailymail.co.uk/sciencetech/article-3631018/Tim-Berners-Lee-s-vision-internet-future-revealed-Pioneers-says-wants-no-censorship-centralised-control.html), http://www.dailymail.co.uk/sciencetech/article-3631018/Tim-Berners-Lee-s-vision-internet-future-revealed-Pioneers-says-wants-no-censorship-centralised-control.html
+3. [E-commerce and ICT activity: 2015](https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/ecommerceandictactivity/2015),  https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/ecommerceandictactivity/2015
+4. [Tim Berners-Lee’s vision for the internet revealed: Web founder says he wants 'no censorship or centralised control'](http://www.dailymail.co.uk/sciencetech/article-3631018/Tim-Berners-Lee-s-vision-internet-future-revealed-Pioneers-says-wants-no-censorship-centralised-control.html),  http://www.dailymail.co.uk/sciencetech/article-3631018/Tim-Berners-Lee-s-vision-internet-future-revealed-Pioneers-says-wants-no-censorship-centralised-control.html
 5. [The 147 Companies That Control Everything](http://www.forbes.com/sites/bruceupbin/2011/10/22/the-147-companies-that-control-everything/), http://www.forbes.com/sites/bruceupbin/2011/10/22/the-147-companies-that-control-everything/
 
 
