@@ -21,8 +21,7 @@ To define the buying and selling process
 
 The buyer makes an offer to buy by using a checkout process already well known online. The seller is notified via a seller dashboard and he accepts the offer. This forms a contract. 
 
-The payment is taken from the buyer in fiat currency and then delivered to the seller also in fiat currency. The payment transfer is made using a crypto method to avoid banking fees.
+The payment is made by the payment module. If the seller has a bad reputation then the payment is made via the escrow module. 
 
 The buyer and seller are then notified the payment was made. 
-
-A third party service will be used to make the transfer.Many are being developed such as tramoneux.
+ 
