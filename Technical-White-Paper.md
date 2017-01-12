@@ -1,5 +1,30 @@
 # Technical White Paper
 
+# Abstract
+
+Zillerium is a innovative e-commerce ecosystem built on blockchain technology which facilitates the formation of a sales of goods contract between a buyer and a seller, the payment between the contracting parties, and dispute resolution. By design Zillerium is a global self-governing ecosystem with publicly owned data.
+
+# The Retail Revolution
+
+The retail sector - living on borrowed time - is in the grip of a digital revolution[1]. This new revolution driven by consumers who "pull" information from the digital world is over-turning 19th century practices which underpin the retailer's "push" mentality (i.e. the retailer pushes certain brands and products).
+
+The overflow from this revolution is so great that McKinnsey predict 75% of the large incumbents in the S&P 500 may be bankrupt within 13 years[2].
+
+The digital revolution which has swept across so much of the world, has now turned a new corner with the adoption of blockchain technologies. These new technologies allow the following:
+
+1. Low cost Cross border payments
+2. Transactions without "banks"
+3. Publicly owned information 
+4. Decentralised processing
+5. Global Infrastructures
+6. Peer 2 Peer Management
+ 
+# The Market Opportunity
+
+
+
+ 
+
 # Project Aims
 
 We propose an ecosystem which will revolutionise e-commerce. The ecosystem is called Zillerium. It will act as a Kernel for commerce and have the following features:
@@ -83,7 +108,10 @@ Token holders are entitled to a share of the profits made by Zillerium.
 
 Zillerium will charge a transaction fee in the same way paypal, VISA etc charge fees. The fee structure will be comparable to existing banking services. 
 
+# References
 
+1. [The Retailer as a Technology Company](http://www.mckinsey.com/industries/retail/our-insights/the-retailer-as-technology-company), http://www.mckinsey.com/industries/retail/our-insights/the-retailer-as-technology-company, extract from the book: Reshaping Retail: Why Technology is Transforming the Industry and How to Win in the New Consumer-Driven World
+2. [Meeting the innovation imperative: How large defenders can go on the attack](http://www.mckinseyonmarketingandsales.com/meeting-the-innovation-imperative-how-large-defenders-can-go-on-the-attack) - http://www.mckinseyonmarketingandsales.com/meeting-the-innovation-imperative-how-large-defenders-can-go-on-the-attack
 
 
 
