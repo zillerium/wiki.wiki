@@ -56,6 +56,8 @@ Marketplaces will tie a retailer to the marketplace brand. This will cause the r
 
 ## Advertising Platforms
 
+Conversion rates for retailers are typically under 4%[11]. 
+
 
 
 
@@ -152,16 +154,17 @@ Zillerium will charge a transaction fee in the same way paypal, VISA etc charge 
 
 # References
 
-1. [The Retailer as a Technology Company](http://www.mckinsey.com/industries/retail/our-insights/the-retailer-as-technology-company), http://www.mckinsey.com/industries/retail/our-insights/the-retailer-as-technology-company, extract from the book: Reshaping Retail: Why Technology is Transforming the Industry and How to Win in the New Consumer-Driven World
-2. [Meeting the innovation imperative: How large defenders can go on the attack](http://www.mckinseyonmarketingandsales.com/meeting-the-innovation-imperative-how-large-defenders-can-go-on-the-attack), http://www.mckinseyonmarketingandsales.com/meeting-the-innovation-imperative-how-large-defenders-can-go-on-the-attack
-3. [E-commerce and ICT activity: 2015](https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/ecommerceandictactivity/2015),  https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/ecommerceandictactivity/2015
-4. [Tim Berners-Lee’s vision for the internet revealed: Web founder says he wants 'no censorship or centralised control'](http://www.dailymail.co.uk/sciencetech/article-3631018/Tim-Berners-Lee-s-vision-internet-future-revealed-Pioneers-says-wants-no-censorship-centralised-control.html),  http://www.dailymail.co.uk/sciencetech/article-3631018/Tim-Berners-Lee-s-vision-internet-future-revealed-Pioneers-says-wants-no-censorship-centralised-control.html
-5. [The 147 Companies That Control Everything](http://www.forbes.com/sites/bruceupbin/2011/10/22/the-147-companies-that-control-everything/), http://www.forbes.com/sites/bruceupbin/2011/10/22/the-147-companies-that-control-everything/
-6. [Worldwide Retail Ecommerce Sales Will Reach $1.915 Trillion This Year](https://www.emarketer.com/Article/Worldwide-Retail-Ecommerce-Sales-Will-Reach-1915-Trillion-This-Year/1014369), https://www.emarketer.com/Article/Worldwide-Retail-Ecommerce-Sales-Will-Reach-1915-Trillion-This-Year/1014369
+1. [The Retailer as a Technology Company](http://www.mckinsey.com/industries/retail/our-insights/the-retailer-as-technology-company)
+2. [Meeting the innovation imperative: How large defenders can go on the attack](http://www.mckinseyonmarketingandsales.com/meeting-the-innovation-imperative-how-large-defenders-can-go-on-the-attack)
+3. [E-commerce and ICT activity: 2015](https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/ecommerceandictactivity/2015)
+4. [Tim Berners-Lee’s vision for the internet revealed: Web founder says he wants 'no censorship or centralised control'](http://www.dailymail.co.uk/sciencetech/article-3631018/Tim-Berners-Lee-s-vision-internet-future-revealed-Pioneers-says-wants-no-censorship-centralised-control.html)
+5. [The 147 Companies That Control Everything](http://www.forbes.com/sites/bruceupbin/2011/10/22/the-147-companies-that-control-everything/)
+6. [Worldwide Retail Ecommerce Sales Will Reach $1.915 Trillion This Year](https://www.emarketer.com/Article/Worldwide-Retail-Ecommerce-Sales-Will-Reach-1915-Trillion-This-Year/1014369)
 7. [ebay fees](http://pages.ebay.com/help/sell/fees.html), http://pages.ebay.com/help/sell/fees.html
-8. [Amazon fees](https://services.amazon.co.uk/services/sell-online/pricing.html), https://services.amazon.co.uk/services/sell-online/pricing.html
-9. [Travis Perkins Financial Statements](http://www.travisperkinsplc.co.uk/~/media/Files/T/Travis-Perkins/reports-and-presentations/annual-report-2015.pdf), http://www.travisperkinsplc.co.uk/~/media/Files/T/Travis-Perkins/reports-and-presentations/annual-report-2015.pdf
-10. [Ebay Financial Statements](https://investors.ebayinc.com/secfiling.cfm?filingID=1065088-16-265&CIK=1065088), https://investors.ebayinc.com/secfiling.cfm?filingID=1065088-16-265&CIK=1065088
+8. [Amazon fees](https://services.amazon.co.uk/services/sell-online/pricing.html)
+9. [Travis Perkins Financial Statements](http://www.travisperkinsplc.co.uk/~/media/Files/T/Travis-Perkins/reports-and-presentations/annual-report-2015.pdf)
+10. [Ebay Financial Statements](https://investors.ebayinc.com/secfiling.cfm?filingID=1065088-16-265&CIK=1065088)
+11. [Conversion Rates](https://searchenginewatch.com/2016/03/15/google-adwords-average-conversion-rates-by-industry-study/)
 
 
 
