@@ -29,9 +29,43 @@ The blockchain provides not only for a new architecture but also the opportunity
 
 # The Market Opportunity
 
+## Overall Market
+
+In 2015, UK e-commerce sales by businesses with 10 or more employees in the UK non-financial sector were £533 billion[3] (£318 billion was EDI). Much of the sector is dominated by companies employing over 250 staff or more than 1000 staff. 
+
+The global retail sector itself is current 22 Trillion US Dollars and expected to grow to 27 Trillion US Dollars by 2020[6]. Digital growth was forecast at 27% in 2016. Definitions of e-commerce may exclude EDI hence the figures may not be exactly comparable. 
+
+The adoption of digital technologies is a reflection of a wider revolution which is forecast in the entire retail sector as the market moves from a push to a pull philosophy and from a funnel to a circular approach (i.e. consumers do not now funnel information to decide, but they engage on a journey in the emerging markets).
+
+## Current Market
+
+### Marketplaces
+
+Two large companies ebay and Amazon charge fees as a percentage of the retailer's revenues[7][8]:
+
+1. ebay - 10%
+2. Amazon - 7% to 15%
+
+Many merchants sell at profit margins which are less than these fees. For example, Travis Perkins a well established merchant sold 5.942 billion pounds of goods in 2015 with an operating profit of 413 million pounds (6.95%). A hypothetical ebay fee on these sales would be 594 million pounds which is more than the actual operating profit. 
+
+This highlights the fees for ebay and Amazon are actually more than the current profits of many merchants. 
+
+Ebay on revenues of 8.592 billion USD, had a gross profit of 6.821 billion USD (79%) and an income of 2.197 billion USD (25%)[10]. These figures underline the high profits being made in the corporation sector. 
+
+Marketplaces will tie a retailer to the marketplace brand. This will cause the retailer to lose control of their of own brand.
+
+## Advertising Platforms
 
 
- 
+
+
+# Zillerium Design
+
+Zillerium is an ecosystem which by design will allow the following:
+
+1. Reviews on the public blockchain.
+2. Lower fees 
+  
 
 # Project Aims
 
@@ -123,6 +157,11 @@ Zillerium will charge a transaction fee in the same way paypal, VISA etc charge 
 3. [E-commerce and ICT activity: 2015](https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/ecommerceandictactivity/2015),  https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/ecommerceandictactivity/2015
 4. [Tim Berners-Lee’s vision for the internet revealed: Web founder says he wants 'no censorship or centralised control'](http://www.dailymail.co.uk/sciencetech/article-3631018/Tim-Berners-Lee-s-vision-internet-future-revealed-Pioneers-says-wants-no-censorship-centralised-control.html),  http://www.dailymail.co.uk/sciencetech/article-3631018/Tim-Berners-Lee-s-vision-internet-future-revealed-Pioneers-says-wants-no-censorship-centralised-control.html
 5. [The 147 Companies That Control Everything](http://www.forbes.com/sites/bruceupbin/2011/10/22/the-147-companies-that-control-everything/), http://www.forbes.com/sites/bruceupbin/2011/10/22/the-147-companies-that-control-everything/
+6. [Worldwide Retail Ecommerce Sales Will Reach $1.915 Trillion This Year](https://www.emarketer.com/Article/Worldwide-Retail-Ecommerce-Sales-Will-Reach-1915-Trillion-This-Year/1014369), https://www.emarketer.com/Article/Worldwide-Retail-Ecommerce-Sales-Will-Reach-1915-Trillion-This-Year/1014369
+7. [ebay fees](http://pages.ebay.com/help/sell/fees.html), http://pages.ebay.com/help/sell/fees.html
+8. [Amazon fees](https://services.amazon.co.uk/services/sell-online/pricing.html), https://services.amazon.co.uk/services/sell-online/pricing.html
+9. [Travis Perkins Financial Statements](http://www.travisperkinsplc.co.uk/~/media/Files/T/Travis-Perkins/reports-and-presentations/annual-report-2015.pdf), http://www.travisperkinsplc.co.uk/~/media/Files/T/Travis-Perkins/reports-and-presentations/annual-report-2015.pdf
+10. [Ebay Financial Statements](https://investors.ebayinc.com/secfiling.cfm?filingID=1065088-16-265&CIK=1065088), https://investors.ebayinc.com/secfiling.cfm?filingID=1065088-16-265&CIK=1065088
 
 
 
