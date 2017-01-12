@@ -19,6 +19,7 @@ To resolve disputes. This is an OO design and hence other parts of the system an
 
 1. Decision
 
+
 # Processing
 
 The module will handle different types of disputes, examples:
@@ -58,5 +59,9 @@ Spam will be decided by a Panel of the community. Community members will chose t
 ## Regulatory Breaches
 
 This is decided by a panel and the decision passed back to the dispute module.
+
+# Recording Decision
+
+The decision is recorded on the decision ledger. The reputation module is notified.
 
 
