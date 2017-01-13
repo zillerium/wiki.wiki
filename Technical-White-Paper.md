@@ -24,7 +24,7 @@ The blockchain revolution is really a promise to again revive ideas of a level p
 
 ## Overall Market
 
-Since the Web revolution started in the 1990s there have been a migration to online sales. Although there has been rapid adoption in certain countries and certain market sectors, adoption globally has been limited and in some sectors online sales are very small. 
+Since the Web revolution started in the 1990s there has been a migration to online sales. Although there has been rapid adoption in certain countries and certain market sectors, adoption globally has been limited and in some sectors online sales are very small. 
 
 Some of the issues related to global sales [14] are local languages not represented (over 7000 languages are spoken[17]), technical infrastructure problems in emerging nations[18], regulatory controls in local markets, payment methods. Many people do not have bank accounts, eg in Myanmar (formerly known as Burma) only 5 percent of people have bank accounts[15]; globally 2 billion are reported as not having bank accounts[16].
 
