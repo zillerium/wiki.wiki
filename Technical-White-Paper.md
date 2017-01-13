@@ -2,46 +2,39 @@
 
 # Abstract
 
-Zillerium is a innovative e-commerce ecosystem built on blockchain technology which facilitates the formation of a sales of goods contract between a buyer and a seller, the payment between the contracting parties, and dispute resolution. By design Zillerium is a global self-governing ecosystem with publicly owned data.
+Retail is in the throes of a digital revolution with considerable uncertainty about the future of incumbents and large new markets now coming online. We propose the implementation of a new global infrastructure which is built on ecosystem principles and using the blockchain. This infrastructure will provide safe and trusted transactions allowing e-commerce trade and retail to be conducted in any country by any person.
 
-# The Retail Revolution
+# The Retail Revolutions
 
-The retail sector - living on borrowed time - is in the grip of a digital revolution[1]. This new revolution driven by consumers who "pull" information from the digital world is over-turning 19th century practices which underpin the retailer's "push" mentality (i.e. the retailer pushes certain brands and products).
-
-The overflow from this revolution is so great that McKinnsey predict 75% of the large incumbents in the S&P 500 may be bankrupt within 13 years[2].
-
-The digital revolution which has swept across so much of the world, has now turned a new corner with the adoption of blockchain technologies. These new technologies allow the following:
-
-1. Low cost Cross border payments
-2. Transactions without "banks"
-3. Publicly owned information 
-4. Decentralised processing
-5. Global Infrastructures
-6. Peer 2 Peer Management
+In the 19th there was a revolution in retail which saw retailers grow from small enterprises to corporations. Today they are still living on the concepts from the 19th century[1]. But there is a digital revolution sweeping across retail which is set to upset the stability of many companies, and it is predicted that 75% of the S&P 500 will be bankrupt within 13 years[2].
  
-# Decentralisation & Social Change
+# The Decentralisation Revolutions
 
-The decentralisation impact engendered by the blockchain is far greater than a technological change: it heralds a social engineering change which at its heart will move power and control from corporations to individuals. 
+The revolution in the 1990s was predicated on decentralisation: the old corporate mainframe models were replaced by new client/server models ran by small startups. The term "level playing field was widely used."
 
-Berners-Lee, the founder of the Web, has spoken out on the centralisation of the Web[4] describing the adoption of web technologies as a "social problem." The centralisation of the Web is part of a far greater centralised system which has seen 737 companies out 37 million companies control 80% of all commercial wealth[5].
+But the great promise soon was replaced by huge corporations controlling large sections of the market in social media, search, online buying. 
 
-The blockchain provides not only for a new architecture but also the opportunity to take control and data away from a small number of corporations and allow communities and individuals to have greater control and ownership of their own affairs.
+This dramatic change in culture has lead to widespread condemanation, and Berner-Lees has pitched into the argument saying the adoption of web technologies is a "social problem"[4].
 
+The issues of centralisation goes far beyond web technologies, and Forbes reported that just 737 companies control 80% of all commercial wealth - from a possible 37 million companies[5].
+
+The blockchain revolution is really a promise to again revive ideas of a level playing field - to take power from corporations and pass it to individuals and small companies.
+ 
 # The Market Opportunity
 
 ## Overall Market
 
 Since the Web revolution started in the 1990s there have been a migration to online sales. Although there has been rapid adoption in certain countries and certain market sectors, adoption globally has been limited and in some sectors online sales are very small. 
 
-Some of the issues related to global sales [14] are local languages not represented, technical infrastructure problems in emerging nations, regulatory controls in local markets, payment methods. Many people do not have bank accounts, eg in Myanmar (formerly known as Burma) only 5 percent of people have bank accounts; 
+Some of the issues related to global sales [14] are local languages not represented (over 7000 languages are spoken[17]), technical infrastructure problems in emerging nations[18], regulatory controls in local markets, payment methods. Many people do not have bank accounts, eg in Myanmar (formerly known as Burma) only 5 percent of people have bank accounts[15]; globally 2 billion are reported as not having bank accounts[16].
 
-In 2015, UK e-commerce sales by businesses with 10 or more employees in the UK non-financial sector were £533 billion[3] (£318 billion was EDI). Much of the sector is dominated by companies employing over 250 staff or more than 1000 staff. 
+General issues related to e-commerce growth stem from customer experiences, shipping costs, and mobile access[19].
 
-The global retail sector itself is current 22 Trillion US Dollars and expected to grow to 27 Trillion US Dollars by 2020[6]. Digital growth was forecast at 27% in 2016. Definitions of e-commerce may exclude EDI hence the figures may not be exactly comparable. 
+The market sizes in retail and trade are very large (533 billion pounds in the UK for e-commerce[3]), globally 22 Trillion USD[6], with growth estimated at 27%.
 
-The adoption of digital technologies is a reflection of a wider revolution which is forecast in the entire retail sector as the market moves from a push to a pull philosophy and from a funnel to a circular approach (i.e. consumers do not now funnel information to decide, but they engage on a journey in the emerging markets).
-
-## Current Market
+Therefore, the size of the market is clearly no issue. The obstacles relate to infrastructure, shipping, and building trust. 
+ 
+## Current Solutions
 
 ### Marketplaces
 
@@ -170,6 +163,10 @@ Zillerium will charge a transaction fee in the same way paypal, VISA etc charge 
 13. [Shopping Carts](https://en.wikipedia.org/wiki/Comparison_of_shopping_cart_software)
 14. [The 4 Biggest Challenges Facing International E-Commerce Growth](https://en.motionpoint.com/blog/the-4-biggest-challenges-facing-international-e-commerce-growth/)
 15. [For Unbanked Populations, the Future of Banking Is Pocket-Size](https://howwegettonext.com/for-unbanked-populations-the-future-of-banking-is-pocket-size-c18fcf1a4acb#.2yywg6bmv)
+16. [The Shocking Number of People without Bank Accounts](http://www.moneymagpie.com/manage-your-money/the-shocking-number-of-people-without-bank-accounts)
+17. [Ethnologue - Languages of the World](https://www.ethnologue.com/)
+18. [UN Conference on Trade and Development](http://unctad.org/meetings/en/Presentation/c1mem4_2016_p112_S3_C%20Barayre_en.pdf)
+19. [E-commerce Obstacles in 2016](https://sessioncam.com/biggest-ecommerce-obstacles-2016/)
 
 
 
