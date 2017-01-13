@@ -47,7 +47,7 @@ Many marketplaces work on high profit margins (eg ebay has a 79% gross profit)[1
  
 ## Advertising Platforms
 
-Conversion rates for retailers are typically under 4%[11]. This costs are very high for retailers. Retailers are paying for hundreds of visitors who never buy anything. Shopping abandonment rates are over 70% in many cases. The business model of paying for visitors clearly is a good one for the advertising platform but a terrible one for retailers who face huge non-buying visitor costs, intense competition, and small profit margins. 
+Conversion rates for retailers are typically under 4%[11]. This costs are very high for retailers. Retailers are paying for hundreds of visitors who never buy anything. Shopping abandonment rates are over 70% in many cases [12]. The business model of paying for visitors clearly is a good one for the advertising platform but a terrible one for retailers who face huge non-buying visitor costs, intense competition, and small profit margins. 
 
 ## Content Management Systems
 
