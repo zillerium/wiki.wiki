@@ -57,21 +57,64 @@ Various content management systems exist such as shopify, Magento, Wooscommerce 
 
 # Zillerium Design
 
-Zillerium is an ecosystem which by design will allow the following:
+Zillerium is designed to have certain key characteristics mandating it to be:
 
-1. Reviews on the public blockchain.
-2. Lower fees 
-  
+1. Global.
+2. Adaptive and flexible.
+3. Respectful of local cultures, customs, and laws.
+4. Free to use when reading information only.
+5. Self-governing.
+6. Accessible to everyone with an Internet connection.
+7. Ecosystem based.
+8. Able to incorporate third party systems.
 
-# Project Aims
+# Zillerium Implementation
 
-We propose an ecosystem which will revolutionise e-commerce. The ecosystem is called Zillerium. It will act as a Kernel for commerce and have the following features:
+The size and complexity of the ecosystem mandate that an Object Orientated approach is used[20] which will allow parts of the ecosystem to be encapsulated. Hence by design Zillerium is a collection of subsystems (which are technically objects) and these subsystems have a high degree of adaptability. This design allows Zillerium is grow and scale quickly at low-cost. Many of the identified problems related to languages and culture may be easily overcome with an Object Orientated Approach. 
 
-1. Facilitation of buying and selling of physical goods without a geographical limitation.
-2. Creation, and access of public reviews.
-3. Dispute Handling via insurance companies and escrow.
-4. Reputation Building.
-5. Token rewards based on buying/selling/useful review creation/loading catalogues.
+Specifically, the design has the following subsystems:
+
+1. Login and Identity.
+2. User Reviews.
+3. Dispute Resolution.
+4. Catalog Management.
+5. Buying/Selling Platform.
+6. Contract Completion.
+7. Escrow.
+8. Insurance.
+9. Payment Processing.
+10. Reputation. 
+
+# Login and Identity
+
+We have classes of users as follows:
+
+1. Unconfirmed User
+2. Confirmed User
+
+## Unconfirmed User
+
+Some users do not wish to be identified. To meet KYC regulations for money laundering, these users will have activities restricted. The level of restriction will be defined by methods in a Restriction Class based on the locality of the user, i.e. cashLimit = (new Restriction).getRestriction(userLocality).
+
+# Confirmed User
+
+A confirmed user is able to engage in the platform subject to KYC too. Confirmation is made by a recognised service:
+
+1. keybase.io
+2. Twitter via the API
+3. Facebook via the API
+4. Uport
+5. Shocard
+6. Other accepted systems.
+
+# Tracking
+
+Cookies will be used to track the user to monitor behaviour. 
+ 
+# Reviews
+
+
+
 
 # Buying and Selling Goods
 
@@ -167,6 +210,7 @@ Zillerium will charge a transaction fee in the same way paypal, VISA etc charge 
 17. [Ethnologue - Languages of the World](https://www.ethnologue.com/)
 18. [UN Conference on Trade and Development](http://unctad.org/meetings/en/Presentation/c1mem4_2016_p112_S3_C%20Barayre_en.pdf)
 19. [E-commerce Obstacles in 2016](https://sessioncam.com/biggest-ecommerce-obstacles-2016/)
+20. [Object Orientation](https://en.wikipedia.org/wiki/Object-oriented_programming)
 
 
 
