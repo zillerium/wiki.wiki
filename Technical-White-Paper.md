@@ -6,7 +6,7 @@ Retail is in the throes of a digital revolution with considerable uncertainty ab
 
 # The Retail Revolutions
 
-In the 19th there was a revolution in retail which saw retailers grow from small enterprises to corporations. Today they are still living on the concepts from the 19th century[1]. But there is a digital revolution sweeping across retail which is set to upset the stability of many companies, and it is predicted that 75% of the S&P 500 will be bankrupt within 13 years[2].
+In the 19th century there was a revolution in retail which saw retailers grow from small enterprises to corporations. Today they are still living on the concepts from the 19th century[1]. But there is a digital revolution sweeping across retail which is set to upset the stability of many companies, and it is predicted that 75% of the S&P 500 will be bankrupt within 13 years[2].
  
 # The Decentralisation Revolutions
 
