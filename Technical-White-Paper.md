@@ -113,22 +113,72 @@ Cookies will be used to track the user to monitor behaviour.
  
 # Reviews
 
+In 2015, 23 billion GBP of buying decisions were influenced by reviews [21]. Reviews are now a significant in retail decisions. The review sector has been beset with problems, including suppression of negative reviews by the websites, fake reviews, and authors writing non-genuine reviews for money [22].
 
+To avoid these issues, the Zillerium ecosystem will allow reviews to be rewarded with a token payment provided the following conditions are met:
 
+1. Proof of Purchase (the user has a confirmed purchase)
+2. Proof of Value (the user has his review upvoted by someone who also has a proof of purchase)
+
+The upvoter gains reputation value for contributing to Zillerium.  
+
+Spam and misuse of the review system may be identified by an alert button which causes an assessment of the review by the Zillerium Dispute Resolution system. 
+
+# Catalogs
+
+Catalogs are data sources used in the listing of products at Zillerium. They are costly to produce and to reward users for uploading data there is a reward system when other users list products using the uploaded data which then results in a sale. If this happens, then the author of the data is rewarded with a token payment.
 
 # Buying and Selling Goods
 
-We propose an ecosystem which allows retailers to keep their own branding and still use Zillerium. We also propose that smaller retailers can use our own interface.
+A contract is formed when the buyer and seller agree terms and then the contract completes when a predetermined action happens (eg delivery). 
 
-The buying/selling mechanism will allow a buyer to find a product which is desirable and then buy that product from the seller. 
+Legally speaking in a retail system, a buyer makes an offer to buy, and the seller accepts the offer. The sales listings are invitations to treat [23].
 
-The buyer and seller will trade in normal fiat currencies, but the movement of the payment will be via a cryto transaction. This has the following benefits:
+The buyer will see products listed and then make an offer to buy, that will consist of the buying terms:
 
-1. No bank account is needed for the buyer and/or the seller. This is very important in developing nations.
-2. Processing fees may be far less.
-3. A realtime invoice may be raised by the seller onto the blockchain. This is important for B2B credit accounts which have invoices delayed for weeks. 
+1. Should escrow be used.
+2. Should insurance be used.
+3. What condition is met to complete the contract.
+4. What dispute resolution method should be used.
 
-![Buying](https://s28.postimg.org/l0le8565p/buyingselling.png)
+If seller via the Zillerium will already had stated what escrow, insurance, and contract completion contracts are acceptable and hence the system itself will only present acceptable conditions which are then accepted automatically when the buyer makes the offer.
+
+# Contract Completion
+
+The contract is completion when a pre-agreed condition is met. It is likely this is an automated action such as a notification from a delivery company that the goods were delivered.   
+
+# Escrow
+
+Escrow creates serious, regulatory, and cash flow issues (for sellers) and hence it is foreseen as being used only for newcomers and sellers who had a bad reputation. Zillerium will not actively promote escrow unless these special circumstances apply. 
+
+Escrow will work by the buyer paying funds into an escrow account which are then released when a trusted third party agrees the contract condition was met. This could be done by an automated system confirming delivery was done via an API call to a delivery company. 
+
+# Insurance
+
+Insurance would be offered to buyers and it is likely this would be the normal way to provide safety on the Zillerium system. Buyers will be given choices of no insurance or insurance from different providers. 
+
+Zillerium will offer a marketplace for insurers for e-commerce trade. 
+
+The insurance company will accept risk for the following:
+
+1. Breach of contract (eg goods not delivered)
+2. Goods failed under warranty (eg after delivery)
+3. Goods are returned (they work but the buyer changes his mind)
+
+The insurance company will abide by decisions made by the dispute resolution process at Zillerium. Premiums will be charged based on the level of risk the insurer takes. This risk will be assessed according to several factors such as:
+
+1. Reputations of the buyer and seller.
+2. The type of goods.
+3. The price range of the goods.
+4. The locations of the buyer and seller.
+
+# Payment Processing
+
+# Reputation
+
+# Dispute Resolution
+
+
 
 ## Payment Processing
 
@@ -211,7 +261,9 @@ Zillerium will charge a transaction fee in the same way paypal, VISA etc charge 
 18. [UN Conference on Trade and Development](http://unctad.org/meetings/en/Presentation/c1mem4_2016_p112_S3_C%20Barayre_en.pdf)
 19. [E-commerce Obstacles in 2016](https://sessioncam.com/biggest-ecommerce-obstacles-2016/)
 20. [Object Orientation](https://en.wikipedia.org/wiki/Object-oriented_programming)
-
+21. [CMA Report](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/436238/Online_reviews_and_endorsements.pdf)
+22. [Online review sites commit to improve practices](https://www.gov.uk/government/news/online-review-sites-commit-to-improve-practices)
+23. [Invitation to Treat](https://en.wikipedia.org/wiki/Invitation_to_treat)
 
 
  
