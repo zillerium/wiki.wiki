@@ -31,6 +31,10 @@ The blockchain provides not only for a new architecture but also the opportunity
 
 ## Overall Market
 
+Since the Web revolution started in the 1990s there have been a migration to online sales. Although there has been rapid adoption in certain countries and certain market sectors, adoption globally has been limited and in some sectors online sales are very small. 
+
+Some of the issues related to global sales [14] are local languages not represented, technical infrastructure problems in emerging nations, regulatory controls in local markets, payment methods. Many people do not have bank accounts, eg in Myanmar (formerly known as Burma) only 5 percent of people have bank accounts; 
+
 In 2015, UK e-commerce sales by businesses with 10 or more employees in the UK non-financial sector were £533 billion[3] (£318 billion was EDI). Much of the sector is dominated by companies employing over 250 staff or more than 1000 staff. 
 
 The global retail sector itself is current 22 Trillion US Dollars and expected to grow to 27 Trillion US Dollars by 2020[6]. Digital growth was forecast at 27% in 2016. Definitions of e-commerce may exclude EDI hence the figures may not be exactly comparable. 
@@ -41,23 +45,20 @@ The adoption of digital technologies is a reflection of a wider revolution which
 
 ### Marketplaces
 
-Two large companies ebay and Amazon charge fees as a percentage of the retailer's revenues[7][8]:
+A large number of marketplaces exist today to sell goods. These charge only when goods are sold and hence are more attractive to retailers. Retailers do face however large costs in loading data, and marketplace fees. Many retailers work on small profit margins and the costs in marketplaces are often over 10% (ebay is 10%, Amazon is 7 to 15%)[7][8].
 
-1. ebay - 10%
-2. Amazon - 7% to 15%
+The branding of the retailer is also altered in these marketplaces as control is passed to the marketplace which control how the listings look and how the goods are sold.
 
-Many merchants sell at profit margins which are less than these fees. For example, Travis Perkins a well established merchant sold 5.942 billion pounds of goods in 2015 with an operating profit of 413 million pounds (6.95%). A hypothetical ebay fee on these sales would be 594 million pounds which is more than the actual operating profit. 
+Many marketplaces work on high profit margins (eg ebay has a 79% gross profit)[10] unlike retailers who often work on lower profit margins (eg Travis Perkins had a 6.95 operating profit[9]).
 
-This highlights the fees for ebay and Amazon are actually more than the current profits of many merchants. 
-
-Ebay on revenues of 8.592 billion USD, had a gross profit of 6.821 billion USD (79%) and an income of 2.197 billion USD (25%)[10]. These figures underline the high profits being made in the corporation sector. 
-
-Marketplaces will tie a retailer to the marketplace brand. This will cause the retailer to lose control of their of own brand.
-
+ 
 ## Advertising Platforms
 
-Conversion rates for retailers are typically under 4%[11]. 
+Conversion rates for retailers are typically under 4%[11]. This costs are very high for retailers. Retailers are paying for hundreds of visitors who never buy anything. Shopping abandonment rates are over 70% in many cases. The business model of paying for visitors clearly is a good one for the advertising platform but a terrible one for retailers who face huge non-buying visitor costs, intense competition, and small profit margins. 
 
+## Content Management Systems
+
+Various content management systems exist such as shopify, Magento, Wooscommerce which offer extensive systems to load data, manage data, and they provide shopping carts[13]. These systems require extensive data collection and management for retailers which is very costly and they do not work well for large catalogues. 
 
 
 
@@ -165,6 +166,10 @@ Zillerium will charge a transaction fee in the same way paypal, VISA etc charge 
 9. [Travis Perkins Financial Statements](http://www.travisperkinsplc.co.uk/~/media/Files/T/Travis-Perkins/reports-and-presentations/annual-report-2015.pdf)
 10. [Ebay Financial Statements](https://investors.ebayinc.com/secfiling.cfm?filingID=1065088-16-265&CIK=1065088)
 11. [Conversion Rates](https://searchenginewatch.com/2016/03/15/google-adwords-average-conversion-rates-by-industry-study/)
+12. [Shopping Cart Abandonment](http://baymard.com/lists/cart-abandonment-rate)
+13. [Shopping Carts](https://en.wikipedia.org/wiki/Comparison_of_shopping_cart_software)
+14. [The 4 Biggest Challenges Facing International E-Commerce Growth](https://en.motionpoint.com/blog/the-4-biggest-challenges-facing-international-e-commerce-growth/)
+15. [For Unbanked Populations, the Future of Banking Is Pocket-Size](https://howwegettonext.com/for-unbanked-populations-the-future-of-banking-is-pocket-size-c18fcf1a4acb#.2yywg6bmv)
 
 
 
