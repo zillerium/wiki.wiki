@@ -14,7 +14,7 @@ The revolution in the 1990s was predicated on decentralisation: the old corporat
 
 But the great promise soon was replaced by huge corporations controlling large sections of the market in social media, search, online buying. 
 
-This dramatic change in culture has lead to widespread condemanation, and Berner-Lees has pitched into the argument saying the adoption of web technologies is a "social problem"[4].
+This dramatic change in culture has lead to widespread condemnation, and Berner-Lees has pitched into the argument saying the adoption of web technologies is a "social problem"[4].
 
 The issues of centralisation goes far beyond web technologies, and Forbes reported that just 737 companies control 80% of all commercial wealth - from a possible 37 million companies[5].
 
