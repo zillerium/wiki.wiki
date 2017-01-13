@@ -10,7 +10,7 @@ In the 19th century there was a revolution in retail which saw retailers grow fr
  
 # The Decentralisation Revolutions
 
-The revolution in the 1990s was predicated on decentralisation: the old corporate mainframe models were replaced by new client/server models run by small startups. The term "level playing field was widely used."
+The revolution in the 1990s was predicated on decentralisation: the old corporate mainframe models were replaced by new client/server models run by small startups. The term "level playing field" was widely used.
 
 But the great promise soon was replaced by huge corporations controlling large sections of the market in social media, search, online buying. 
 
