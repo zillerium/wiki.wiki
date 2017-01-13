@@ -96,7 +96,7 @@ We have classes of users as follows:
 
 Some users do not wish to be identified. To meet KYC regulations for money laundering, these users will have activities restricted. The level of restriction will be defined by methods in a Restriction Class based on the locality of the user, i.e. cashLimit = (new Restriction).getRestriction(userLocality).
 
-# Confirmed User
+## Confirmed User
 
 A confirmed user is able to engage in the platform subject to KYC too. Confirmation is made by a recognised service:
 
@@ -107,7 +107,7 @@ A confirmed user is able to engage in the platform subject to KYC too. Confirmat
 5. Shocard
 6. Other accepted systems.
 
-# Tracking
+## Tracking
 
 Cookies will be used to track the user to monitor behaviour. 
  
