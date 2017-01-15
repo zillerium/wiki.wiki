@@ -12,7 +12,7 @@ In the 19th century there was a revolution in retail which saw retailers grow fr
 
 The revolution in the 1990s was predicated on decentralisation: the old corporate mainframe models were replaced by new client/server models run by small startups. The term "level playing field" was widely used.
 
-But the great promise soon was replaced by huge corporations controlling large sections of the market in social media, search, online buying. 
+But the great promise soon was replaced by huge corporations controlling large sections of the market in social media, search, and e-commerce. 
 
 This dramatic change in culture has lead to widespread condemnation, and Berner-Lees has pitched into the argument saying the adoption of web technologies is a "social problem"[4].
 
@@ -136,10 +136,10 @@ Legally speaking in a retail system, a buyer makes an offer to buy, and the sell
 
 The buyer will see products listed and then make an offer to buy, that will consist of the buying terms:
 
-1. Should escrow be used.
-2. Should insurance be used.
-3. What condition is met to complete the contract.
-4. What dispute resolution method should be used.
+1. Should escrow be used?
+2. Should insurance be used?
+3. What condition is met to complete the contract?
+4. What dispute resolution method should be used?
 
 If seller via the Zillerium will already had stated what escrow, insurance, and contract completion contracts are acceptable and hence the system itself will only present acceptable conditions which are then accepted automatically when the buyer makes the offer.
 
@@ -218,7 +218,7 @@ This is assessed by an internal panel system which is comprised of users.
 
 ## Alleged Misconduct
 
-A panel will convene to hear the complaint. For serious complaint someone must have a law qualification on the panel. In serious cases, the panel may refer the matter to a government organisation - eg a user was selling dangerous materials contrary to criminal law.
+A panel will convene to hear the complaint. For serious complaints someone must have a law qualification on the panel. In serious cases, the panel may refer the matter to a government organisation - eg a user was selling dangerous materials contrary to criminal law.
 
 ## Decisions
 
@@ -242,8 +242,15 @@ Well known sites such as ebay and Amazon are very expensive and they do not allo
 
 Advertising platforms such as Google Shopping allow self-branding for sellers but the platforms have low conversion rates for sellers. Typical advertising conversion rates are under 4%. 
 
-Zillerium offer a unique innovation and today there is no serious competition to this design. Alternatives are expensive and they offer limited functionality for sellers.They are not ecosystems by design and they do not easily allow expansion into new services for sellers by third parties.
+Zillerium offers a unique innovation and today there is no serious competition to this design. Alternatives are expensive and they offer limited functionality for sellers.They are not ecosystems by design and they do not easily allow expansion into new services for sellers by third parties.
  
+# Kickstarting Zillerium
+
+The founder of Zillerium has worked extensively with big data systems and e-commerce catalogs. He has systems already to scrap data, clean data, and load data into elasticsearch. These systems can process hundreds of thousands of product details. The soogr.com website has an interface for users to these systems.
+
+The Zillierum will be kickstarted by loading catalogs with large numbers of product details then these will be for sale in the context of e-commerce. Sales will be funnelled some of the founder's existing contacts. 
+
+In this fashion, the project can get revenues within months of starting. Due to the size of the market, these revenues are likely to be high.
 
 # References
 
