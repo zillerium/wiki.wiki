@@ -40,14 +40,14 @@ Therefore, the size of the market is clearly no issue. The obstacles relate to i
 
 A large number of marketplaces exist today to sell goods. These charge only when goods are sold and hence are more attractive to retailers. Retailers do face however large costs in loading data, and marketplace fees. Many retailers work on small profit margins and the costs in marketplaces are often over 10% (ebay is 10%, Amazon is 7 to 15%)[7][8].
 
-The branding of the retailer is also altered in these marketplaces as control is passed to the marketplace which control how the listings look and how the goods are sold.
+The branding of the retailer is also altered in these marketplaces as control is passed to the marketplace which controls how the listings look and how the goods are sold.
 
 Many marketplaces work on high profit margins (eg ebay has a 79% gross profit)[10] unlike retailers who often work on lower profit margins (eg Travis Perkins had a 6.95 operating profit[9]).
 
  
 ## Advertising Platforms
 
-Conversion rates for retailers are typically under 4%[11]. This costs are very high for retailers. Retailers are paying for hundreds of visitors who never buy anything. Shopping abandonment rates are over 70% in many cases [12]. The business model of paying for visitors clearly is a good one for the advertising platform but a terrible one for retailers who face huge non-buying visitor costs, intense competition, and small profit margins. 
+Conversion rates for retailers are typically under 4%[11]. The costs are very high for retailers. Retailers are paying for hundreds of visitors who never buy anything. Shopping abandonment rates are over 70% in many cases [12]. The business model of paying for visitors clearly is a good one for the advertising platform but a terrible one for retailers who face huge non-buying visitor costs, intense competition, and small profit margins. 
 
 ## Content Management Systems
 
@@ -70,11 +70,11 @@ Zillerium is designed to have certain key characteristics mandating it to be:
 
 # Zillerium Implementation
 
-The size and complexity of the ecosystem mandate that an Object Orientated approach is used[20] which will allow parts of the ecosystem to be encapsulated. Hence by design Zillerium is a collection of subsystems (which are technically objects) and these subsystems have a high degree of adaptability. This design allows Zillerium is grow and scale quickly at low-cost. Many of the identified problems related to languages and culture may be easily overcome with an Object Orientated Approach. 
+The size and complexity of the ecosystem mandate that an Object Orientated approach is used[20] which will allow parts of the ecosystem to be encapsulated. Hence by design Zillerium is a collection of subsystems (which are technically objects) and these subsystems have a high degree of adaptability. This design allows Zillerium to grow and scale quickly at low-cost. Many of the identified problems related to languages and culture may be easily overcome with an Object Orientated Approach. 
 
 Specifically, the design has the following subsystems:
 
-1. Login and Identity.
+1. AAA Authentication (and Identity) Authorization and Accounting
 2. User Reviews.
 3. Dispute Resolution.
 4. Catalog Management.
@@ -94,11 +94,11 @@ We have classes of users as follows:
 
 ## Unconfirmed User
 
-Some users do not wish to be identified. To meet KYC regulations for money laundering, these users will have activities restricted. The level of restriction will be defined by methods in a Restriction Class based on the locality of the user, i.e. cashLimit = (new Restriction).getRestriction(userLocality).
+Some users do not wish to be identified. To meet KYC (Know Your Customer) for anti money laundering regulations, these users will have activities restricted. The level of restriction will be defined by methods in a Restriction Class based on the locality of the user, i.e. cashLimit = (new Restriction).getRestriction(userLocality).
 
 ## Confirmed User
 
-A confirmed user is able to engage in the platform subject to KYC too. Confirmation is made by a recognised service:
+A confirmed user is able to engage in the platform subject to KYC too. Confirmation is made by a recognized service:
 
 1. keybase.io
 2. Twitter via the API
@@ -109,11 +109,23 @@ A confirmed user is able to engage in the platform subject to KYC too. Confirmat
 
 ## Tracking
 
-Cookies will be used to track the user to monitor behaviour. 
+Cookies will be used to track the user and monitor behavior. 
+
+## Authentication
+
+The users are authenticated by their Ethereum address which ensures that anyone can join and it is impossible to impersonate another user.
+
+## Authorization
+
+The roles of the users are held in a smart-contract which distributes the information to all the Ethereum nodes.
+
+## Accounting
+
+The accounting is provided by the Ethereum framework itself which logs every transaction executed by the users.
  
 # Reviews
 
-In 2015, 23 billion GBP of buying decisions were influenced by reviews [21]. Reviews are now a significant in retail decisions. The review sector has been beset with problems, including suppression of negative reviews by the websites, fake reviews, and authors writing non-genuine reviews for money [22].
+In 2015, 23 billion GBP of buying decisions were influenced by reviews [21]. Reviews play a significant role in retail decisions. The review sector has been beset with problems, including suppression of negative reviews by the websites, fake reviews, and authors writing non-genuine reviews for money [22].
 
 To avoid these issues, the Zillerium ecosystem will allow reviews to be rewarded with a token payment provided the following conditions are met:
 
@@ -141,15 +153,15 @@ The buyer will see products listed and then make an offer to buy, that will cons
 3. What condition is met to complete the contract?
 4. What dispute resolution method should be used?
 
-If seller via the Zillerium will already had stated what escrow, insurance, and contract completion contracts are acceptable and hence the system itself will only present acceptable conditions which are then accepted automatically when the buyer makes the offer.
+The seller via Zillerium will define in advance what escrow, insurance, and contract completion are acceptable and hence the system itself will only present acceptable conditions which are then accepted automatically when the buyer makes the offer.
 
 # Contract Completion
 
-The contract is completion when a pre-agreed condition is met. It is likely this is an automated action such as a notification from a delivery company that the goods were delivered.   
+The contract is completed when a pre-agreed condition is met. It is likely that this is an automated action such as a notification from a delivery company that the goods were delivered.   
 
 # Escrow
 
-Escrow creates serious, regulatory, and cash flow issues (for sellers) and hence it is foreseen as being used only for newcomers and sellers who had a bad reputation. Zillerium will not actively promote escrow unless these special circumstances apply. 
+Escrow creates serious, regulatory, and cash flow issues (for sellers) and hence it is foreseen as being used only for newcomers and sellers who have a bad reputation. Zillerium will not actively promote escrow unless these special circumstances apply. 
 
 Escrow will work by the buyer paying funds into an escrow account which are then released when a trusted third party agrees the contract condition was met. This could be done by an automated system confirming delivery was done via an API call to a delivery company. 
 
@@ -172,18 +184,19 @@ The insurance company will abide by decisions made by the dispute resolution pro
 3. The price range of the goods.
 4. The locations of the buyer and seller.
 
+Because the Zillerium system has knowledge about both the seller and the buyer, the risk can be calculated for each deal individually.
+
 # Payment Processing
 
-Zillerium allows multi currency payments. This is facilitated by a third part service. 
+Zillerium allows multi currency payments. This is facilitated by a third party service. 
 
 ## Fiat Currency
 
-For a fiat transaction, and integration will be made into a third party service which then uses a crypto transfer to eliminate the bank and reduce fees. A number of companies such as <a href="https://tramonex.com/#/home">Tramonex</a> are interested in providing this service.
+For a fiat transaction, an integration will be made into a third party service which then uses a crypto transfer to eliminate the bank and reduce fees. A number of companies such as <a href="https://tramonex.com/#/home">Tramonex</a> are interested in providing this service.
 
 ## Cryptocurrency Payment
 
-This also will used a third party service to allow for volatility in the currency. Zillerium will send details of the transaction and the seller will receive the payment from the buyer.
-
+This also will use a third party service to allow for volatility in the currency. Zillerium will send details of the transaction and the seller will receive the payment from the buyer.
 
 # Reputation
 
