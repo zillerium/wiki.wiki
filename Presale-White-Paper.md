@@ -1,4 +1,4 @@
-# Technical White Paper
+# Presale White Paper
 
 # Abstract
 
@@ -174,70 +174,76 @@ The insurance company will abide by decisions made by the dispute resolution pro
 
 # Payment Processing
 
+Zillerium allows multi currency payments. This is facilitated by a third part service. 
+
+## Fiat Currency
+
+For a fiat transaction, and integration will be made into a third party service which then uses a crypto transfer to eliminate the bank and reduce fees. A number of companies such as <a href="https://tramonex.com/#/home">Tramonex</a> are interested in providing this service.
+
+## Cryptocurrency Payment
+
+This also will used a third party service to allow for volatility in the currency. Zillerium will send details of the transaction and the seller will receive the payment from the buyer.
+
+
 # Reputation
+
+Reputation is a measure of reliability. This is akin to a credit rating in traditional standards. When buyer and sellers have disputes there is an outcome which is recorded. Negative outcomes damage reputation. 
+
+Reputation is gained by successful buying and selling for the users. Also taking part in community affairs such as dispute handling will enhance reputation.
+
 
 # Dispute Resolution
 
+The dispute resolution system is a means for Zillerium to make decisions. Decisions are published in the same way a judicial decision is published (eg a CCJ in England [24]). Zillerium decisions are published on the blockchain and available for anyone to see. This is also how the judicial system works.
+
+The dispute resolution system may consider the following:
+
+1. Dispute between parties in relation to a contract dispute.
+2. Alert over unsuitable material on Zillerium.
+3. Alert over alleged misconduct. 
+
+## Self-Governing
+
+Zillerium is a self-governing platform which means decisions are binding unless the procedures in Zillerium themselves were corrupted. This is the normal way self-governing systems work. For example, universities are self-governing, government departments, political parties, sports clubs, and many more.
+
+Zillerium staff do not make the decisions. Zillerium is a community platform. 
+
+## Contract Disputes
+
+When the contract is formed the parties agree a settlement process if a dispute arises. This process is followed. This can be a panel (comprised of Zillerium's users) or a third party arbitration service. It also can be the ODR (Online Dispute Resolution) service run by the Court itself. 
+
+## Unsuitable Material
+
+This is assessed by an internal panel system which is comprised of users. 
+
+## Alleged Misconduct
+
+A panel will convene to hear the complaint. For serious complaint someone must have a law qualification on the panel. In serious cases, the panel may refer the matter to a government organisation - eg a user was selling dangerous materials contrary to criminal law.
+
+## Decisions
+
+Once decisions are made they are binding unless an appeal is made. Appeals will be made to a higher panel for previous panel decisions. The principles of common law will be used, and therefore earlier decisions must be respected on a matter of "Zillerium Law." The panel system is quasi-judicial. It will take the form a judicial format. 
+
+If the losing party refuses to observe the decision, the party's reputation will be drastically adjusted. 
 
 
-## Payment Processing
+ 
+# Business Model
 
-We propose using Waves or a similar platform for processing payments.This allows fees to be reduced dramatically and also global commerce is possible. This also allows commerce in any currency. 
+The business model used by Zillerium is a similar one to the business model used by VISA and Mastercard. 
 
-![Payment](https://s30.postimg.org/fmunfsz75/cryptotransmit_1.png)
+As transactions are made on the platform, Zillerium will receive a transaction fee. This pays for the running of the platform and all the staff salaries and innovation needed to keep Zillerium up-to-date.
 
-# Reviews
+# Competition
 
-We propose a Proof of Value method to value reviews. A review may only be created as follows:
+There is no serious competition to the Zillerium design on the blockchain. Openbazaar is technically a competitor but they have no dispute resolution process and no architecture to allow clients to self-brand. OB is a simple design of allowing two users to connect and then make a payment via a crypto transaction. There is no facility to allow for a warranty claim or return after the original transaction completed. They also require escrow for transactions. This provides extensive cash flow problems for sellers.
 
-1. Proof of Purchase is obtained (ie the buyer is a confirmed buyer).
-2. Proof of Value (upvote) is obtained. 
-3. An upvoter may only upvote when they also have a Proof of Purchase confirmation. 
+Well known sites such as ebay and Amazon are very expensive and they do not allow self-branding, ie the brand is ebay or Amazon. Their fees are over 10% of the seller's revenues.
 
-Upvotes convert into token payments for the reviewer. Reviewer identities will be a pseudonym to stop people writing fake reviews for reward (ie upvoters will not actually know who left the review). 
+Advertising platforms such as Google Shopping allow self-branding for sellers but the platforms have low conversion rates for sellers. Typical advertising conversion rates are under 4%. 
 
-We propose usually the blockchain under Ethereum to manage Hash codes for reviews on IPFS, this will reduce gas costs.
-
-![Reviews & IPFS](https://s29.postimg.org/3s2bqug5j/reviewipfs.png)
-
-
-# Disputes
-
-Today banking transactions are insured normally and also card transactions. This is designed to build customer confidence. 
-
-We propose in Zillerium for an insurance company to cover the value of the buying transaction, this will include cover for sellers or buyers defaulting on their contractual duties. In B2B trade, insurance is very common. We are extending that practice onto the blockchain, via a third party, so that all transactions are insured. 
-
-Buyers and Sellers may elect to drop insurance from the contract but they then lose protection. 
-
-Escrow will be used for traders who have a bad reputation or no reputation. 
-
-Reputation is affected when buyers complain that the seller has defaulted and this is confirmed as being valid.
-
-# Arbitration Process
-
-Rarely in ecommerce will disputes arise because most sellers want to maintain their good names. In the rare cases when disputes arise, then the buyer and seller would have agreed at the start of the contract the preferred resolution method. 
-
-We propose allowing options such as Online Dispute Resolution (ODR), Arbitration Companies, and a nominated third party on the blockchain. The buyer and seller mutually agree to which process should be used. The insurer would agree to abide by the decisions made under these processes.
-
-# Regulation
-
-Some goods are illegal to sell. We propose "policing" this by using a community "alert" button followed by a community driven process based on panels to judge whether or not a product should be sold in the ecosystem. 
-
-The panel will consist of buyers and sellers of a certain standing in the community (trading record) and drawn from a diverse background but from the geographical location of the trader (ie people in London will judge want can be sold in London). 
-
-In most cases it will be obvious that something is illegal (eg drugs, guns) but in complex cases (approved products) the panel would have someone who was legally qualified. This would be confirmed by an agreed third party (eg Solicitors Regulation Authority in the UK). 
-
-# Catalogues
-
-Many products are sold via catalogues (eg branded products). We propose loading catalogues with user data and then Proof of Value will apply when sellers access and use the data. This will result in the uploader earning tokens.
-
-# Tokens
-
-Token holders are entitled to a share of the profits made by Zillerium.
-
-# Profits
-
-Zillerium will charge a transaction fee in the same way paypal, VISA etc charge fees. The fee structure will be comparable to existing banking services. 
+Zillerium offer a unique innovation and today there is no serious competition to this design. Alternatives are expensive and they offer limited functionality for sellers.They are not ecosystems by design and they do not easily allow expansion into new services for sellers by third parties.
+ 
 
 # References
 
@@ -264,6 +270,7 @@ Zillerium will charge a transaction fee in the same way paypal, VISA etc charge 
 21. [CMA Report](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/436238/Online_reviews_and_endorsements.pdf)
 22. [Online review sites commit to improve practices](https://www.gov.uk/government/news/online-review-sites-commit-to-improve-practices)
 23. [Invitation to Treat](https://en.wikipedia.org/wiki/Invitation_to_treat)
+24. [CCJs](https://www.gov.uk/county-court-judgments-ccj-for-debt/overview)
 
 
  
