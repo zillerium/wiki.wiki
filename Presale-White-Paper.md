@@ -210,7 +210,7 @@ Zillerium staff do not make the decisions. Zillerium is a community platform.
 
 ## Contract Disputes
 
-When the contract is formed the parties agree a settlement process if a dispute arises. This process is followed. This can be a panel (comprised of Zillerium's users) or a third party arbitration service. It also can be the ODR (Online Dispute Resolution) service run by the Court itself. 
+When the contract is formed the parties agree a settlement process if a dispute arises. This process is followed. This can be a panel (comprised of Zillerium's users) or a third party arbitration service. It also can be the ODR (Online Dispute Resolution) service run by the Court itself [25][26]. 
 
 ## Unsuitable Material
 
@@ -278,6 +278,8 @@ In this fashion, the project can get revenues within months of starting. Due to 
 22. [Online review sites commit to improve practices](https://www.gov.uk/government/news/online-review-sites-commit-to-improve-practices)
 23. [Invitation to Treat](https://en.wikipedia.org/wiki/Invitation_to_treat)
 24. [CCJs](https://www.gov.uk/county-court-judgments-ccj-for-debt/overview)
+25. [ODR in England](https://www.judiciary.gov.uk/wp-content/uploads/2015/02/Online-Dispute-Resolution-Final-Web-Version1.pdf)
+26. [ODR in the EU](http://ec.europa.eu/consumers/solving_consumer_disputes/non-judicial_redress/adr-odr/index_en.htm)
 
 
  
