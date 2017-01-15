@@ -261,7 +261,7 @@ Zillerium offers a unique innovation and today there is no serious competition t
 
 The founder of Zillerium has worked extensively with big data systems and e-commerce catalogs. He has systems already to scrap data, clean data, and load data into elasticsearch. These systems can process hundreds of thousands of product details. The soogr.com website has an interface for users to these systems.
 
-The Zillierum will be kickstarted by loading catalogs with large numbers of product details then these will be for sale in the context of e-commerce. Sales will be funnelled some of the founder's existing contacts. 
+The Zillierum will be kickstarted by loading catalogs with large numbers of product details for the Home & Garden sector then these will be for sale in the context of e-commerce. Sales will be funnelled some of the founder's existing contacts. 
 
 In this fashion, the project can get revenues within months of starting. Due to the size of the market, these revenues are likely to be high.
 
