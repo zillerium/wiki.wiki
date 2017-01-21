@@ -21,15 +21,15 @@ We propose an integrated platform which is part of an ecosystem. This will enabl
 4. Cost reductions.
 5. Trusted global network
 
-# Local Deliveries 
+## Local Deliveries 
 
 We propose integrating local retailers and branch based companies into our system. An example would be Travis Perkins which has 1900 outlets [2].They already via their branches do local deliveries. Under our proposal they would collect orders via Zillerium and then deliver them locally. 
 
-# Payments in all currencies
+## Payments in all currencies
 
 We propose payment processing in all currencies. This is very valuable to billions of people without bank accounts [3].Today two billion people cannot use many services online because they have no banking facilities. We propose purchases via mobile phone transactions for which no bank account is needed.
 
-# Catalogs & Reviews
+## Catalogs & Reviews
 
 Reviews influenced 23 billion pounds of decisions in 2015 [4]. But they are subject to manipulation (eg fake reviews). We propose a reviews with two main aspects:
 
@@ -38,7 +38,7 @@ Reviews influenced 23 billion pounds of decisions in 2015 [4]. But they are subj
 
 We propose catalogs are uploaded by sellers. These catalogs are then shared and when others sell from the catalog then the author is rewarded with tokens.
 
-# Cost Reductions
+## Cost Reductions
 
 We propose payment processing via cryptotechnologies and this will reduce costs to retailers. Many retailers only generate small profits, eg Travis Perkins has profits of under 7% [5]. These profit levels are below ebay fees (eg 10%). Amazon charges between 7-15% [6][7]. 
 
