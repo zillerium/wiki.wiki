@@ -31,26 +31,41 @@ We propose payment processing in all currencies. This is very valuable to billio
 
 # Catalogs & Reviews
 
+Reviews influenced 23 billion pounds of decisions in 2015 [4]. But they are subject to manipulation (eg fake reviews). We propose a reviews with two main aspects:
+
+1. Proof of Purchase
+2. Proof of Value (when a review is upvoted then an author is rewarded with tokens)
+
+We propose catalogs are uploaded by sellers. These catalogs are then shared and when others sell from the catalog then the author is rewarded with tokens.
+
+# Cost Reductions
+
+We propose payment processing via cryptotechnologies and this will reduce costs to retailers. Many retailers only generate small profits, eg Travis Perkins has profits of under 7% [5]. These profit levels are below ebay fees (eg 10%). Amazon charges between 7-15% [6][7]. 
+
+By reducing charges we will allow retailers who have low profit margins to sell online.
+
+# Trusted Global Network
+
+We propose a self-governing system which observes local laws and customs. We propose building trust by a public reputation system which cannot be compromised by a private company. 
 
 
+# How to implement
 
-The Supply Chain faces great change as the global economy changes, wealth distribution changes, and the digital revolution takes on new forms. Experts have stated that retailers are living on borrowed time and dated concepts founded in the 19th century [1]; and also that huge shifts will happen in major equity markets (75% of the S&P 500 is forecast to be bankrupt within 13 years [2]).
+We have a vision document here - http://zillerium.com/zilleriumecosystem.pdf
 
-These enormous forecasted shifts in economic power and accompanied by a new digital revolution 
-
- due to changes in the developing world, a digital revolution, and general global economic changes. Mckinnsey has reported that retailers are living on borrowed time[1], and 75% of the S&P 500 will be bankrupt within 13 years. 
-
-# The Retail Revolutions
-
-In the 19th century there was a revolution in retail which saw retailers grow from small enterprises to corporations. Today retailers are still living from the concepts from the 19th century[1]. But there is a digital revolution sweeping across retail which is set to upset the stability of many companies, and it is predicted that 75% of the S&P 500 will be bankrupt within 13 years[2].
-
+We will implement this on the blockchain.
+ 
+ 
 
 # References
 
 1. [Online Sales by Country](http://www.mosaichub.com/resources/resource/10-of-the-largest-ecommerce-markets-in-the-world-b)
 2. [Travis Perkins](https://en.wikipedia.org/wiki/Travis_Perkins)
 3. [Unbanked](http://www.worldbank.org/en/news/video/2016/03/10/2-billion-number-of-adults-worldwide-without-access-to-formal-financial-services)
+4. [CMA Report](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/436238/Online_reviews_and_endorsements.pdf)
+5. [Travis Perkins Financial Statements](http://www.travisperkinsplc.co.uk/~/media/Files/T/Travis-Perkins/reports-and-presentations/annual-report-2015.pdf)
+6. [ebay fees](http://pages.ebay.com/help/sell/fees.html), http://pages.ebay.com/help/sell/fees.html
+7. [Amazon fees](https://services.amazon.co.uk/services/sell-online/pricing.html)
 
 
-2. [The Retailer as a Technology Company](http://www.mckinsey.com/industries/retail/our-insights/the-retailer-as-technology-company)
-2. [Meeting the innovation imperative: How large defenders can go on the attack](http://www.mckinseyonmarketingandsales.com/meeting-the-innovation-imperative-how-large-defenders-can-go-on-the-attack)
+ 
