@@ -54,7 +54,19 @@ We propose a self-governing system which observes local laws and customs. We pro
 We have a vision document here - http://zillerium.com/zilleriumecosystem.pdf
 
 We will implement this on the blockchain.
+
+# White Papers
+
+a) https://github.com/zillerium/wiki/wiki/Presale-White-Paper
+
+b) https://github.com/zillerium/wiki/wiki/White-Paper
  
+
+# Founder Statement
+
+Trevor Oakley founded the project to solve key problems in goods distribution. He has worked in e-commerce since 2003 and before that he had worked in banking and IT consultancy.
+
+Linkedin - https://www.linkedin.com/in/trevor-oakley-218432b
  
 
 # References
