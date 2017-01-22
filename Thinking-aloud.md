@@ -34,5 +34,14 @@ The user logins into the Z and he UID is supplied (how? email link?) the UID and
 
 Reputation - this would work a similar way. We link a real user to a UID. 
 
+# Token
+
+A token should be akin to air miles. What does a user want? More goods. 
+
+When a user buys we can send a token benefit to a UID, CID and then when the user logins into Z they can recover the benefit. The exchange itself is a percentage of net profits in Z.
+
+So if we generate 1M in profit we pay a percentage to token holders. 
+
+If the user leaves a valued review (upvoted) then the token benefit can be weighted according to the original purchase value. Hence we have a pro-rated payment system reward system.
   
 
