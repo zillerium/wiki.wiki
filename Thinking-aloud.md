@@ -44,4 +44,9 @@ So if we generate 1M in profit we pay a percentage to token holders.
 
 If the user leaves a valued review (upvoted) then the token benefit can be weighted according to the original purchase value. Hence we have a pro-rated payment system reward system.
   
+# DNS
+
+Can we have a non-DNS solution - https://www.paypal-engineering.com/tag/architecture/ ?
+
+
 
