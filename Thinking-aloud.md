@@ -48,5 +48,10 @@ If the user leaves a valued review (upvoted) then the token benefit can be weigh
 
 Can we have a non-DNS solution - https://www.paypal-engineering.com/tag/architecture/ ?
 
+# Financial Management
+
+http://opentransactions.org/wiki/index.php?title=Main_Page
+
+This could be used? We have to interface to payment systems. Tramonex are working on solutions.
 
 
