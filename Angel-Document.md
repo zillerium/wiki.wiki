@@ -21,7 +21,7 @@ Reviews today are very influential in buying decisions. The CMA has stated 23 Bi
 
 The blockchain technology is public in nature and it uses an encryption system to authenticate the validity of the data. This makes data on the blockchain verifiable by third parties. 
 
-We propose that reviews are written to the blockchain, eg Ethereum, and then stores on IPFS for low cost storage. The key is available so anyone may read the data. 
+We propose that reviews are written to the blockchain, eg Ethereum, and then stored on IPFS for low cost storage. The key is available so anyone may read the data. 
 
 Under this design the right to create a review is given after a "proof of purchase" is obtained following a sale. This right allows a user to create a review. 
 
