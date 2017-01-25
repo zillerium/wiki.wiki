@@ -70,7 +70,9 @@ The initial focus would be Home & Garden products.
 
 A core review enterprise can be extended to e-commerce based on peer to peer methods. This is a emerging market which is a lot of potential. 
 
- 
+# Background of Founder
+
+The founder of Zillerium has an e-commerce background (since 2003). He main experience is in Home & Garden. He started selling via redburg.co.uk and then merrows.co.uk. There have been various e-commerce projects such as fullbe.com and soogr.com. 
 
 1. [Reviews] (https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/436238/Online_reviews_and_endorsements.pdf)
 2. [Trustpilot](https://techcrunch.com/2012/12/11/with-nearly-7m-reviews-of-100k-sites-trustpilot-raises-13m-from-index-and-more-to-build-out-a-yelp-for-the-world-of-e-commerce/) 
