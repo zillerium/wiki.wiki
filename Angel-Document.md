@@ -6,7 +6,11 @@ This is a document outlining the proposed business under the name Zillerium suit
 
 # Basic Problem to be Solved
 
-Today finding genuine information about shopping reviews is difficult for the following reasons:
+Today finding what and who to trust is not an easy matter. The Internet has enabled a large and diverse market which is globally based and many identities are blurred. People have gravitated to towards some major brands such as ebay and amazon for their trust value. 
+
+This centralisation of branding has limited choice and made costs very high for retailers. 
+
+The review system is instrumental in building trust and it has been very influential but there are a number of caveats with the present review system.
 
 1. Reviews are owned by private companies which control the nature of reviews.
 2. Negative reviews have been suppressed.
@@ -19,40 +23,75 @@ Reviews today are very influential in buying decisions. The CMA has stated 23 Bi
 
 # Proposed Solution
 
-The blockchain technology is public in nature and it uses an encryption system to authenticate the validity of the data. This makes data on the blockchain verifiable by third parties. 
+To solve the trust problem, there are several smaller problems to solve. These are as follows:
 
-We propose that reviews are written to the blockchain, eg Ethereum, and then stored on IPFS for low cost storage. The key is available so anyone may read the data. 
+1. Identity - a clear identity is needed which is verifiable.
+2. Correctness of the review - we need a proof of purchase and then a proof of value (upvote).
+3. Access to the reviews in a filtered manner. 
+4. Linking the trust assessment to an actual buying decision.
+5. Producing uniqueness for the venture.
+6. Finding a business revenue model.
 
-Under this design the right to create a review is given after a "proof of purchase" is obtained following a sale. This right allows a user to create a review. 
+## Identity
 
-Other users who also have obtained a proof of purchase may then upvote reviews and when an upvote is done the author reviews a benefit (token payment). 
+There are numerous ventures such as uPort working on the identity issue. Established companies such as FB already have solve this issue in today's market via a login screen at third party applications. 
 
-Users who upvote reviews earn reputation. Reputation is a measure of a user's engagement with the platform, it is a sense of community value. 
+Hence the identity is solved in the short term and this solution will be expanded to included more identity trust eventually moving to DNA and other forms of identity. 
 
-# How to Implement
+We propose using existing and developing solutions.
 
-There are two options to implement:
+## Correctness of the Review
 
-1. Receive a proof of purchase from a retailer which is then integrated into a user login so the user may create reviews and vote on reviews.
-2. Build onto the review platform an e-commerce platform which integrates into reviews. 
+For this to work, we have to verify the reviewer really did buy something and also that later their review was valuable to someone else.
 
-## Proof of Purchase
+There are several ways to confirm a purchase:
 
-A Proof of Purchase txn may be obtained from the retailer and given to the user and Zillerium via an API call to the Zillerium and an email link to the user. A universal login such as with Facebook will enable access to the Zillerium platform. 
+1. The customer at a third party website is referred to Zillerium on the basis the third party wants to get a review. 
+2. We ourselves build a shopping platform such as ebay and capture the transaction.
+3. A payment processor provides this level of information (such as paypal).
 
-## E-commerce Integration
+# Access to Reviews in a Filtered Manner
 
-We have already various e-commerce platforms (such as soogr.com) and these can be adapted so that the e-commerce txn can take place. This can be done under a general branded website or app, or a bespoke site can be produced for a large client. 
+To access reviews we need to build a "Google" type of solution for reviews. Google fundamentally solved two problems in the 1990s:
 
-# Revenue Model
+1. Indexed full text (ie not meta data only)
+2. Produced a ranking system (PageRank) which classified the usefulness of the data (ie if a website had a lot of incoming links relative to its outgoing links, the PR was higher). 
 
-If Zillerium takes a proof of purchase txn from a retailer, the the review platform may be financed as follows:
+To follow a similar logic, we would index all the reviews and apply NLP (Natural Language Processing) methods to classify data. These methods today are greatly advanced and many solutions exist on the market. 
 
-1. Subscription fee to the retailer.
-2. Advertising on the platform.
-3. Affiliate links on the platform based on reviews. 
+We rank the usefulness of the review to a user. This would be using a ranking method related to how users were responding to a purchase (ie nature of reviews), and a user's stated interests combined with their observed behaviour. 
 
-If e-commerce is integrated into the platform then a percentage fee from the txn will finance the review system. 
+For example, a plumber searching for spares would most likely want local merchants who have stock. The search by the plumber could focus on locality. Most spares come from distribution and providing the local trade counter has that contract they can order the parts for next day. 
+
+A householder performing the same search may require alternatives as they may want to replace the whole shower valve and not even repair it (this is a common thought).
+
+# Linking a review to a Purchase
+
+To capitalise on a review, there are a number of ways to capitalise on this:
+
+1. Affiliate link - as used by Amazon.
+2. Advertising - ad words.
+3. PLA (product based advertising - use by Google Shopping).
+4. Link directly to a platform we run and then we get a percentage of the purchase transaction.
+5. Selling reviews to third party sites (Trustpilot model).
+6. Providing market analysis to third parties (marketing service).
+7. Business Intelligence (many providers today offer BI tools, getting data is always difficult).
+8. API access for specific queries (twitter data feed model). We propose public blockchain data supported by private "learned" data which is unique to use.
+
+# Uniqueness
+
+We propose public data, but data itself in a raw format is not very useful. We propose a series of apps built into our systems which may reviews useful. Specifically:
+
+1. Applying NLP to classify data.
+2. Ranking data based on interactions with users.
+3. Building relationships on the review platforms and building "shopping preferences" combined with alerts, eg a user wants organic foods, or a plumber wants best prices. 
+4. Building relationships to third party apps such as recommendation services, business intelligence.
+5. Providing quick and accurate search based on relevance. 
+
+# Business Model
+
+The business model is based on the linking to a purchase section. We propose that as users make buying decisions we earn a fee. 
+
 
 # Competition
 
