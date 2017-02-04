@@ -1,4 +1,4 @@
-# Hashing Idea
+# Ideas
 
 # Problem 
 
@@ -53,5 +53,15 @@ Can we have a non-DNS solution - https://www.paypal-engineering.com/tag/architec
 http://opentransactions.org/wiki/index.php?title=Main_Page
 
 This could be used? We have to interface to payment systems. Tramonex are working on solutions.
+
+# Marketing
+
+ebay ideas. 
+
+Retailers have reselling or selling rights but the issues are marketing for them. 
+
+Marketing people could promote the products and that is then linked into reviews.
+
+Hence Retailer--> Zillerium --> Marketing Agents --> Sales referred back to Zillerium and the retailer.
 
 
