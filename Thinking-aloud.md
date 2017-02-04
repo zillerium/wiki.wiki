@@ -65,3 +65,12 @@ Marketing affiliates could promote the products and that is then linked into rev
 Hence Retailer--> Zillerium --> Marketing Affiliates --> Sales referred back to Zillerium and the retailer.
 
 ![Ewallet](https://s29.postimg.org/cxhhj78zr/zilleriumewallet.png)
+
+# Names
+
+Oarim - overarching reviews
+oarel - IP fail
+oarem -
+oarist
+oarmay
+oaroth
