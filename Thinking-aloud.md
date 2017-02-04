@@ -60,8 +60,8 @@ ebay ideas.
 
 Retailers have reselling or selling rights but the issues are marketing for them. 
 
-Marketing people could promote the products and that is then linked into reviews.
+Marketing affiliates could promote the products and that is then linked into reviews.
 
-Hence Retailer--> Zillerium --> Marketing Agents --> Sales referred back to Zillerium and the retailer.
+Hence Retailer--> Zillerium --> Marketing Affiliates --> Sales referred back to Zillerium and the retailer.
 
-
+![Ewallet](https://s29.postimg.org/cxhhj78zr/zilleriumewallet.png)
