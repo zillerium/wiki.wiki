@@ -1,6 +1,8 @@
 # White Paper II - Zillerium
 
-## Introduction
+Author: Trevor Oakley, 19 February 2017 (UK).
+
+# Introduction
 
 This White Paper is an off-shoot to the original White Paper which described how retail and B2B transactions could be augmented using blockchain technologies. The original project described in that White Paper was far reaching with several components. 
 
