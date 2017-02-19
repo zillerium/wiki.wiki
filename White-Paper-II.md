@@ -1,6 +1,6 @@
 # White Paper II - Zillerium
 
-Author: Trevor Oakley, 19 February 2017.
+Author: Trevor Oakley, 19 February 2017 (UK).
 
 # Introduction
 
