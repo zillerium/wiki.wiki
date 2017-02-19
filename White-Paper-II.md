@@ -20,7 +20,7 @@ Today a large number of merchants accept bitcoins. Shopify has announced that 75
 
 The problem is how to build trust in an environment which by its nature is global, decentralised, and subject to a limited infrastructure (ie payment protection offered by VISA).
 
-The original white paper detailed at length how the issues of trust may be addressed at a store level. This document really addresses a wide problem which is access to stores via a trust system. This is by analogy a combination of Google Shopping and Trustpilot. 
+The original white paper detailed at length how the issues of trust may be addressed at a store level. This document really addresses a wider problem which is access to stores via a trust system. This is by analogy a combination of Google Shopping and Trustpilot. 
 
 # Solution
 
@@ -30,9 +30,9 @@ The solution we propose in this document is a listing of products in the same wa
 
 The solution will be implemented in the same way Google Shopping is implemented - merchants upload data. 
 
-The reviews will be implemented in a similar way to trustpilot - consumers will write reviews after a purchase. The upvoting system and tokens is all described in Zillerium I.
+The reviews will be implemented in a similar way to trustpilot - consumers will write reviews after a purchase. The upvoting system and tokens are all described in Zillerium I.
 
-# How are we different to Google Shopping & Trustpilot
+# How we differ to Google Shopping & Trustpilot
 
 Google Shopping is a PLA service which focuses on current web stores. We will only focus on cryptocurrency based stores. This means we have to build a far greater trust and review system. Google Shopping has a very primitive review system. Their solution really does not provide an informative decision for a consumer about trust, it is a more of a listing of products. 
 
@@ -42,13 +42,13 @@ Trustpilot is implemented in Google Shopping but again it is very basic. We prop
 
 # Technology
 
-Under Zillerium two a blockchain would hold all the shopping based data. This would be a public blockchain supported by reviews (also public). 
+Under Zillerium II a blockchain would hold all the shopping based data. This would be a public blockchain supported by reviews (also public). 
 
 # Business Model
 
 The business model would be at the first instance an PLA model as used by Google Shopping supported by a Trustpilot model (subscriptions) but the subscriptions for retailers would be paid for NLP and analysis of the reviews and trust. 
 
-We can also implement a marketplace solution in which retailers pay a percentage fee when a sale is completed. That would be similar to an Amazon type of solution. Hence the user will see Buy from Merchant or Buy from Zillerium. 
+We can also implement a marketplace solution in which retailers pay a percentage fee when a sale is completed. That would be similar to a Amazon type of solution. Hence the user will see Buy from Merchant or Buy from Zillerium. 
 
 Because blockchain data is all public, we cannot charge for simply access to data as is done by trustpilot. We need to add value to the data. 
 
