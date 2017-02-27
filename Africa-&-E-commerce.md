@@ -23,5 +23,9 @@ Emerging & Developing Nations.
 
 # Richest African Countries
 
-* [Richest Countries](http://www.itnewsafrica.com/2015/02/top-10-richest-countries-in-africa-rated/)
+* [Richest African Countries](http://www.itnewsafrica.com/2015/02/top-10-richest-countries-in-africa-rated/)
+
+# Ethiopia
+
+[Ethiopia](https://en.wikipedia.org/wiki/Economy_of_Ethiopia)
 
