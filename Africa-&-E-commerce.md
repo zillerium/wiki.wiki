@@ -21,3 +21,7 @@ Emerging & Developing Nations.
 
 * [Undeveloped Countries](http://www.un.org/en/development/desa/policy/cdp/ldc/ldc_list.pdf)
 
+# Richest African Countries
+
+* [Richest Countries](http://www.itnewsafrica.com/2015/02/top-10-richest-countries-in-africa-rated/)
+
