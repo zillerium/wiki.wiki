@@ -31,3 +31,5 @@ People may only lease land. Unemployment is over 24%. Economic growth is over 10
 
 [Ethiopia](https://en.wikipedia.org/wiki/Economy_of_Ethiopia)
 
+![Africa](https://www.africaguide.com/image/maps/africa_map.png)
+
