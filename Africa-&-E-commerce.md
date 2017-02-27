@@ -8,3 +8,11 @@ Key brands -
 * [Takealot](http://www.takealot.com/)
 * [DealDey](http://www.dealdey.com/)
 * [Jumia](https://www.jumia.com.ng/)
+
+# Mobile Access
+
+93% of Africans have Internet access - [Mobile Access in Africa](https://www.internetretailer.com/commentary/2016/05/06/africas-untapped-e-commerce-potential)
+
+# EMDEs
+
+Emerging & Developing Nations.
