@@ -6,29 +6,29 @@ Author - Trevor Oakley, 12 April 2017
 
 This is a summary document outlining the business case to fund Zillerium. Zillerium is a design for reviews to be stored on the blockchain, the reviews would then be used to form a _TrustScore_ of a merchant or other party. Consumers and business partners would use _TrustScores_ to assess risk in having contractual relations with a party. In particular this risk assessment could be used to insure retail transactions, approve finance, or accept an application for new business terms.
 
-In simple terms the _TrustScore_ is akin to a credit score, and the equivalent of payment protection with eWallets such as paypal would be transaction insurance.   
+In simple terms the _TrustScore_ is akin to a credit score, and the equivalent of payment protection with eWallets such as paypal would be transaction insurance for blockchain transactions. 
 
 # Introduction
 
-During the 1950s, and 1960s, merchants and others widely accepted credit cards in emerging cashless trade. The cards themselves were a form of worthiness for the consumer and merchant; they also were a symbol of trust. Payment protection systems gave consumers confidence. 
+During the 1950s, and 1960s, merchants and others widely accepted credit cards in the emerging cashless markets of the time. The cards themselves were a form of worthiness for the consumer and merchant; they also were a symbol of trust. Payment protection systems gave consumers confidence. 
 
-Growth in the developing world, and in the developed world, has been limited by standards set by established financial service providers. The graph below shows that in the developing world, cashless payments are still small in volume but there is more adoption [1]. The developed world has seen microloans and other forms of finance emerge for people unable to meet the standards of mainstream financial service companies.
-
+Growth in the developing world, and in the developed world, has been limited by standards set by established financial service providers. The graph below shows that in the developing world, cashless payments are still small in volume but there is some adoption [1]. The developed world has seen that not everyone has a bank account, for example in the UK 1.5 million have no bank account [4]. 
+ 
 ![Cashless](https://s13.postimg.org/oe41aprlj/cashless.jpg)
 
-The developing world has extensive smart phone adoption with 720 million smart phone users predicted by 2020. However the developing world has extensive corruption and limited financial structure. 
+The developing world has extensive smart phone adoption and 720 million smart phone users are predicted by 2020. However the developing world has extensive corruption and a limited financial structure. 
 
 We propose an integrated system between a merchant, a payment provider and Zillerium which records the success of a transaction. This record acts as a form of review. There would be additionally options to add text reviews and to upvote other reviews.
 
 # Current Methods
 
-Today, payments are guaranteed by credit card companies, eWallets, or by banks. This creates a high level of trust. However this level of guarantee makes the systems more difficult to expand into high market sectors and developing nations. This has resulted in sharp divisions between how payments are made, and many billions of people today still depend on cash. 
+Today, payments are guaranteed by credit card companies, eWallets, or by banks. This creates a high level of trust. However this level of guarantee makes the systems more difficult to expand into high risjk market sectors and developing nations. This has resulted in sharp divisions between how payments are made, and many billions of people today still depend on cash. 
 
 # Proposed Method
 
 The emergence of blockchains has produced a means for payments to be made globally with cryptocurrencies. However, these payments are not guaranteed. Therefore, if someone commits fraud or simply fails to meet contractual conditions, the payment cannot be reversed. This leaves the consumer or merchant to find redress via a legal system. 
 
-Our proposal is that payments are insured by insurance companies and they base the level of risk on a _TrustScore_ which will provide. This score is calculated from transnational history of the parties involved in the contract. Social media reputation is already being used to secure loans [3]. We are extending this concept to a much broader reputation rating.
+Our proposal is that payments are insured by insurance companies and they base the level of risk on a _TrustScore_ which we provide. This score is calculated from transaction history of the parties involved in the contract. Social media reputation is already being used to secure loans [3]. We are extending this concept to a much broader reputation rating.
 
 Current attempts to introduce confidence have involved escrow. Escrow is not an effective means for commerce. It creates serious cashflow problems for merchants, causes money to be held in escrow (with associated risks), and causes long delays. Also escrow does not address the long term contractual conditions evident in sales of goods contracts (which can extend for months after a purchase). Escrow further reduced liquidity, which is vital, and escrow systems as proposed by blockchain ventures are very easily circumnavigated by just using fake escrow companies. 
 
@@ -38,7 +38,7 @@ Our design is that when a purchase is made, the merchant creates a blockchain tr
 
 If a merchant scores a lot of Down reviews, that is factored into the _TrustScore_.
 
-We further propose a series of community panels (detailed in the main white paper) to ensure criminals and people selling undesirable goods are labelled as such and consumers are warned. 
+We further propose a series of community panels (detailed in the main white paper, [4]) to ensure criminals and people selling undesirable goods are labelled as such and consumers are warned. 
 
 # Business Model
 
@@ -56,4 +56,5 @@ Zillerium is a blockchain architecture which accepts reviews and calculates a _T
 [2] [Smart Phones & Africa](https://www.theguardian.com/world/2016/jul/25/can-the-internet-reboot-africa)
 [3] [Reputation & Loans](http://www.bbc.co.uk/news/business-37224847)
 [4] [White Paper](https://github.com/zillerium/wiki/wiki/white-paper)
+[5] [No Bank Accounts](http://www.moneymagpie.com/manage-your-money/the-shocking-number-of-people-without-bank-accounts)
  
