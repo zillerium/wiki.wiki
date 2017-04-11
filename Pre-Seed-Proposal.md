@@ -52,7 +52,7 @@ Merchant|Market credibility|Percentage
 Consumer|Payment Protection|No direct cost
 Insurer|Market Share Growth|None (profit)
  
-
+Retail is fiercely competitive, some merchants with high insurance costs will still take the retail sale but they will suffer a lower profit. Merchant psychology is to take a sale and make a small profit which is better than no profit. So unless the insurance cost is so high it is prohibitive, we think merchants will take the sales for high risk transactions.
 
 # Payment Protection
 
