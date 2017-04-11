@@ -12,9 +12,19 @@ In simple terms the _TrustScore_ is akin to a credit score, and the equivalent o
 
 During the 1950s, and 1960s, merchants and others widely accepted credit cards in emerging cashless trade. The cards themselves were a form of worthiness for the consumer and merchant; they also were a symbol of trust. Payment protection systems gave consumers confidence. 
 
-Growth in the developing world, and in the developed world, has been limited by standards set by established financial service providers. The graph below shows that in the developing world, cashless payments are still small in volume but there is more adoption. The developed world has seen microloans and other forms of finance emerge for people unable to meet the standards of mainstream financial service companies.
+Growth in the developing world, and in the developed world, has been limited by standards set by established financial service providers. The graph below shows that in the developing world, cashless payments are still small in volume but there is more adoption [1]. The developed world has seen microloans and other forms of finance emerge for people unable to meet the standards of mainstream financial service companies.
 
 ![Cashless](https://s13.postimg.org/oe41aprlj/cashless.jpg)
+
+The developing world has extensive smart phone adoption with 720 million smart phone users predicted by 2020. However the developing world has extensive corruption and limited financial structure. 
+
+We propose an integrated system between a merchant, a payment provider and Zillerium which records the success of a transaction. This record acts as a form of review. There would be additionally options to add text reviews and to upvote other reviews.
+
+# Current Methods
+
+
+
+
 
 
 Payment systems are now vital to the global economy and their purpose now extends beyond to simply transferring money to adding transnational value. Innovation has changed retail trade in developing nations and these nations are now more included in the global financial infrastructure. A poor infrastructure could threaten the entire global economy [1].  
@@ -55,8 +65,8 @@ Processing payments for merchants is very expensive.
 # References
 
 
-http://siteresources.worldbank.org/FINANCIALSECTOR/Resources/282044-1323805522895/121534_text_corrections_3-15.pdf
-
+[1] http://siteresources.worldbank.org/FINANCIALSECTOR/Resources/282044-1323805522895/121534_text_corrections_3-15.pdf
+[2] https://www.theguardian.com/world/2016/jul/25/can-the-internet-reboot-africa
 [1] - http://www.creditcards.com/credit-card-news/credit-cards-history-1264.php
 [2] - http://www.investopedia.com/financial-edge/1111/8-of-the-most-successful-ad-campaigns-of-all-time.aspx
 [3] - http://offers.worldpayglobal.com/rs/850-JOA-856/images/GlobalPaymentsReportNov2015.pdf
