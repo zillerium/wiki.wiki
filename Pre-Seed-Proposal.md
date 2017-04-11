@@ -1,6 +1,6 @@
 # Pre-Seed Proposal for Zillerium
 
-Author - Trevor Oakley
+Author - Trevor Oakley, 12 April 2017
 
 # Abstract
 
@@ -22,52 +22,38 @@ We propose an integrated system between a merchant, a payment provider and Zille
 
 # Current Methods
 
+Today, payments are guaranteed by credit card companies, eWallets, or by banks. This creates a high level of trust. However this level of guarantee makes the systems more difficult to expand into high market sectors and developing nations. This has resulted in sharp divisions between how payments are made, and many billions of people today still depend on cash. 
 
+# Proposed Method
 
+The emergence of blockchains has produced a means for payments to be made globally with cryptocurrencies. However, these payments are not guaranteed. Therefore, if someone commits fraud or simply fails to meet contractual conditions, the payment cannot be reversed. This leaves the consumer or merchant to find redress via a legal system. 
 
+Our proposal is that payments are insured by insurance companies and they base the level of risk on a _TrustScore_ which will provide. This score is calculated from transnational history of the parties involved in the contract. Social media reputation is already being used to secure loans [3]. We are extending this concept to a much broader reputation rating.
 
+Current attempts to introduce confidence have involved escrow. Escrow is not an effective means for commerce. It creates serious cashflow problems for merchants, causes money to be held in escrow (with associated risks), and causes long delays. Also escrow does not address the long term contractual conditions evident in sales of goods contracts (which can extend for months after a purchase). Escrow further reduced liquidity, which is vital, and escrow systems as proposed by blockchain ventures are very easily circumnavigated by just using fake escrow companies. 
 
-Payment systems are now vital to the global economy and their purpose now extends beyond to simply transferring money to adding transnational value. Innovation has changed retail trade in developing nations and these nations are now more included in the global financial infrastructure. A poor infrastructure could threaten the entire global economy [1].  
+# Design Implementation 
 
- and a poor infrastructure could threaten the entire global economy [1].
+Our design is that when a purchase is made, the merchant creates a blockchain transaction in Zillerium stating a sale was made. This transaction is labelled and then matched to a corresponding consumer transaction for a purchase (eg via a payment provider). The consumer is then given an option to create a review. The review is in the first instance just Up or Down. That will be the main system. 
 
-A poor financial infrastructure imposes constraints in developing nations which could threaten the entire global system [1]. 
+If a merchant scores a lot of Down reviews, that is factored into the _TrustScore_.
 
+We further propose a series of community panels (detailed in the main white paper) to ensure criminals and people selling undesirable goods are labelled as such and consumers are warned. 
 
+# Business Model
 
-During the 1950s the world became gripped with new payment methods, and VISA was introduced [1]. Companies such as American Express changed the nature of payment to a status and their slogan was "Don't Leave Home without it"[2]. These market changes underpinned a fundamental change in consumer thinking. VISA, Mastercard, American Expresses became icons of confidence, safety in buying, and an endorsement of a merchant. 
+The merchants would pay a "gas" cost for the right to create a review. The review would be public. 
 
-The age of e-commerce transformed buying radically with companies such as paypal, Amazon pay, alipay and more all offering payment mechanisms. These systems all offer payment protection as do the the original VISA and other card companies. 
+# Summary
 
-As the blockchain era started to take hold at least in the imaginations of pioneers, the prospects of payments on a global scale at low cost were very real but the payments were also unsafe. Bitcoin was tarnished with an image of underworld payments, money laundering, and crime. 
-
-The arrival of smart payments has changed allowed the bitcoin image to be shredded and now many banks endorse blockchains. But the bedrock of security offered by e-wallets and card companies is not there with blockchain providers. This is the fundamental problem we want to solve. We think that reputation may be obtained via a new decentralised system built on reviews. This architecture will then allow transactions to be insured and the huge problem of safety and confidence to be addressed. 
-
-Many blockchain ventures have not addressed consumer confidence, their philosophy is "build and they will come" - we believe that customer confidence is the first and highest priority. Our slogan is "engender confidence, and they will come."
-
-# The Problem
-
-Processing payments for merchants is very expensive. 
-
-
-# Alternative Payments
-
-
-
-
-
-
-
-
-
-
+Zillerium is a blockchain architecture which accepts reviews and calculates a _TrustScore_. Zillerium would be independent and it would not own the review data. 
+  
 
 # References
 
 
 [1] http://siteresources.worldbank.org/FINANCIALSECTOR/Resources/282044-1323805522895/121534_text_corrections_3-15.pdf
 [2] https://www.theguardian.com/world/2016/jul/25/can-the-internet-reboot-africa
-[1] - http://www.creditcards.com/credit-card-news/credit-cards-history-1264.php
-[2] - http://www.investopedia.com/financial-edge/1111/8-of-the-most-successful-ad-campaigns-of-all-time.aspx
-[3] - http://offers.worldpayglobal.com/rs/850-JOA-856/images/GlobalPaymentsReportNov2015.pdf
+[3] http://www.bbc.co.uk/news/business-37224847
 
+ 
