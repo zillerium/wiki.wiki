@@ -46,6 +46,27 @@ We further propose a series of community panels (detailed in the main white pape
 
 The merchants would pay a "gas" cost for the right to create a review. The review would be public. 
 
+# Payment Protection
+
+Today, many providers offer Alternative Dispute Resolutions (ADR) and these are now recognised in law. For example, ebay may decide how to settle a dispute. Our proposal is that insurance companies take the risk and the level of risk is assessed using the Zillerium _TrustScore_. 
+
+Name|Guarantee|Resolution Outcome
+-------------:| -------------:| -------------:| 
+Paypal|Payment Protection|ADR and reversal
+VISA|Payment Protection|ADR and chargeback
+Blockchain|Escrow|No transfer
+CASH|None|No protection
+Blockchain (Proposed)|Insurance|Losses Covered
+
+# Current Review Systems
+
+Today, many systems exist for reviews such as airbnb, booking.com, Tripadvisor, Trustpilot and many more. These systems are well established and very valued. 
+
+The additional value which Zillerium adds, is that we are building a transaction history for a merchant and using that to calculate a _TrustScore_. Previously that was not needed because the current review systems had merchants using established cashless systems such as VISA which have already the equivalent of reputation systems internally. 
+
+But as the developing world grows so rapidly and with two billion people without bank accounts, the entire question is trust in the cashless market should be re-considered.  
+
+
 # Summary
 
 Zillerium is a blockchain architecture which accepts reviews and calculates a _TrustScore_. Zillerium would be independent and it would not own the review data. 
