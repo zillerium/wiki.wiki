@@ -12,7 +12,7 @@ In simple terms the _TrustScore_ is akin to a credit score, and the equivalent o
 
 During the 1950s, and 1960s, merchants and others widely accepted credit cards in the emerging cashless markets of the time. The cards themselves were a form of worthiness for the consumer and merchant; they also were a symbol of trust. Payment protection systems gave consumers confidence. 
 
-Growth in the developing world, and in the developed world, has been limited by standards set by established financial service providers. The graph below shows that in the developing world, cashless payments are still small in volume but there is some adoption [1]. The developed world has seen that not everyone has a bank account, for example in the UK 1.5 million have no bank account [4]. 
+Growth in the developing world, and in the developed world, has been limited by standards set by established financial service providers. The graph below shows that in the developing world, cashless payments are still small in volume but there is some adoption [1]. The developed world has seen that not everyone has a bank account, for example in the UK 1.5 million have no bank account [5]. 
  
 ![Cashless](https://s13.postimg.org/oe41aprlj/cashless.jpg)
 
@@ -22,7 +22,7 @@ We propose an integrated system between a merchant, a payment provider and Zille
 
 # Current Methods
 
-Today, payments are guaranteed by credit card companies, eWallets, or by banks. This creates a high level of trust. However this level of guarantee makes the systems more difficult to expand into high risjk market sectors and developing nations. This has resulted in sharp divisions between how payments are made, and many billions of people today still depend on cash. 
+Today, payments are guaranteed by credit card companies, eWallets, or by banks. This creates a high level of trust. However this level of guarantee makes the systems more difficult to expand into high risk market sectors and developing nations. This has resulted in sharp divisions between how payments are made, and many billions of people today still depend on cash. 
 
 # Proposed Method
 
@@ -30,7 +30,7 @@ The emergence of blockchains has produced a means for payments to be made global
 
 Our proposal is that payments are insured by insurance companies and they base the level of risk on a _TrustScore_ which we provide. This score is calculated from transaction history of the parties involved in the contract. Social media reputation is already being used to secure loans [3]. We are extending this concept to a much broader reputation rating.
 
-Current attempts to introduce confidence have involved escrow. Escrow is not an effective means for commerce. It creates serious cashflow problems for merchants, causes money to be held in escrow (with associated risks), and causes long delays. Also escrow does not address the long term contractual conditions evident in sales of goods contracts (which can extend for months after a purchase). Escrow further reduced liquidity, which is vital, and escrow systems as proposed by blockchain ventures are very easily circumnavigated by just using fake escrow companies. 
+Current attempts to introduce confidence have involved escrow. Escrow is not an effective means for commerce. It creates serious cashflow problems for merchants, causes money to be held in escrow (with associated risks), and causes long delays. Also escrow does not address the long term contractual conditions evident in sales of goods contracts (which can extend for months after a purchase). Escrow further reduces liquidity, which is vital, and escrow systems as proposed by blockchain ventures are very easily circumnavigated by just using fake escrow companies. 
 
 # Design Implementation 
 
@@ -45,6 +45,14 @@ We further propose a series of community panels (detailed in the main white pape
 # Business Model
 
 The merchants would pay a "gas" cost for the right to create a review. The review would be public. 
+
+Party|Benefit|Cost
+-------------:| -------------:| -------------:| 
+Merchant|Market credibility|Percentage
+Consumer|Payment Protection|No direct cost
+Insurer|Market Share Growth|None (profit)
+ 
+
 
 # Payment Protection
 
@@ -64,7 +72,7 @@ Today, many systems exist for reviews such as airbnb, booking.com, Tripadvisor, 
 
 The additional value which Zillerium adds, is that we are building a transaction history for a merchant and using that to calculate a _TrustScore_. Previously that was not needed because the current review systems had merchants using established cashless systems such as VISA which have already the equivalent of reputation systems internally. 
 
-But as the developing world grows so rapidly and with two billion people without bank accounts, the entire question is trust in the cashless market should be re-considered.  
+But as the developing world grows so rapidly and with two billion people without bank accounts, the entire question of trust in the cashless market should be re-considered.  
 
 
 # Summary
