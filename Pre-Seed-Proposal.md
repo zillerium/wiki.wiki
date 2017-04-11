@@ -52,8 +52,8 @@ Zillerium is a blockchain architecture which accepts reviews and calculates a _T
 # References
 
 
-[1] http://siteresources.worldbank.org/FINANCIALSECTOR/Resources/282044-1323805522895/121534_text_corrections_3-15.pdf
-[2] https://www.theguardian.com/world/2016/jul/25/can-the-internet-reboot-africa
-[3] http://www.bbc.co.uk/news/business-37224847
-
+[1] [World Bank](http://siteresources.worldbank.org/FINANCIALSECTOR/Resources/282044-1323805522895/121534_text_corrections_3-15.pdf)
+[2] [Smart Phones & Africa](https://www.theguardian.com/world/2016/jul/25/can-the-internet-reboot-africa)
+[3] [Reputation & Loans](http://www.bbc.co.uk/news/business-37224847)
+[4] [White Paper](https://github.com/zillerium/wiki/wiki/white-paper)
  
