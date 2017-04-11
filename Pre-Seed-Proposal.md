@@ -10,6 +10,11 @@ In simple terms the _TrustScore_ is akin to a credit score, and the equivalent o
 
 # Introduction
 
+During the 1950s, and 1960s, merchants and others widely accepted credit cards in emerging cashless trade. The cards themselves were a form of worthiness for the consumer and merchant; they also were a symbol of trust. Payment protection systems gave consumers confidence. 
+
+Growth in the developing world, and in the developed world, has been limited by standards set by established financial service providers. The graph below shows that in the developing world, cashless payments are still small in volume but there is more adoption. The developed world has seen microloans and other forms of finance emerge for people unable to meet the standards of mainstream financial service companies.
+
+![Cashless](https://s13.postimg.org/oe41aprlj/cashless.jpg)
 
 
 Payment systems are now vital to the global economy and their purpose now extends beyond to simply transferring money to adding transnational value. Innovation has changed retail trade in developing nations and these nations are now more included in the global financial infrastructure. A poor infrastructure could threaten the entire global economy [1].  
@@ -18,7 +23,7 @@ Payment systems are now vital to the global economy and their purpose now extend
 
 A poor financial infrastructure imposes constraints in developing nations which could threaten the entire global system [1]. 
 
-![Cashless](https://ibb.co/cP5zkk)
+
 
 During the 1950s the world became gripped with new payment methods, and VISA was introduced [1]. Companies such as American Express changed the nature of payment to a status and their slogan was "Don't Leave Home without it"[2]. These market changes underpinned a fundamental change in consumer thinking. VISA, Mastercard, American Expresses became icons of confidence, safety in buying, and an endorsement of a merchant. 
 
