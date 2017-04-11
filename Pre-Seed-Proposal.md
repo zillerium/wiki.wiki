@@ -36,6 +36,8 @@ Current attempts to introduce confidence have involved escrow. Escrow is not an 
 
 Our design is that when a purchase is made, the merchant creates a blockchain transaction in Zillerium stating a sale was made. This transaction is labelled and then matched to a corresponding consumer transaction for a purchase (eg via a payment provider). The consumer is then given an option to create a review. The review is in the first instance just Up or Down. That will be the main system. 
 
+![Design](https://s1.postimg.org/nxywinn8v/zilleriumcoredesign.jpg)
+
 If a merchant scores a lot of Down reviews, that is factored into the _TrustScore_.
 
 We further propose a series of community panels (detailed in the main white paper, [4]) to ensure criminals and people selling undesirable goods are labelled as such and consumers are warned. 
