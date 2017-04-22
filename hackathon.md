@@ -32,5 +32,10 @@ http://www.neurotechnology.com/megamatcher-algorithm-tests.html
 
 ![Results](https://s18.postimg.org/gdg6mlwbd/ocular.png)
 
+# Authentication
+
+
+https://github.com/blockstack-packages/blockchain-id-deprecated/wiki/authentication
+
 
 
